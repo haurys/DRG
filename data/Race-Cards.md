@@ -44,7 +44,7 @@ Movement cost: Effort 1–3 = 0; 4–6 = ⚡ (1); 7+ = ⚡⚡ (2). Condition car
 | GE-016 | Gear | Pace Watch | 8 | ⚡⚡ (2) | +⚡ (2 Rounds) |
 | GE-017 | Gear | Recovery Sleeves | 5 | ⚡ (1) | Tight Calf: -1 |
 | GE-018 | Gear | Pace Band | 6 | ⚡ (1) | Gut Check: +2 |
-| GE-019 | Gear | Compression Sleeves | 5 | ⚡ (1) | Cramp: -2 |
+| GE-019 | Gear | Compression Sleeves | 5 | ⚡ (1) | Slotted: Prevent Cramp/Tight Calf; Tight Calf: -2 |
 | GE-020 | Gear | Support Insoles | 6 | ⚡ (1) | Concrete: +⚡ |
 | FU-001 | Fuel | Energy Gel | 3 | — | +⚡⚡ |
 | FU-002 | Fuel | Energy Gel | 5 | ⚡ (1) | +⚡⚡ |

@@ -7,7 +7,9 @@
   "normal_draw_count": 2,
   "max_voluntary_plays": 2,
   "exchange_limit": 3,
-  "starting_energy": 15,
+  "starting_energy": 18,
+  "forecast": "random",
+  "race_cards_path": "simulation/variants/race_cards-weather-gear.json",
   "pace": {
     "Easy": {
       "modifier": 0,

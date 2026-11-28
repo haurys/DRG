@@ -127,7 +127,7 @@ Playing new Gear from hand for equipment or a compatible Condition attachment co
 | 1 | 8 | 2 | Pace Watch | `+⚡ (2 Rounds)` | When equipped/activated, gain 1 Energy in each of the next 2 runner-rounds, then expire. Maximum total gain is 2 Energy. |
 | 1 | 5 | 1 | Recovery Sleeves | `Tight Calf: -1` | While attached to an active Tight Calf, reduce its Effective Severity by 1 without changing underlying Current Severity unless the canonical Gear suppression rule says otherwise. |
 | 1 | 6 | 1 | Pace Band | `Gut Check: +2` | While equipped, add +2 to every Gut Check total. |
-| 1 | 5 | 1 | Compression Sleeves | `Cramp: -2` | While attached to an active Cramp, reduce its Effective Severity by 2 without changing underlying Current Severity unless the canonical Gear suppression rule says otherwise. |
+| 1 | 5 | 1 | Compression Sleeves | `Slotted: Prevent Cramp/Tight Calf; Tight Calf: -2` | While slotted (equipped), prevent a new Cramp or Tight Calf from being applied; it does not remove one already active. Alternatively, attach to an active Tight Calf to reduce its Effective Severity by 2. Never attaches to a Cramp. |
 | 1 | 6 | 1 | Support Insoles | `Concrete: +⚡` | While equipped and running on Concrete, gain 1 Energy once per runner-turn. |
 
 ### Gear Notes

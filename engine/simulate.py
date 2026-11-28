@@ -2823,6 +2823,11 @@ class Sim:
             return None
         if mile < forecast.get('start_mile', 0) or mile > forecast.get('end_mile', 10 ** 6):
             return None
+        # Playtest option: weather hits only every Nth Water station (N=2 -> miles 4, 12, 20).
+        every = self.cfg.get('forecast_weather_every', 1)
+        stations = MILESTONES[self.cfg['race_format']]['Water']
+        if every > 1 and mile in stations and stations.index(mile) % every:
+            return None
         return forecast['weather']
 
     def forecast_protection(self, runner, weather):

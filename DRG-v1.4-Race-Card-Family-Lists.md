@@ -65,7 +65,7 @@ Equipped Gear occupies one of two normal slots; only one footwear item may be eq
 | GE-016 | Pace Watch | 8 | 2 | +⚡ (2 Rounds) | Technology | No | 1 | — | — | — | Yes | No |
 | GE-017 | Recovery Sleeves | 5 | 1 | Tight Calf: -1 | Technology | No | 1 | — | — | Tight Calf | No | No |
 | GE-018 | Pace Band | 6 | 1 | Gut Check: +2 | Technology | No | 1 | — | — | — | No | No |
-| GE-019 | Compression Sleeves | 5 | 1 | Cramp: -2 | Support | No | 1 | — | — | Cramp | No | No |
+| GE-019 | Compression Sleeves | 5 | 1 | Slotted: Prevent Cramp/Tight Calf; Tight Calf: -2 | Support | No | 1 | — | — | Cramp, Tight Calf | No | No |
 | GE-020 | Support Insoles | 6 | 1 | Concrete: +⚡ | Support | No | 1 | Concrete | — | — | Yes | No |
 
 **Gear metadata:** `is_footwear` alone enforces the one-footwear rule. The broad `category` column is descriptive. Running Socks (GE-003) is Apparel and not footwear; Tempo Trainers (GE-007) and Carbon Racers (GE-011) are Footwear. No Apparel/Accessory/Support/Technology limit is created.
@@ -148,9 +148,9 @@ Base Severity is printed. Current Severity falls through permanent treatment; Ef
 
 | ID | Title | Base Severity | Exact Effect | Pace | Course | Remedy/relief | Water | Aid | Persistent | Attachment |
 |---|---|---|---|---|---|---|---|---|---|---|
-| CO-001 | Cramp | 4 | No ▶▶▶ | Push | — | Salt Tabs, Compression Sleeves | No | No | No | Committed until complete removal |
-| CO-002 | Cramp | 4 | No ▶▶▶ | Push | — | Salt Tabs, Compression Sleeves | No | No | No | Committed until complete removal |
-| CO-003 | Tight Calf | 3 | ▶▶▶: -⚡ | Push | — | Banana Severity -2, Recovery Sleeves | No | No | Yes | Committed until complete removal |
+| CO-001 | Cramp | 4 | No ▶▶▶ | Push | — | Salt Tabs; prevented by slotted Compression Sleeves | No | No | No | Committed until complete removal |
+| CO-002 | Cramp | 4 | No ▶▶▶ | Push | — | Salt Tabs; prevented by slotted Compression Sleeves | No | No | No | Committed until complete removal |
+| CO-003 | Tight Calf | 3 | ▶▶▶: -⚡ | Push | — | Banana Severity -2, Recovery Sleeves, Compression Sleeves; prevented by slotted Compression Sleeves | No | No | Yes | Committed until complete removal |
 | CO-004 | Dead Legs | 5 | ▶▶/▶▶▶: -→ | Race, Push | — | Training/other legal relief | No | No | Yes | Committed until complete removal |
 | CO-005 | Blister | 3 | ▶▶▶: -⚡ | Push | — | Running Socks | No | No | Yes | Committed until complete removal |
 | CO-006 | Blister | 3 | ▶▶▶: -⚡ | Push | — | Running Socks | No | No | Yes | Committed until complete removal |
@@ -160,7 +160,7 @@ Base Severity is printed. Current Severity falls through permanent treatment; Ef
 | CO-010 | Dehydrated | 5 | ▶/▶▶/▶▶▶: -⚡ | Steady, Race, Push | — | Electrolytes, Water | Yes | No | No | Committed until complete removal |
 | CO-011 | Cold Chills | 5 | ▶▶/▶▶▶: -⚡ | Race, Push | — | Training/other legal relief | No | No | No | Committed until complete removal |
 | CO-012 | Nausea | 4 | Cannot use Fuel | — | — | Aid | No | Yes | No | Committed until complete removal |
-| CO-013 | Gashed Knee | 5 | -→ | — | — | Aid | No | Yes | No | Committed until complete removal |
+| CO-013 | Gashed Knee | 5 | -→ | — | — | Aid | No | Yes | Yes | Committed until complete removal |
 | CO-014 | Side Stitch | 3 | ▶▶/▶▶▶: -→ | Race, Push | — | Training/other legal relief | No | No | No | Committed until complete removal |
 | CO-015 | Twisted Ankle | 7 | Max ▶ | Steady | — | Aid | No | Yes | Yes | Committed until complete removal |
 | CO-016 | Heat Exhaustion | 8 | Maximum Steady | Steady | — | Aid, Water Bottle Severity -2 | No | Yes | No | Committed until complete removal |

@@ -29,6 +29,13 @@ class Forecast(unittest.TestCase):
         sim.resolve_milestones(r, 15, 16)  # crosses mile 4 Water
         self.assertEqual(r['energy'], 9)
 
+    def test_every_other_water_option(self):
+        sim, r = fixture('FC-04')
+        sim.cfg['forecast_weather_every'] = 2
+        self.assertEqual([m for m in (4, 8, 12, 16, 20, 24) if sim.forecast_weather_at(m)], [4, 12, 20])
+        sim.resolve_milestones(r, 31, 32)  # crosses mile 8 Water: no weather
+        self.assertEqual(r['energy'], 10)
+
     def test_matching_gear_protects(self):
         sim, r = fixture('FC-04')
         sim.equip_gear(r, card('GE-015'))  # Singlet: Heat
