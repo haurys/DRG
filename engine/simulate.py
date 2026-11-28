@@ -24,12 +24,25 @@ CONDITION_DEFS = {
 }
 TRAINING_DURATION = {}
 GEAR_DURATION = {'Tempo Trainers': 5, 'Carbon Racers': 3, 'Pace Watch': 2}
-ATTACHMENT = {'Running Socks': ('Blister', 2), 'Compression Sleeves': ('Tight Calf', 2),
-              'Recovery Sleeves': ('Tight Calf', 1)}
+BASE_ATTACHMENT = {'Running Socks': ('Blister', 2), 'Compression Sleeves': ('Tight Calf', 2),
+                   'Recovery Sleeves': ('Tight Calf', 1)}
+# Rebuilt per Sim from the card set (condition_suppression components on Gear).
+ATTACHMENT = dict(BASE_ATTACHMENT)
+# Gear that may attach to any one of several Conditions (title -> tuple of Condition titles).
+ATTACH_TARGETS = {}
+
+
+def attach_targets(title):
+    return ATTACH_TARGETS.get(title) or (ATTACHMENT[title][0],)
+# Fuel that removes a Condition (remedy) or lowers its Severity; rebuilt per Sim from card components.
+BASE_FUEL_REMEDY = {'Electrolytes': 'Dehydrated', 'Salt Tabs': 'Cramp'}
+BASE_FUEL_SEVERITY = {'Banana': ('Tight Calf', 2), 'Water Bottle': ('Heat Exhaustion', 2)}
+FUEL_REMEDY = dict(BASE_FUEL_REMEDY)
+FUEL_SEVERITY = dict(BASE_FUEL_SEVERITY)
 # Slotted (equipped) Gear that prevents a new Condition when it is drawn.
 SLOT_PREVENTS = {'Anti-Chafe': {'Hot Spot'}, 'Compression Sleeves': {'Cramp', 'Tight Calf'}}
 # Gear that may either be slotted or attached to its Condition.
-DUAL_USE_GEAR = {title for title in SLOT_PREVENTS if title in ATTACHMENT}
+DUAL_USE_GEAR = {title for title in SLOT_PREVENTS if title in ATTACHMENT}  # rebuilt per Sim
 TRAINING_RESISTANCE = {
     'Long Run': {'Dead Legs': 2},
     'Base Miles': {'Dead Legs': 1, 'Tight Calf': 1},
@@ -135,9 +148,8 @@ def apply_remedy(condition, remedy):
                                             (3 if condition['title'] == 'Twisted Ankle' else 4))
         update_effective_severity(condition)
         return condition if condition['persistent'] or condition['current_severity'] else None
-    allowed = {('Dehydrated', 'Electrolytes'), ('Dehydrated', 'Water'), ('Cramp', 'Salt Tabs'),
-               ('Nausea', 'Aid'), ('Gashed Knee', 'Aid')}
-    if (condition['title'], remedy) not in allowed:
+    allowed = {('Dehydrated', 'Water'), ('Nausea', 'Aid'), ('Gashed Knee', 'Aid')}
+    if (condition['title'], remedy) not in allowed and FUEL_REMEDY.get(remedy) != condition['title']:
         return condition
     condition['current_severity'] = 0
     update_effective_severity(condition)
@@ -380,12 +392,33 @@ class Sim:
         GENERIC_EVENTS.clear()
         GENERIC_EVENTS.update({card['id']: card['generic_effect'] for card in self.cards
                                if card.get('generic_effect')})
-        # Slotted Gear prevention: the built-in table plus any condition_prevention components on cards.
+        # Prevention (slotted Gear or installed Training), Gear attachments and Fuel treatments:
+        # the built-in tables plus whatever the card set's effect_components say.
         self.slot_prevents = {title: set(conditions) for title, conditions in SLOT_PREVENTS.items()}
+        ATTACHMENT.clear()
+        ATTACHMENT.update(BASE_ATTACHMENT)
+        ATTACH_TARGETS.clear()
+        suppressions = collections.defaultdict(list)
+        FUEL_REMEDY.clear()
+        FUEL_REMEDY.update(BASE_FUEL_REMEDY)
+        FUEL_SEVERITY.clear()
+        FUEL_SEVERITY.update(BASE_FUEL_SEVERITY)
         for card in self.cards:
             for effect in card.get('effect_components') or []:
-                if card.get('family') == 'Gear' and effect.get('type') == 'condition_prevention':
+                kind, family = effect.get('type'), card.get('family')
+                if family in ('Gear', 'Training') and kind == 'condition_prevention':
                     self.slot_prevents.setdefault(card['title'], set()).add(effect['condition'])
+                elif family == 'Gear' and kind == 'condition_suppression':
+                    if effect['condition'] not in suppressions[card['title']]:
+                        suppressions[card['title']].append(effect['condition'])
+                    ATTACHMENT[card['title']] = (suppressions[card['title']][0], -effect['severity_delta'])
+                elif family == 'Fuel' and kind == 'remedy':
+                    FUEL_REMEDY[card['title']] = effect['condition']
+                elif family == 'Fuel' and kind == 'severity_delta':
+                    FUEL_SEVERITY[card['title']] = (effect['condition'], -effect['severity_delta'])
+        ATTACH_TARGETS.update({title: tuple(conds) for title, conds in suppressions.items() if len(conds) > 1})
+        DUAL_USE_GEAR.clear()
+        DUAL_USE_GEAR.update(title for title in self.slot_prevents if title in ATTACHMENT)
         EVENT_SELF_COSTS.clear()
         EVENT_SELF_COSTS.update({card['id']: card['self_cost'] for card in self.cards
                                  if card.get('self_cost')})
@@ -420,6 +453,8 @@ class Sim:
             if kind in self.station_zero_remedies:
                 self.station_zero_remedies[kind].add(title)
         self.station_aid_reductions = rule_conditions['aid_severity_reduction']
+        # Playtest option: extra Conditions an Aid station removes (e.g. Cold Chills).
+        self.station_zero_remedies['Aid'].update(cfg.get('aid_remedies_add', []))
         self.marathon_gut = {int(mile): values for mile, values in
                              cfg.get('marathon_gut_provisional_thresholds', {}).items()}
         # Playtest option: scale every Gut Check hand-Effort threshold (rounded).
@@ -565,7 +600,8 @@ class Sim:
         return 'Anti-Chafe' in self.installed_titles(runner, 'gear')
 
     def preventing_gear(self, runner, condition_title):
-        return next((title for title in self.installed_titles(runner, 'gear')
+        installed = self.installed_titles(runner, 'gear') + self.installed_titles(runner, 'training')
+        return next((title for title in installed
                      if condition_title in self.slot_prevents.get(title, ())), None)
 
     def in_play_ids(self):
@@ -720,8 +756,8 @@ class Sim:
                   'replaced': replaced['card']['id'] if replaced else None})
 
     def attach_gear(self, runner, card, condition):
-        required, amount = ATTACHMENT[card['title']]
-        if condition['title'] != required:
+        amount = ATTACHMENT[card['title']][1]
+        if condition['title'] not in attach_targets(card['title']):
             return False
         entry = {'card': card, 'condition_id': condition['id'], 'amount': amount,
                  'remaining_turns': GEAR_DURATION.get(card['title'])}
@@ -784,33 +820,32 @@ class Sim:
             self.discard_condition(runner, condition, f'{station} remedy')
 
     def use_fuel(self, runner, card, choice=None):
-        if not self.fuel_available(runner):
+        if not self.fuel_available(runner, card, choice):
             return False
         title = card['title']
-        if title in ('Electrolytes', 'Salt Tabs', 'Banana', 'Water Bottle') and choice not in ('energy', 'remedy', 'severity'):
+        if (title in FUEL_REMEDY or title in FUEL_SEVERITY) and choice not in ('energy', 'remedy', 'severity'):
             raise ValueError('Fuel choice required')
         recovery = (card.get('energy') or 0) if choice in (None, 'energy') else 0
         old = runner['energy']
         runner['energy'] += recovery
-        if title == 'Electrolytes' and choice == 'remedy':
-            condition = self.condition_by_title(runner, 'Dehydrated')
+        if title in FUEL_REMEDY and choice == 'remedy':
+            condition = self.condition_by_title(runner, FUEL_REMEDY[title])
             if condition:
-                self.named_remedy(runner, condition, 'Electrolytes')
-        elif title == 'Salt Tabs' and choice == 'remedy':
-            condition = self.condition_by_title(runner, 'Cramp')
-            if condition:
-                self.named_remedy(runner, condition, 'Salt Tabs')
-        elif title in ('Banana', 'Water Bottle') and choice == 'severity':
-            target = self.condition_by_title(runner, 'Tight Calf' if title == 'Banana' else 'Heat Exhaustion')
+                self.named_remedy(runner, condition, title)
+        elif title in FUEL_SEVERITY and choice == 'severity':
+            target = self.condition_by_title(runner, FUEL_SEVERITY[title][0])
             if target:
-                self.treat_condition(runner, target, 2)
+                self.treat_condition(runner, target, FUEL_SEVERITY[title][1])
         self.emit('FUEL_USE', runner['player_id'], {'card': card['id'], 'choice': choice,
                   'energy_before': old, 'energy_after': runner['energy'],
                   'recovery': runner['energy'] - old})
         return True
 
-    def fuel_available(self, runner):
-        return all(condition_effects(condition)['fuel_available']
+    def fuel_available(self, runner, card=None, choice=None):
+        # A Fuel that remedies the Condition blocking Fuel (e.g. Nausea) may still be used for that remedy.
+        return all(condition_effects(condition)['fuel_available'] or
+                   (card is not None and choice == 'remedy'
+                    and FUEL_REMEDY.get(card['title']) == condition['title'])
                    for condition in runner['active_conditions'])
 
     def legal_treat_prepare(self, runner, plan):
@@ -821,16 +856,16 @@ class Sim:
             return False
         action = plan.get('action')
         if action == 'fuel':
-            if card['family'] != 'Fuel' or not self.fuel_available(runner):
+            if card['family'] != 'Fuel' or not self.fuel_available(runner, card, plan.get('choice')):
                 return False
-            if card['title'] in ('Electrolytes', 'Salt Tabs'):
+            if card['title'] in FUEL_REMEDY:
                 return plan.get('choice') == 'energy' or (
                     plan.get('choice') == 'remedy' and self.condition_by_title(
-                        runner, 'Dehydrated' if card['title'] == 'Electrolytes' else 'Cramp') is not None)
-            if card['title'] in ('Banana', 'Water Bottle'):
+                        runner, FUEL_REMEDY[card['title']]) is not None)
+            if card['title'] in FUEL_SEVERITY:
                 return plan.get('choice') == 'energy' or (
                     plan.get('choice') == 'severity' and self.condition_by_title(
-                        runner, 'Tight Calf' if card['title'] == 'Banana' else 'Heat Exhaustion') is not None)
+                        runner, FUEL_SEVERITY[card['title']][0]) is not None)
             return plan.get('choice') in (None, 'energy')
         if action == 'training':
             if card['family'] != 'Training':
@@ -855,7 +890,7 @@ class Sim:
             target = next((condition for condition in runner['active_conditions']
                            if condition['id'] == plan.get('condition_id')), None)
             return (card['family'] == 'Gear' and card['title'] in ATTACHMENT
-                    and target is not None and target['title'] == ATTACHMENT[card['title']][0]
+                    and target is not None and target['title'] in attach_targets(card['title'])
                     and not target['attachments'])
         return False
 
@@ -867,19 +902,17 @@ class Sim:
         candidates = [None]
         for card in runner['hand']:
             if card['family'] == 'Fuel':
-                if card['title'] == 'Electrolytes' and self.condition_by_title(runner, 'Dehydrated'):
+                if card['title'] in FUEL_REMEDY and self.condition_by_title(runner, FUEL_REMEDY[card['title']]):
                     candidates.append({'card_id': card['id'], 'action': 'fuel', 'choice': 'remedy'})
-                if card['title'] == 'Salt Tabs' and self.condition_by_title(runner, 'Cramp'):
-                    candidates.append({'card_id': card['id'], 'action': 'fuel', 'choice': 'remedy'})
-                if card['title'] in ('Banana', 'Water Bottle'):
-                    target = 'Tight Calf' if card['title'] == 'Banana' else 'Heat Exhaustion'
-                    if self.condition_by_title(runner, target):
+                if card['title'] in FUEL_SEVERITY:
+                    if self.condition_by_title(runner, FUEL_SEVERITY[card['title']][0]):
                         candidates.append({'card_id': card['id'], 'action': 'fuel', 'choice': 'severity'})
         for card in runner['hand']:
             if card['title'] in ATTACHMENT:
-                target = self.condition_by_title(runner, ATTACHMENT[card['title']][0])
-                if target:
-                    candidates.append({'card_id': card['id'], 'action': 'attach', 'condition_id': target['id']})
+                for required in attach_targets(card['title']):
+                    target = self.condition_by_title(runner, required)
+                    if target:
+                        candidates.append({'card_id': card['id'], 'action': 'attach', 'condition_id': target['id']})
         for card in runner['hand']:
             if card['family'] == 'Training':
                 replacements = ([item['card']['id'] for item in runner['active_training']]
@@ -1095,12 +1128,13 @@ class Sim:
             set_suppression(target, target['suppression'] + amount)
         elif action == 'fuel':
             if plan.get('choice') in ('remedy', 'severity'):
-                title = 'Dehydrated' if card['title'] == 'Electrolytes' else 'Cramp'
                 if plan.get('choice') == 'severity':
-                    title = 'Tight Calf' if card['title'] == 'Banana' else 'Heat Exhaustion'
+                    title, amount = FUEL_SEVERITY[card['title']]
+                else:
+                    title = FUEL_REMEDY[card['title']]
                 target = next(c for c in projected['active_conditions'] if c['title'] == title)
                 if plan.get('choice') == 'severity':
-                    target['current_severity'] = max(0, target['current_severity'] - 2)
+                    target['current_severity'] = max(0, target['current_severity'] - amount)
                     update_effective_severity(target)
                     if target['current_severity'] == 0 and not target['persistent']:
                         projected['active_conditions'].remove(target)
