@@ -1,0 +1,248 @@
+{
+  "4": {
+    "races": 50,
+    "errors": 0,
+    "error_messages": [],
+    "rounds_to_first_finish": {
+      "mean": 10.94,
+      "median": 11.0,
+      "p10": 10.0,
+      "p90": 12.0,
+      "min": 9,
+      "max": 13
+    },
+    "rounds_to_last_finish": {
+      "mean": 13.98,
+      "median": 13.5,
+      "p10": 12.0,
+      "p90": 16.0,
+      "min": 11,
+      "max": 20
+    },
+    "total_rounds": {
+      "mean": 14.02,
+      "median": 14.0,
+      "p10": 12.0,
+      "p90": 16.0,
+      "min": 11,
+      "max": 20
+    },
+    "finish_gap_rounds": {
+      "mean": 3.04,
+      "median": 3.0,
+      "max": 8
+    },
+    "finish_rate": 0.985,
+    "races_with_no_finisher": 0,
+    "dnf_reasons": {
+      "failed_gut_check": 3
+    },
+    "avg_miles_per_turn": 2.113,
+    "zero_move_turn_share": 0.098,
+    "deck_reshuffles_per_race": 1,
+    "energy_stops_per_runner": 0.0,
+    "gut_stops_per_runner": 0.14,
+    "will_uses_per_runner": 0.93,
+    "pace_share": {
+      "Easy": 0.357,
+      "Steady": 0.314,
+      "Push": 0.217,
+      "Race": 0.112
+    },
+    "winner_profiles": {
+      "Energy Conservative": 12,
+      "Course Planner": 10,
+      "Aggressive": 15,
+      "Balanced": 13
+    },
+    "never_played_cards": [],
+    "most_played_cards": [
+      [
+        "EV-022",
+        59
+      ],
+      [
+        "EV-029",
+        59
+      ],
+      [
+        "TR-014",
+        57
+      ],
+      [
+        "EV-024",
+        57
+      ],
+      [
+        "EV-023",
+        56
+      ]
+    ]
+  },
+  "6": {
+    "races": 50,
+    "errors": 0,
+    "error_messages": [],
+    "rounds_to_first_finish": {
+      "mean": 10.32,
+      "median": 10.0,
+      "p10": 10.0,
+      "p90": 11.0,
+      "min": 9,
+      "max": 12
+    },
+    "rounds_to_last_finish": {
+      "mean": 13.28,
+      "median": 13.0,
+      "p10": 12.0,
+      "p90": 15.0,
+      "min": 11,
+      "max": 16
+    },
+    "total_rounds": {
+      "mean": 13.28,
+      "median": 13.0,
+      "p10": 12.0,
+      "p90": 15.0,
+      "min": 11,
+      "max": 16
+    },
+    "finish_gap_rounds": {
+      "mean": 2.96,
+      "median": 3.0,
+      "max": 6
+    },
+    "finish_rate": 0.993,
+    "races_with_no_finisher": 0,
+    "dnf_reasons": {
+      "failed_gut_check": 2
+    },
+    "avg_miles_per_turn": 2.229,
+    "zero_move_turn_share": 0.058,
+    "deck_reshuffles_per_race": 1.84,
+    "energy_stops_per_runner": 0.0,
+    "gut_stops_per_runner": 0.13,
+    "will_uses_per_runner": 0.95,
+    "pace_share": {
+      "Easy": 0.374,
+      "Steady": 0.286,
+      "Push": 0.226,
+      "Race": 0.114
+    },
+    "winner_profiles": {
+      "Balanced": 4,
+      "Pack Runner": 11,
+      "Aggressive": 11,
+      "Opportunist": 8,
+      "Course Planner": 12,
+      "Energy Conservative": 4
+    },
+    "never_played_cards": [],
+    "most_played_cards": [
+      [
+        "EV-023",
+        93
+      ],
+      [
+        "TR-013",
+        93
+      ],
+      [
+        "GE-020",
+        92
+      ],
+      [
+        "EV-021",
+        89
+      ],
+      [
+        "EV-022",
+        86
+      ]
+    ]
+  },
+  "8": {
+    "races": 50,
+    "errors": 0,
+    "error_messages": [],
+    "rounds_to_first_finish": {
+      "mean": 9.94,
+      "median": 10.0,
+      "p10": 9.0,
+      "p90": 11.0,
+      "min": 9,
+      "max": 11
+    },
+    "rounds_to_last_finish": {
+      "mean": 13.26,
+      "median": 13.0,
+      "p10": 12.0,
+      "p90": 15.0,
+      "min": 12,
+      "max": 16
+    },
+    "total_rounds": {
+      "mean": 13.38,
+      "median": 13.0,
+      "p10": 12.0,
+      "p90": 15.0,
+      "min": 12,
+      "max": 16
+    },
+    "finish_gap_rounds": {
+      "mean": 3.32,
+      "median": 3.0,
+      "max": 6
+    },
+    "finish_rate": 0.99,
+    "races_with_no_finisher": 0,
+    "dnf_reasons": {
+      "failed_gut_check": 4
+    },
+    "avg_miles_per_turn": 2.277,
+    "zero_move_turn_share": 0.054,
+    "deck_reshuffles_per_race": 3,
+    "energy_stops_per_runner": 0.0,
+    "gut_stops_per_runner": 0.19,
+    "will_uses_per_runner": 0.96,
+    "pace_share": {
+      "Easy": 0.347,
+      "Steady": 0.299,
+      "Push": 0.232,
+      "Race": 0.122
+    },
+    "winner_profiles": {
+      "Aggressive": 9,
+      "Course Planner": 7,
+      "Energy Conservative": 2,
+      "Pack Runner": 5,
+      "Adaptive": 13,
+      "Opportunist": 6,
+      "Front Runner": 5,
+      "Balanced": 3
+    },
+    "never_played_cards": [],
+    "most_played_cards": [
+      [
+        "TR-013",
+        139
+      ],
+      [
+        "EV-023",
+        132
+      ],
+      [
+        "EV-022",
+        132
+      ],
+      [
+        "EV-021",
+        121
+      ],
+      [
+        "TR-006",
+        118
+      ]
+    ]
+  }
+}
