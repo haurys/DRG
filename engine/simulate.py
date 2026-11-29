@@ -22,6 +22,12 @@ CONDITION_DEFS = {
     'Side Stitch': (3, False), 'Twisted Ankle': (7, True), 'Heat Exhaustion': (8, False),
     'Cold Chills': (5, False),
 }
+BASE_CONDITION_DEFS = dict(CONDITION_DEFS)
+# Playtest option condition_rules = "proposed": the per-Condition movement rule replaces the
+# printed -> effects, so Dead Legs and Side Stitch cost Energy, Hot Spot has no extra effect,
+# and Gashed Knee (Severity 4) makes Trail routes 2 harder. Set per Sim.
+CONDITION_RULES = {'proposed': False}
+PROPOSED_SEVERITY = {'Gashed Knee': 4}
 TRAINING_DURATION = {}
 GEAR_DURATION = {'Tempo Trainers': 5, 'Carbon Racers': 3, 'Pace Watch': 2}
 BASE_ATTACHMENT = {'Running Socks': ('Blister', 2), 'Compression Sleeves': ('Tight Calf', 2),
@@ -161,7 +167,7 @@ def apply_remedy(condition, remedy):
     return condition if condition['persistent'] else None
 
 
-def condition_effects(condition, pace=None, surface=None):
+def condition_effects(condition, pace=None, surface=None, route=None):
     severity = condition.get('effective_severity', 0)
     title = condition['title']
     result = {'effort_penalty': 0, 'difficulty_penalty': 0, 'direct_movement': 0, 'extra_energy': 0,
@@ -169,6 +175,15 @@ def condition_effects(condition, pace=None, surface=None):
               'fuel_energy_penalty': 0}
     if severity <= 0:
         return result
+    if CONDITION_RULES['proposed']:
+        if title == 'Dead Legs' and pace in ('Race', 'Push'):
+            result['extra_energy'] = 1
+        elif title == 'Side Stitch' and pace == 'Push':
+            result['extra_energy'] = 1
+        elif title == 'Gashed Knee' and route == 'Trail':
+            result['difficulty_penalty'] = 2
+        if title in ('Dead Legs', 'Side Stitch', 'Gashed Knee', 'Hot Spot'):
+            return result
     if title in ('Hot Spot', 'Side Stitch', 'Dead Legs') and pace in ('Race', 'Push'):
         result['direct_movement'] = -1
     if title == 'Gashed Knee':
@@ -205,7 +220,8 @@ def training_difficulty_reduction(title, elevation):
 
 
 def effective_difficulty(segment, conditions=(), training=(), course_bonus=0):
-    penalties = sum(condition_effects(c, surface=segment.get('surface'))['difficulty_penalty'] for c in conditions)
+    penalties = sum(condition_effects(c, surface=segment.get('surface'), route=segment.get('route'))['difficulty_penalty']
+                    for c in conditions)
     reductions = sum(training_difficulty_reduction(t, segment.get('elevation')) for t in training)
     return max(0, segment['difficulty'] + penalties + course_bonus - reductions)
 
@@ -400,6 +416,11 @@ class Sim:
         # Prevention (slotted Gear or installed Training), Gear attachments and Fuel treatments:
         # the built-in tables plus whatever the card set's effect_components say.
         self.slot_prevents = {title: set(conditions) for title, conditions in SLOT_PREVENTS.items()}
+        CONDITION_RULES['proposed'] = cfg.get('condition_rules') == 'proposed'
+        CONDITION_DEFS.clear()
+        CONDITION_DEFS.update(BASE_CONDITION_DEFS)
+        if CONDITION_RULES['proposed']:
+            CONDITION_DEFS.update({t: (sev, CONDITION_DEFS[t][1]) for t, sev in PROPOSED_SEVERITY.items()})
         ATTACHMENT.clear()
         ATTACHMENT.update(BASE_ATTACHMENT)
         ATTACH_TARGETS.clear()
