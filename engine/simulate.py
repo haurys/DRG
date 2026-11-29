@@ -137,6 +137,11 @@ def update_effective_severity(condition):
     return condition
 
 
+def condition_treated(condition):
+    """A Condition counts as treated once Gear is attached (suppression) or Fuel/Training lowered it."""
+    return condition.get('suppression', 0) > 0 or condition['current_severity'] < condition['base_severity']
+
+
 def set_suppression(condition, amount):
     condition['suppression'] = max(0, amount)
     return update_effective_severity(condition)
@@ -658,6 +663,17 @@ class Sim:
             condition['current_severity'] = max(0, condition['base_severity']
                                                 - sum(item['amount'] for item in reductions))
             update_effective_severity(condition)
+            limit = self.cfg.get('condition_limit')
+            if limit and len(runner['active_conditions']) >= limit:
+                lowest = min(runner['active_conditions'], key=lambda c: c['effective_severity'])
+                if condition['effective_severity'] <= lowest['effective_severity']:
+                    self.discard.append(card)
+                    self.emit('CONDITION_LIMIT_DISCARD', runner['player_id'],
+                              {'condition': card['id'], 'title': card['title'], 'kept': 'existing'})
+                    return self.draw_one(runner, True)
+                self.discard_condition(runner, lowest, 'condition limit')
+                self.emit('CONDITION_LIMIT_DISCARD', runner['player_id'],
+                          {'condition': lowest['id'], 'title': lowest['title'], 'kept': 'new'})
             runner['active_conditions'].append(condition)
             self.emit('CONDITION_APPLY', runner['player_id'],
                       {'condition': card['id'], **condition, 'training_resistance': reductions})
@@ -1229,10 +1245,8 @@ class Sim:
         difficulties = [(0 if ignored else effective_difficulty(
             s, runner['active_conditions'], self.installed_titles(runner, 'training'),
             course_event_bonus(visible_events, s['mile']))) for s in self.course]
-        penalty = sum(condition_effects(c, runner['pace'], segment['surface'])['effort_penalty']
-                      for c in runner['active_conditions'])
-        direct += sum(condition_effects(c, runner['pace'], segment['surface'])['direct_movement']
-                      for c in runner['active_conditions'])
+        penalty, condition_direct = self.condition_movement(runner, segment)
+        direct += condition_direct
         result = (sum(card_effort(c) for c in cards) + installed + event_bonus
                   + self.cfg['pace'][runner['pace']]['modifier'] - penalty
                   - (0 if runner['quarter_mile_space'] >= course_end else difficulties[index]))
@@ -1426,6 +1440,13 @@ class Sim:
                                ('Cramp', 'Twisted Ankle', 'Heat Exhaustion', 'Nausea')
                                and (c['id'] not in future or future[c['id']]['effective_severity'] == 0))
             score += min(remaining, 24) / 24 * min(14, 2 * reduction + caps_removed)
+        if plan and plan['action'] in ('fuel', 'attach', 'training') and self.cfg.get('condition_movement_per_condition'):
+            segment = self.course[min(setup_baseline['quarter_mile_space'] // 4, len(self.course) - 1)]
+            saved = (self.condition_movement(setup_baseline, segment)[0]
+                     - self.condition_movement(prepared, segment)[0])
+            if saved:
+                # This turn's gain is already in `moved`; later turns are discounted by half.
+                score += progress_weight * 0.5 * saved * min(max(0, turns - 1), 8)
         event_gain = self.known_event_energy(cards)
         energy = (max(0, setup_baseline['energy']) if condition_reference is not None else
                   max(0, paid['energy'] - movement_result['staged_energy_cost']) +
@@ -1943,6 +1964,33 @@ class Sim:
                   'paid': paid, 'will_used': will_used, 'will_shortfall': shortfall if will_used else 0,
                   'movement_cost': movement_cost, 'energy_after': runner['energy']})
         return cost, will_used
+
+    def condition_movement(self, runner, segment):
+        """Condition penalty to the Movement Result and Direct Movement from Condition Effects.
+
+        Playtest option severity_movement_divisor: total active Severity subtracts from the
+        Movement Result (Movement = Effort + Pace + bonuses - Difficulty - Severity);
+        1 = full Severity, 2 = half (rounded up). Gear or Fuel that lowers Severity adds movement.
+        condition_direct_effects false drops the printed -> (Direct Movement) Condition Effects.
+        """
+        effects = [condition_effects(c, runner['pace'], segment['surface']) for c in runner['active_conditions']]
+        penalty = sum(e['effort_penalty'] for e in effects)
+        divisor = self.cfg.get('severity_movement_divisor')
+        if divisor:
+            total = sum(c.get('effective_severity', 0) for c in runner['active_conditions'])
+            penalty += -(-total // divisor)
+        per_condition = self.cfg.get('condition_movement_per_condition')
+        if per_condition:
+            # Option A: a flat penalty per active Condition (Severity above 0), capped.
+            untreated_only = self.cfg.get('condition_movement_untreated_only')
+            active = sum(1 for c in runner['active_conditions'] if c.get('effective_severity', 0) > 0
+                         and not (untreated_only and condition_treated(c)))
+            flat = active * per_condition
+            cap = self.cfg.get('condition_movement_cap')
+            penalty += flat if cap is None else min(flat, cap)
+        direct = (sum(e['direct_movement'] for e in effects)
+                  if self.cfg.get('condition_direct_effects', True) else 0)
+        return penalty, direct
 
     def movement_effort_bonus(self, runner, segment):
         # Printed rules: installed effects produce Energy or Difficulty changes, never
@@ -2675,14 +2723,12 @@ class Sim:
         segment = self.course[start_index]
         installed_bonus, installed_sources = self.movement_effort_bonus(runner, segment)
         event_effort_bonus, direct, ignore_difficulty = self.event_current_effects(runner, played)
-        condition_penalty = sum(condition_effects(condition, runner['pace'], segment['surface'])['effort_penalty']
-                                for condition in runner['active_conditions'])
+        condition_penalty, condition_direct = self.condition_movement(runner, segment)
         training_titles = self.installed_titles(runner, 'training')
         difficulties = [(0 if ignore_difficulty else effective_difficulty(
             course_segment, runner['active_conditions'], training_titles,
             course_event_bonus(self.course_events, course_segment['mile']))) for course_segment in self.course]
-        direct += sum(condition_effects(c, runner['pace'], segment['surface'])['direct_movement']
-                      for c in runner['active_conditions'])
+        direct += condition_direct
         effort = sum(card_effort(card) for card in played)
         start_difficulty = 0 if at_finish_extension else difficulties[start_index]
         result_value = (effort + installed_bonus + event_effort_bonus
