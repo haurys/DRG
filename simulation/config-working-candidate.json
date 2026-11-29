@@ -9,7 +9,7 @@
   "exchange_limit": 3,
   "starting_energy": 18,
   "forecast": "random",
-  "race_cards_path": "simulation/variants/race_cards-weather-gear.json",
+  "race_cards_path": "simulation/variants/race_cards-coverage.json",
   "pace": {
     "Easy": {
       "modifier": 0,
@@ -32,7 +32,7 @@
   "movement_model": "A",
   "movement_formula_assumption": "total_effort + pace_modifier - current_difficulty",
   "difficulty_transition_rule": "stop at each Difficulty boundary; carry positive excess Movement Result; adjust by new Difficulty minus previous Difficulty",
-  "condition_draw_rule": "no active-condition maximum; reveal/place immediately and continue replacement draw",
+  "condition_draw_rule": "at most 3 active Conditions; a 4th drawn Condition replaces the lowest-Severity one (ties keep the existing three)",
   "deck_exhaustion_rule": "shuffle eligible discard into draw pile with seeded RNG; exclude every card still in play",
   "marathon_gut_provisional_thresholds": {
     "10": {
@@ -62,5 +62,12 @@
   "free_movement_effort_max": 3,
   "difficulty_divisor": 2,
   "training_effort_bonus": 1,
-  "gear_difficulty_reduction": 1
+  "gear_difficulty_reduction": 1,
+  "aid_remedies_add": [
+    "Cold Chills"
+  ],
+  "condition_limit": 3,
+  "condition_movement_per_condition": 1,
+  "condition_movement_untreated_only": true,
+  "condition_direct_effects": false
 }
