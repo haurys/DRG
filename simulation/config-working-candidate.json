@@ -9,7 +9,8 @@
   "exchange_limit": 3,
   "starting_energy": 18,
   "forecast": "random",
-  "race_cards_path": "simulation/variants/race_cards-coverage.json",
+  "race_cards_path": "simulation/variants/race_cards-conditions-proposed.json",
+  "condition_rules": "proposed",
   "pace": {
     "Easy": {
       "modifier": 0,
