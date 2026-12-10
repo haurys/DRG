@@ -1,4 +1,4 @@
-> **Working candidate — Conditions** (`simulation/config-working-candidate.json`): a runner may have at most **three** active Conditions; when a fourth is drawn, discard the one with the lowest Severity (a tie discards the new one), along with any Gear attached to it. Each **untreated** active Condition subtracts **1** from the Movement Result (at most −3). A Condition is treated once Gear is attached to it or Fuel, Training or a station has lowered its Severity; it need not reach 0. The printed −→ Condition effects are removed: Dead Legs becomes ▶▶/▶▶▶: −⚡, Side Stitch ▶▶▶: −⚡, Hot Spot has no extra effect, and Gashed Knee becomes Severity 4 with Trail: +2. Every Condition has a preventing card and a treatment; Recovery Sleeves becomes Elastic Wrap (Twisted Ankle or Gashed Knee: −2), and Aid also removes Cold Chills. See [Conditions](DRG-Conditions.md) and the Gear, Fuel and Training lists. Other working-candidate settings (18 starting Energy, the Race Day Forecast, the Pace values and halved Difficulty) are in that config file and are not yet written into this rulebook.
+> **Working candidate:** the current design candidate is `simulation/config-working-candidate.json`. Its rules are in [Working candidate rules](#working-candidate-rules) below and take precedence over any conflicting rule later in this document, including the Stage 3 and Stage 2R notes.
 
 > **Stage 3 improvement candidate override:** The frozen text below records earlier rules. The active candidate draws up to two normal Race cards at Replenishment without exceeding six. One Treat/Prepare opportunity may occur before or after the combined Movement action. Movement must include at least one card, and completed payment, distance, Events, milestones, and Gut Checks cannot be changed retroactively. Finish or failed Marathon Gut Check interrupts the turn before post-Movement Treat/Prepare. Slot Movement may vacate a slot for a replacement installed afterward; the replacement begins its installation clock then. The Stage 2R Pace and Stopped Runner override still applies.
 
@@ -7,6 +7,73 @@
 # Downtown Running Game — Canonical Playtest Rules
 
 Status: **current v1.4 candidate for designer review**; v1.3.2 is the committed baseline. This Markdown remains the human-readable authority. The live race path in `engine/simulate.py` is synchronized for the integrated systems covered by bounded end-to-end tests; files under `output/` remain historical until the authorized single deterministic marathon audit. See [Rules Review](DRG-Rules-Review.md) for unresolved non-blocking physical-game questions and documented simulator policies.
+
+## Working candidate rules
+
+These rules are set in `simulation/config-working-candidate.json` and override the conflicting rules elsewhere in this document. Everything not listed here (turn order, two card plays, Treat/Prepare, Packs, Will, Gut Checks, stations, Finish) works as written below. Simulation results with these rules: the last runner finishes around round 16 at 4–8 players, and 98–100% of runners finish.
+
+### Setup
+
+- **Starting Energy: 18.** There is no maximum; Energy never goes below 0.
+- **Starting hand: 6 cards.** At Replenish, draw up to **two** normal Race cards without going over six.
+- **Race Day Forecast.** Before the race, draw one Forecast card at random and reveal it. It sets the weather for the whole race (see [Race Day Forecast](#race-day-forecast)).
+- **Card set:** the 108 Race cards with the working-candidate text in [Training](DRG-Training.md), [Gear](DRG-Gear.md), [Fuel](DRG-Fuel.md) and [Conditions](DRG-Conditions.md) (`simulation/variants/race_cards-conditions-proposed.json`).
+
+### Pace
+
+| Pace | Movement bonus | Energy | When you can choose it |
+|---|---:|---|---|
+| Easy ▷ | +0 | **Gain 1 ⚡** | Only at 3 Energy or less, or when no other Pace is legal |
+| Steady ▶ | +1 | 0 | Any time |
+| Race ▶▶ | +3 | 1 ⚡ | Any time |
+| Push ▶▶▶ | +4 | 2 ⚡ | Any time |
+
+Pack preservation, Training and Gear still reduce the Pace Energy cost as written, to a minimum of 0. Condition Effects that add Energy at a Pace still apply.
+
+### Movement
+
+**Movement Result = Effort from your one or two Movement cards + Pace bonus + installed bonuses + Event bonuses − Course Difficulty − 1 for each untreated Condition.**
+
+- **Each 1 of Movement Result moves one quarter-mile space.** This replaces the two-Effort-per-quarter-mile table under Effort, Movement, and Course. At each one-mile boundary, spend 1 Movement Result per quarter-mile already moved and adjust the remainder by the change in Difficulty, as written below.
+- **Course Difficulty is halved, rounded up.** A printed Difficulty of 3 counts as 2; 1 counts as 1; 0 stays 0.
+- **Installed Training: +1 each.** Each installed Training card adds +1 to the Movement Result, in addition to its printed Effect.
+- **Equipped Gear: +1 each, up to the Difficulty.** Each equipped Gear card cancels 1 Difficulty on the mile where Movement starts, but never more than that mile's Difficulty. Attached Gear does not count.
+- **Movement card Energy cost:** Effort 1–3 costs 0, 4–6 costs 1 ⚡, 7+ costs 2 ⚡⚡ (unchanged).
+- Direct Movement (→) from Events still applies after the Movement Result. Condition cards no longer print → effects.
+
+### Conditions
+
+- **At most three active Conditions.** When a fourth is drawn, discard the one with the lowest Severity. If the new one ties for lowest, discard it and keep the existing three. Gear attached to a discarded Condition is discarded with it.
+- **−1 Movement Result for each untreated Condition.** A Condition is treated once Gear is attached to it, or Fuel, Training or a station has lowered its Severity. It does not have to reach 0.
+- **Every Condition can be prevented and treated.** Prevention works while the card is in a Gear slot or installed Training slot: the drawn Condition is discarded and you draw a replacement. Aid also removes Cold Chills.
+- **Revised cards:** Dead Legs ▶▶/▶▶▶: −⚡; Side Stitch ▶▶▶: −⚡; Hot Spot has no extra effect; Gashed Knee is Severity 4 with Trail: +2; Recovery Sleeves becomes Elastic Wrap (Twisted Ankle or Gashed Knee: −2).
+
+The full card list, Severity ranking and prevention/treatment table are in [Conditions](DRG-Conditions.md).
+
+### Race Day Forecast
+
+Draw one of the eight Forecast cards at random before the race. Weather costs each runner **1 Energy at each Water station** (miles 4, 8, 12, 16, 20 and 24) while it applies. Equipped Gear that protects against that weather blocks the loss; some Forecasts also raise a Condition's Severity by 1 when it is drawn.
+
+| Forecast | Weather | Effect |
+|---|---|---|
+| Perfect Day | — | No weather. |
+| Cool & Clear | — | No weather. |
+| Warm & Sunny | Sun | −⚡ at each Water station. Heat Exhaustion +1 Severity. |
+| Hot & Humid | Heat | −⚡ at each Water station. Heat Exhaustion and Dehydrated +1 Severity. |
+| Late-Day Heat | Heat | From mile 13, −⚡ at each Water station. |
+| Cold & Rainy | Rain | −⚡ at each Water station. Cold Chills +1 Severity. |
+| Frigid Start | Cold | Through mile 12, −⚡ at each Water station. Cold Chills +1 Severity. |
+| Blustery | Wind | −⚡ at each Water station. Runners in a Pack are sheltered. |
+
+| Weather | Protected by (equipped) |
+|---|---|
+| Sun | Glare Shades |
+| Heat | Singlet, All-Weather Cap, Tech Shirt |
+| Rain | All-Weather Cap, Weather Shell |
+| Cold | Tech Shirt, Weather Shell |
+| Wind | Weather Shell; or being in a Pack |
+
+The Forecast cards are stored in `simulation/variants/forecast_cards.json`.
 
 ## Authority and vocabulary
 
@@ -87,7 +154,7 @@ Events may be played only during Movement. Their MOVEMENT mode uses printed Effo
 
 ## Conditions, Training, Gear, Fuel — FROZEN
 
-Condition state has immutable Base Severity, permanently treated Current Severity, and Effective Severity after temporary suppression (minimum zero). All penalties/restrictions apply only when Effective Severity is positive. Hot Spot, Side Stitch, and Dead Legs subtract 1 direct Movement at Race/Push while active; Gashed Knee subtracts 1 direct Movement unconditionally; Sore Feet adds 2 Difficulty on Concrete/Asphalt while active. **Working candidate:** these direct Movement effects are replaced by −1 Movement Result for each untreated Condition, with a three-Condition limit; see the note at the top and [Conditions](DRG-Conditions.md). Named remedies set Current Severity to zero; Aid remedies Nausea/Gashed Knee and reduces Twisted Ankle Severity by 3 or Heat Exhaustion by 4. Nonpersistent Conditions at zero discard; persistent ones remain managed. Gear suppression changes only Effective Severity and rebounds when removed. Anti-Chafe prevents only a new Hot Spot. Compression Sleeves may be slotted, where they prevent a new Cramp or Tight Calf, or attached to a Tight Calf (Severity −2); they never attach to a Cramp.
+Condition state has immutable Base Severity, permanently treated Current Severity, and Effective Severity after temporary suppression (minimum zero). All penalties/restrictions apply only when Effective Severity is positive. Hot Spot, Side Stitch, and Dead Legs subtract 1 direct Movement at Race/Push while active; Gashed Knee subtracts 1 direct Movement unconditionally; Sore Feet adds 2 Difficulty on Concrete/Asphalt while active. **Working candidate:** these direct Movement effects are replaced by −1 Movement Result for each untreated Condition, with a three-Condition limit; see [Working candidate rules](#working-candidate-rules) and [Conditions](DRG-Conditions.md). Named remedies set Current Severity to zero; Aid remedies Nausea/Gashed Knee and reduces Twisted Ankle Severity by 3 or Heat Exhaustion by 4. Nonpersistent Conditions at zero discard; persistent ones remain managed. Gear suppression changes only Effective Severity and rebounds when removed. Anti-Chafe prevents only a new Hot Spot. Compression Sleeves may be slotted, where they prevent a new Cramp or Tight Calf, or attached to a Tight Calf (Severity −2); they never attach to a Cramp.
 
 Training has two slots. Persistent remains until replaced; Temporary(N) occupies a slot for N runner turns, with installation turn = Turn 1 and legal same-turn benefit. Replacing uses Treat/Prepare plus one new card play. Training never attaches. Gear has two normal Equipped slots, at most one Equipped Footwear, and compatible attachments outside normal slots, one job per physical card and normally one attached Gear per Condition. The machine-readable `is_footwear` flag enforces the sole footwear restriction: Road Trainers, Cushion Trainers, Trail Shoes, Tempo Trainers, and Carbon Racers count; Running Socks do not. Broad Gear categories are descriptive and create no other slot restrictions. An equipped Gear may be committed to compatible Condition treatment using Treat/Prepare, but an attached card cannot be moved, traded, slotted, played for Effort, or reassigned. When its Condition is completely removed, discard its attachments; mere partial reduction or persistent zero Severity does not release them. Replaced slotted cards discard and the new installation begins a fresh two-turn commitment. Temporary Gear counts installation turn as Turn 1; removed suppression rebounds. Fuel returns to eligible discard after Effect use and provides either +2 Energy or its printed remedy/Severity branch, never both. Nausea prints **“Cannot use Fuel”**: while active it prohibits Fuel **Effect** use, but a Fuel card may still be played for legal Movement with printed Effort and normal Movement Energy. Training Condition reductions occur once on installation to one eligible active Condition, and on later acquisition under the existing stacking rule. Hydration Belt gains +1 Energy at each applicable Water opportunity, not each runner-turn. Hot Spell and Cold Snap stage a one-round 1-Energy loss for the playing runner; matching equipped weather protection prevents that loss, and Pack preservation does not affect it. Helpful Runner gives another Runner +1 Energy without transferring the card. Detailed per-card entries are in the linked family files.
 

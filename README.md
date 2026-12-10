@@ -17,7 +17,7 @@ The supplied simulation configuration is historical. Do not run a formal maratho
 
 ## Working candidate
 
-`simulation/config-working-candidate.json` is the current design candidate. Its Condition rules are documented in [Conditions](DRG-Conditions.md): at most three active Conditions (the lowest Severity is discarded), −1 Movement Result for each untreated Condition, and revised Condition cards. Its card file is `simulation/variants/race_cards-conditions-proposed.json`; the Gear, Fuel, Training and combined card lists show that text, while `data/race_cards.json` and `data/Race-Cards.md` keep the printed baseline. Its 18 starting Energy, Race Day Forecast, Pace values and halved Difficulty are set in the config file and not yet written into the rulebook.
+`simulation/config-working-candidate.json` is the current design candidate. Its Condition rules are documented in [Conditions](DRG-Conditions.md): at most three active Conditions (the lowest Severity is discarded), −1 Movement Result for each untreated Condition, and revised Condition cards. Its card file is `simulation/variants/race_cards-conditions-proposed.json`; the Gear, Fuel, Training and combined card lists show that text, while `data/race_cards.json` and `data/Race-Cards.md` keep the printed baseline. All of its rule changes (18 starting Energy, Race Day Forecast, Pace values, Movement, halved Difficulty and Conditions) are written up in the rulebook's [Working candidate rules](DRG-Canonical-Playtest-Rules.md#working-candidate-rules) section.
 
 ## Frozen 108-card redesign
 
