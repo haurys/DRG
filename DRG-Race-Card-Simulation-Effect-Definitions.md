@@ -481,3 +481,53 @@ For every Effect resolution, log enough information to reconstruct the result:
 - final Gut Check total
 
 The purpose of this document is to eliminate reliance on interpretation of compact printed Effect text during simulation.
+
+---
+
+# Working candidate — Condition rules and changed cards
+
+`simulation/config-working-candidate.json` uses `simulation/variants/race_cards-conditions-proposed.json` with `condition_rules: "proposed"`, `condition_limit: 3`, `condition_movement_per_condition: 1`, `condition_movement_untreated_only: true` and `condition_direct_effects: false`. These definitions apply there; the sections above still define the printed baseline.
+
+## Condition rules
+
+- **Limit.** At most three active Conditions. When a fourth is acquired (after prevention), compare Effective Severity: discard the lowest. If the new Condition ties for or is the lowest, discard it and keep the existing three. Gear attached to a discarded Condition is discarded.
+- **Untreated penalty.** Subtract 1 from the Movement Result for each active Condition with Effective Severity above 0 that is untreated. A Condition is treated when Gear suppression is above 0, or Current Severity is below Base Severity (lowered by Fuel, Training, or a station).
+- **No direct Movement effects.** The printed −→ Condition effects do not apply.
+
+## Changed Condition cards
+
+| Qty | Severity | Title | Printed Effect | Simulation Definition |
+|---:|---:|---|---|---|
+| 1 | 5 | Dead Legs | `▶▶/▶▶▶: -⚡` | While active with Effective Severity above 0 and runner is at Race or Push Pace, lose 1 additional Energy once per runner-turn. |
+| 2 | 2 | Hot Spot | `No extra effect` | No effect beyond the untreated-Condition penalty. |
+| 1 | 4 | Nausea | `Cannot use Fuel (except to remedy Nausea)` | While active with Effective Severity above 0, Fuel Effects are unavailable except Orange Slice used to remedy Nausea. Fuel Movement remains legal. |
+| 1 | 4 | Gashed Knee | `Trail: +2` | While active with Effective Severity above 0, increase Difficulty by 2 on a Trail route before Movement conversion. Lasts; Aid sets it to 0. |
+| 1 | 3 | Side Stitch | `▶▶▶: -⚡` | While active with Effective Severity above 0 and runner is at Push Pace, lose 1 additional Energy once per runner-turn. |
+| 1 | 8 | Heat Exhaustion | `Max ▶` | Unchanged: maximum legal Pace is Steady. Wording only. |
+
+## Changed Gear, Fuel and Training cards
+
+"Prevent X" applies while the card is in a normal Gear slot or installed Training slot: an acquired X is discarded and the runner draws a replacement. "X: -2" on Gear is an attachment that suppresses X's Effective Severity by 2.
+
+| ID | Title | Printed Effect | Added definition |
+|---|---|---|---|
+| GE-003 | Running Socks | `Slotted: Prevent Blister; Blister: -2` | Slotted: prevent Blister. Or attach to a Blister (−2). |
+| GE-004 | Cushion Trainers | `▶: +⚡; Prevent Dead Legs` | Slotted: prevent Dead Legs. |
+| GE-005 | Trail Shoes | `Trail: +⚡⚡; Prevent Twisted Ankle` | Slotted: prevent Twisted Ankle. |
+| GE-006 | All-Weather Cap | `No -⚡ Heat/Rain; Prevent Heat Exhaustion` | Slotted: prevent Heat Exhaustion. |
+| GE-008 | Tech Shirt | `No -⚡ Cold/Heat; Prevent Cold Chills` | Slotted: prevent Cold Chills. |
+| GE-010 | Glare Shades | `No -⚡ Sun; Prevent Gashed Knee` | Slotted: prevent Gashed Knee. |
+| GE-012 | Hydration Belt | `+⚡ at Water; Prevent Dehydrated` | Slotted: prevent Dehydrated. |
+| GE-013 | Weather Shell | `No -⚡ Cold/Rain/Wind; Slotted: Prevent Cold Chills; Cold Chills: -2` | Slotted: prevent Cold Chills. Or attach to Cold Chills (−2). |
+| GE-014 | Anti-Chafe | `Slotted: Prevent Hot Spot; Hot Spot: -2` | Slotted: prevent Hot Spot. Or attach to a Hot Spot (−2). |
+| GE-015 | Singlet | `No -⚡ Heat; Prevent Heat Exhaustion` | Slotted: prevent Heat Exhaustion. |
+| GE-017 | Elastic Wrap | `Twisted Ankle or Gashed Knee: -2` | Replaces Recovery Sleeves. Attach to one active Twisted Ankle or Gashed Knee (−2). |
+| GE-019 | Compression Sleeves | `Slotted: Prevent Cramp/Tight Calf; Tight Calf: -2` | Unchanged from the printed baseline. |
+| GE-020 | Support Insoles | `Concrete: +⚡; Slotted: Prevent Sore Feet; Sore Feet: -2` | Slotted: prevent Sore Feet. Or attach to Sore Feet (−2). |
+| FU-004, FU-005 | Energy Chews | `+⚡⚡ or Dead Legs: -2` | Effect: +2 Energy, or lower Dead Legs Current Severity by 2. |
+| FU-013–FU-015 | Sports Drink | `+⚡⚡ or Remedy Side Stitch` | Effect: +2 Energy, or remedy Side Stitch. |
+| FU-021 | Orange Slice | `+⚡⚡ or Remedy Nausea (usable with Nausea)` | Effect: +2 Energy, or remedy Nausea; the remedy branch is legal while Nausea is active. |
+| TR-001, TR-002 | Long Run | `▶▶: No -⚡; Prevent Nausea; Dead Legs: -2` | Installed: prevent Nausea. |
+| TR-013, TR-014 | Pace Practice | `▶: No -⚡; Prevent Side Stitch; Side Stitch: -2` | Installed: prevent Side Stitch. |
+
+Aid also remedies Cold Chills (`aid_remedies_add: ["Cold Chills"]`).

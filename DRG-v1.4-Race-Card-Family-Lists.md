@@ -12,14 +12,16 @@ Read the family tables for printed values. The change ledger identifies every v1
 
 There are 20 Training, 20 Gear, 22 Fuel, 30 Event, and 16 Condition cards. Fourteen physical cards receive title-only changes; Nausea receives a wording-only clarification and three Gear categories are corrected. No printed Effect, Effort, Energy, or Severity changes in this candidate.
 
+> **Working candidate:** the family tables below show the card text used by `simulation/config-working-candidate.json` (`simulation/variants/race_cards-conditions-proposed.json`): Condition prevention and treatment on Gear, Fuel and Training, Elastic Wrap in place of Recovery Sleeves, and the revised Condition cards. The change ledger further down records the earlier v1.4 title edits only. See [Conditions](DRG-Conditions.md).
+
 ## Training (20 cards)
 
 An installed Training card can provide its printed Effect immediately. After two complete runner turns, it can instead be sacrificed from its slot for Effort; the Effect ends first. Duplicate titles are separate physical cards.
 
 | ID | Title | Effort | Move Energy | Exact Effect | Course | Pace | Condition | Copies | Title edit | Effect edit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TR-001 | Long Run | 7 | 2 | ▶▶: No -⚡; Dead Legs: -2 | — | Race | Dead Legs | 2 | No | No |
-| TR-002 | Long Run | 7 | 2 | ▶▶: No -⚡; Dead Legs: -2 | — | Race | Dead Legs | 2 | No | No |
+| TR-001 | Long Run | 7 | 2 | ▶▶: No -⚡; Prevent Nausea; Dead Legs: -2 | — | Race | Dead Legs, Nausea | 2 | No | No |
+| TR-002 | Long Run | 7 | 2 | ▶▶: No -⚡; Prevent Nausea; Dead Legs: -2 | — | Race | Dead Legs, Nausea | 2 | No | No |
 | TR-003 | Base Miles | 6 | 1 | Steady: +⚡; Dead Legs/Tight Calf: -1 | — | Steady | — | 1 | No | No |
 | TR-004 | Negative Split | 8 | 2 | ▶▶: +⚡ | — | Race | — | 1 | No | No |
 | TR-005 | Tempo Run | 6 | 1 | ▶: +⚡ | — | Steady | — | 2 | No | No |
@@ -30,8 +32,8 @@ An installed Training card can provide its printed Effect immediately. After two
 | TR-010 | Hill Repeats | 7 | 2 | Incline: -2; Steep Incline: -1 | Incline, Steep Incline | — | — | 2 | No | No |
 | TR-011 | Strength Training | 5 | 1 | Gut Check: +1; Cramp/Tight Calf: -1 | — | — | — | 2 | No | No |
 | TR-012 | Strength Training | 5 | 1 | Gut Check: +1; Cramp/Tight Calf: -1 | — | — | — | 2 | No | No |
-| TR-013 | Pace Practice | 6 | 1 | ▶: No -⚡; Side Stitch: -2 | — | Steady | Side Stitch | 2 | Yes | No |
-| TR-014 | Pace Practice | 6 | 1 | ▶: No -⚡; Side Stitch: -2 | — | Steady | Side Stitch | 2 | Yes | No |
+| TR-013 | Pace Practice | 6 | 1 | ▶: No -⚡; Prevent Side Stitch; Side Stitch: -2 | — | Steady | Side Stitch | 2 | Yes | No |
+| TR-014 | Pace Practice | 6 | 1 | ▶: No -⚡; Prevent Side Stitch; Side Stitch: -2 | — | Steady | Side Stitch | 2 | Yes | No |
 | TR-015 | Trail Runs | 5 | 1 | Trail: +⚡ | Trail | — | — | 2 | Yes | No |
 | TR-016 | Trail Runs | 5 | 1 | Trail: +⚡ | Trail | — | — | 2 | Yes | No |
 | TR-017 | Form Drills | 4 | 1 | Flat: +⚡; Hot Spot/Sore Feet: -1 | Flat | — | — | 1 | No | No |
@@ -49,24 +51,24 @@ Equipped Gear occupies one of two normal slots; only one footwear item may be eq
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | GE-001 | Road Trainers | 7 | 2 | Asphalt: +⚡ | Footwear | Yes | 2 | Asphalt | — | — | Yes | No |
 | GE-002 | Road Trainers | 7 | 2 | Asphalt: +⚡ | Footwear | Yes | 2 | Asphalt | — | — | Yes | No |
-| GE-003 | Running Socks | 4 | 1 | Blister: -2 | Apparel | No | 1 | — | — | Blister | No | No |
-| GE-004 | Cushion Trainers | 6 | 1 | ▶: +⚡ | Footwear | Yes | 1 | — | — | — | Yes | No |
-| GE-005 | Trail Shoes | 7 | 2 | Trail: +⚡⚡ | Footwear | Yes | 1 | Trail | — | — | No | No |
-| GE-006 | All-Weather Cap | 5 | 1 | No -⚡ for Heat/Rain | Apparel | No | 1 | — | Heat, Rain | — | Yes | No |
+| GE-003 | Running Socks | 4 | 1 | Slotted: Prevent Blister; Blister: -2 | Apparel | No | 1 | — | — | Blister | No | No |
+| GE-004 | Cushion Trainers | 6 | 1 | ▶: +⚡; Prevent Dead Legs | Footwear | Yes | 1 | — | — | Dead Legs | Yes | No |
+| GE-005 | Trail Shoes | 7 | 2 | Trail: +⚡⚡; Prevent Twisted Ankle | Footwear | Yes | 1 | Trail | — | Twisted Ankle | No | No |
+| GE-006 | All-Weather Cap | 5 | 1 | No -⚡ Heat/Rain; Prevent Heat Exhaustion | Apparel | No | 1 | — | Heat, Rain | Heat Exhaustion | Yes | No |
 | GE-007 | Tempo Trainers | 7 | 2 | ▶/▶▶: +⚡ (5 Rounds) | Footwear | Yes | 1 | — | — | — | Yes | No |
-| GE-008 | Tech Shirt | 4 | 1 | No -⚡ for Cold/Heat | Apparel | No | 1 | — | Cold, Heat | — | No | No |
+| GE-008 | Tech Shirt | 4 | 1 | No -⚡ Cold/Heat; Prevent Cold Chills | Apparel | No | 1 | — | Cold, Heat | Cold Chills | No | No |
 | GE-009 | Split Shorts | 5 | 1 | ▶: +⚡ | Apparel | No | 1 | — | — | — | Yes | No |
-| GE-010 | Glare Shades | 4 | 1 | No -⚡ | Accessory | No | 1 | — | Sun | — | Yes | No |
+| GE-010 | Glare Shades | 4 | 1 | No -⚡ Sun; Prevent Gashed Knee | Accessory | No | 1 | — | Sun | Gashed Knee | Yes | No |
 | GE-011 | Carbon Racers | 8 | 2 | ▶▶/▶▶▶: +⚡⚡ (3 Rounds) | Footwear | Yes | 1 | — | — | — | No | No |
-| GE-012 | Hydration Belt | 6 | 1 | +⚡ | Accessory | No | 1 | — | — | — | No | No |
-| GE-013 | Weather Shell | 6 | 1 | No -⚡ for Cold/Rain/Wind | Accessory | No | 1 | — | Cold, Rain, Wind | — | Yes | No |
-| GE-014 | Anti-Chafe | 5 | 1 | Prevent Hot Spot | Support | No | 1 | — | — | Hot Spot | No | No |
-| GE-015 | Singlet | 5 | 1 | No -⚡ Heat | Support | No | 1 | — | Heat | — | No | No |
+| GE-012 | Hydration Belt | 6 | 1 | +⚡ at Water; Prevent Dehydrated | Accessory | No | 1 | — | — | Dehydrated | No | No |
+| GE-013 | Weather Shell | 6 | 1 | No -⚡ Cold/Rain/Wind; Slotted: Prevent Cold Chills; Cold Chills: -2 | Accessory | No | 1 | — | Cold, Rain, Wind | Cold Chills | Yes | No |
+| GE-014 | Anti-Chafe | 5 | 1 | Slotted: Prevent Hot Spot; Hot Spot: -2 | Support | No | 1 | — | — | Hot Spot | No | No |
+| GE-015 | Singlet | 5 | 1 | No -⚡ Heat; Prevent Heat Exhaustion | Support | No | 1 | — | Heat | Heat Exhaustion | No | No |
 | GE-016 | Pace Watch | 8 | 2 | +⚡ (2 Rounds) | Technology | No | 1 | — | — | — | Yes | No |
-| GE-017 | Recovery Sleeves | 5 | 1 | Tight Calf: -1 | Technology | No | 1 | — | — | Tight Calf | No | No |
+| GE-017 | Elastic Wrap | 5 | 1 | Twisted Ankle or Gashed Knee: -2 | Technology | No | 1 | — | — | Twisted Ankle, Gashed Knee | No | No |
 | GE-018 | Pace Band | 6 | 1 | Gut Check: +2 | Technology | No | 1 | — | — | — | No | No |
 | GE-019 | Compression Sleeves | 5 | 1 | Slotted: Prevent Cramp/Tight Calf; Tight Calf: -2 | Support | No | 1 | — | — | Cramp, Tight Calf | No | No |
-| GE-020 | Support Insoles | 6 | 1 | Concrete: +⚡ | Support | No | 1 | Concrete | — | — | Yes | No |
+| GE-020 | Support Insoles | 6 | 1 | Concrete: +⚡; Slotted: Prevent Sore Feet; Sore Feet: -2 | Support | No | 1 | Concrete | — | Sore Feet | Yes | No |
 
 **Gear metadata:** `is_footwear` alone enforces the one-footwear rule. The broad `category` column is descriptive. Running Socks (GE-003) is Apparel and not footwear; Tempo Trainers (GE-007) and Carbon Racers (GE-011) are Footwear. No Apparel/Accessory/Support/Technology limit is created.
 
@@ -81,8 +83,8 @@ Fuel Effects use Treat/Prepare. Nausea blocks Effect use, including remedy; it n
 | FU-001 | Energy Gel | 3 | 0 | +⚡⚡ | 2 | — | No | Effect blocked; Movement legal |
 | FU-002 | Energy Gel | 5 | 1 | +⚡⚡ | 2 | — | No | Effect blocked; Movement legal |
 | FU-003 | Energy Gel | 7 | 2 | +⚡⚡ | 2 | — | No | Effect blocked; Movement legal |
-| FU-004 | Energy Chews | 4 | 1 | +⚡⚡ | 2 | — | No | Effect blocked; Movement legal |
-| FU-005 | Energy Chews | 6 | 1 | +⚡⚡ | 2 | — | No | Effect blocked; Movement legal |
+| FU-004 | Energy Chews | 4 | 1 | +⚡⚡ or Dead Legs: -2 | 2 | Dead Legs | Yes | Effect blocked; Movement legal |
+| FU-005 | Energy Chews | 6 | 1 | +⚡⚡ or Dead Legs: -2 | 2 | Dead Legs | Yes | Effect blocked; Movement legal |
 | FU-006 | Banana | 3 | 0 | +⚡⚡ or Tight Calf: -2 | 2 | Tight Calf | Yes | Effect blocked; Movement legal |
 | FU-007 | Banana | 5 | 1 | +⚡⚡ or Tight Calf: -2 | 2 | Tight Calf | Yes | Effect blocked; Movement legal |
 | FU-008 | Snack Bar | 4 | 1 | +⚡⚡ | 2 | — | No | Effect blocked; Movement legal |
@@ -90,15 +92,15 @@ Fuel Effects use Treat/Prepare. Nausea blocks Effect use, including remedy; it n
 | FU-010 | Water Bottle | 2 | 0 | +⚡⚡ or Heat Exhaustion: -2 | 2 | Heat Exhaustion | Yes | Effect blocked; Movement legal |
 | FU-011 | Water Bottle | 4 | 1 | +⚡⚡ or Heat Exhaustion: -2 | 2 | Heat Exhaustion | Yes | Effect blocked; Movement legal |
 | FU-012 | Water Bottle | 6 | 1 | +⚡⚡ or Heat Exhaustion: -2 | 2 | Heat Exhaustion | Yes | Effect blocked; Movement legal |
-| FU-013 | Sports Drink | 3 | 0 | +⚡⚡ | 2 | — | No | Effect blocked; Movement legal |
-| FU-014 | Sports Drink | 5 | 1 | +⚡⚡ | 2 | — | No | Effect blocked; Movement legal |
-| FU-015 | Sports Drink | 7 | 2 | +⚡⚡ | 2 | — | No | Effect blocked; Movement legal |
+| FU-013 | Sports Drink | 3 | 0 | +⚡⚡ or Remedy Side Stitch | 2 | Side Stitch | Yes | Effect blocked; Movement legal |
+| FU-014 | Sports Drink | 5 | 1 | +⚡⚡ or Remedy Side Stitch | 2 | Side Stitch | Yes | Effect blocked; Movement legal |
+| FU-015 | Sports Drink | 7 | 2 | +⚡⚡ or Remedy Side Stitch | 2 | Side Stitch | Yes | Effect blocked; Movement legal |
 | FU-016 | Electrolytes | 4 | 1 | +⚡⚡ or Remedy Dehydrated | 2 | Dehydrated | Yes | Effect blocked; Movement legal |
 | FU-017 | Electrolytes | 6 | 1 | +⚡⚡ or Remedy Dehydrated | 2 | Dehydrated | Yes | Effect blocked; Movement legal |
 | FU-018 | Electrolytes | 8 | 2 | +⚡⚡ or Remedy Dehydrated | 2 | Dehydrated | Yes | Effect blocked; Movement legal |
 | FU-019 | Salt Tabs | 5 | 1 | +⚡⚡ or Remedy Cramp | 2 | Cramp | Yes | Effect blocked; Movement legal |
 | FU-020 | Salt Tabs | 7 | 2 | +⚡⚡ or Remedy Cramp | 2 | Cramp | Yes | Effect blocked; Movement legal |
-| FU-021 | Orange Slice | 3 | 0 | +⚡⚡ | 2 | — | No | Effect blocked; Movement legal |
+| FU-021 | Orange Slice | 3 | 0 | +⚡⚡ or Remedy Nausea (usable with Nausea) | 2 | Nausea | Yes | Remedy Nausea allowed; Movement legal |
 | FU-022 | Gummy Bears | 8 | 2 | +⚡⚡ | 2 | — | No | Effect blocked; Movement legal |
 
 **What this means:** the table lists every physical ID, including duplicate titles. **Why it matters:** quantities, costs, and target/zone rules can be checked without opening structured data.
@@ -148,22 +150,22 @@ Base Severity is printed. Current Severity falls through permanent treatment; Ef
 
 | ID | Title | Base Severity | Exact Effect | Pace | Course | Remedy/relief | Water | Aid | Persistent | Attachment |
 |---|---|---|---|---|---|---|---|---|---|---|
-| CO-001 | Cramp | 4 | No ▶▶▶ | Push | — | Salt Tabs; prevented by slotted Compression Sleeves | No | No | No | Committed until complete removal |
-| CO-002 | Cramp | 4 | No ▶▶▶ | Push | — | Salt Tabs; prevented by slotted Compression Sleeves | No | No | No | Committed until complete removal |
-| CO-003 | Tight Calf | 3 | ▶▶▶: -⚡ | Push | — | Banana Severity -2, Recovery Sleeves, Compression Sleeves; prevented by slotted Compression Sleeves | No | No | Yes | Committed until complete removal |
-| CO-004 | Dead Legs | 5 | ▶▶/▶▶▶: -→ | Race, Push | — | Training/other legal relief | No | No | Yes | Committed until complete removal |
-| CO-005 | Blister | 3 | ▶▶▶: -⚡ | Push | — | Running Socks | No | No | Yes | Committed until complete removal |
-| CO-006 | Blister | 3 | ▶▶▶: -⚡ | Push | — | Running Socks | No | No | Yes | Committed until complete removal |
-| CO-007 | Hot Spot | 2 | ▶▶/▶▶▶: -→ | Race, Push | — | Training/other legal relief | No | No | Yes | Committed until complete removal |
-| CO-008 | Hot Spot | 2 | ▶▶/▶▶▶: -→ | Race, Push | — | Training/other legal relief | No | No | Yes | Committed until complete removal |
-| CO-009 | Sore Feet | 4 | Concrete/Asphalt: +2 | — | Concrete/Asphalt | Training/other legal relief | No | No | Yes | Committed until complete removal |
-| CO-010 | Dehydrated | 5 | ▶/▶▶/▶▶▶: -⚡ | Steady, Race, Push | — | Electrolytes, Water | Yes | No | No | Committed until complete removal |
-| CO-011 | Cold Chills | 5 | ▶▶/▶▶▶: -⚡ | Race, Push | — | Training/other legal relief | No | No | No | Committed until complete removal |
-| CO-012 | Nausea | 4 | Cannot use Fuel | — | — | Aid | No | Yes | No | Committed until complete removal |
-| CO-013 | Gashed Knee | 5 | -→ | — | — | Aid | No | Yes | Yes | Committed until complete removal |
-| CO-014 | Side Stitch | 3 | ▶▶/▶▶▶: -→ | Race, Push | — | Training/other legal relief | No | No | No | Committed until complete removal |
-| CO-015 | Twisted Ankle | 7 | Max ▶ | Steady | — | Aid | No | Yes | Yes | Committed until complete removal |
-| CO-016 | Heat Exhaustion | 8 | Maximum Steady | Steady | — | Aid, Water Bottle Severity -2 | No | Yes | No | Committed until complete removal |
+| CO-001 | Cramp | 4 | No ▶▶▶ | Push | — | Salt Tabs (remedy); Strength Training (−1); prevented by Compression Sleeves (slotted) | No | No | No | Committed until complete removal |
+| CO-002 | Cramp | 4 | No ▶▶▶ | Push | — | Salt Tabs (remedy); Strength Training (−1); prevented by Compression Sleeves (slotted) | No | No | No | Committed until complete removal |
+| CO-003 | Tight Calf | 3 | ▶▶▶: -⚡ | Push | — | Compression Sleeves (−2), Banana (−2); Base Miles, Strength Training (−1); prevented by Compression Sleeves (slotted) | No | No | Yes | Committed until complete removal |
+| CO-004 | Dead Legs | 5 | ▶▶/▶▶▶: -⚡ | Race, Push | — | Energy Chews (−2); Long Run (−2); Base Miles (−1); prevented by Cushion Trainers | No | No | Yes | Committed until complete removal |
+| CO-005 | Blister | 3 | ▶▶▶: -⚡ | Push | — | Running Socks (−2); prevented by Running Socks (slotted) | No | No | Yes | Committed until complete removal |
+| CO-006 | Blister | 3 | ▶▶▶: -⚡ | Push | — | Running Socks (−2); prevented by Running Socks (slotted) | No | No | Yes | Committed until complete removal |
+| CO-007 | Hot Spot | 2 | No extra effect | — | — | Anti-Chafe (−2); Form Drills (−1); prevented by Anti-Chafe (slotted) | No | No | Yes | Committed until complete removal |
+| CO-008 | Hot Spot | 2 | No extra effect | — | — | Anti-Chafe (−2); Form Drills (−1); prevented by Anti-Chafe (slotted) | No | No | Yes | Committed until complete removal |
+| CO-009 | Sore Feet | 4 | Concrete/Asphalt: +2 | — | Concrete/Asphalt | Support Insoles (−2); Form Drills (−1); prevented by Support Insoles (slotted) | No | No | Yes | Committed until complete removal |
+| CO-010 | Dehydrated | 5 | ▶/▶▶/▶▶▶: -⚡ | Steady, Race, Push | — | Electrolytes (remedy); Water station (remedy); prevented by Hydration Belt | Yes | No | No | Committed until complete removal |
+| CO-011 | Cold Chills | 5 | ▶▶/▶▶▶: -⚡ | Race, Push | — | Weather Shell (−2); Aid station (remedy); prevented by Tech Shirt, Weather Shell (slotted) | No | Yes | No | Committed until complete removal |
+| CO-012 | Nausea | 4 | Cannot use Fuel (except to remedy Nausea) | — | — | Orange Slice (remedy); Aid station (remedy); prevented by Long Run | No | Yes | No | Committed until complete removal |
+| CO-013 | Gashed Knee | 4 | Trail: +2 | — | Trail | Elastic Wrap (−2); Aid station (remedy); prevented by Glare Shades | No | Yes | Yes | Committed until complete removal |
+| CO-014 | Side Stitch | 3 | ▶▶▶: -⚡ | Push | — | Sports Drink (remedy); Pace Practice (−2); prevented by Pace Practice | No | No | No | Committed until complete removal |
+| CO-015 | Twisted Ankle | 7 | Max ▶ | Steady | — | Elastic Wrap (−2); Aid station (−3); prevented by Trail Shoes | No | Yes | Yes | Committed until complete removal |
+| CO-016 | Heat Exhaustion | 8 | Max ▶ | Steady | — | Water Bottle (−2); Aid station (−4); prevented by Singlet, All-Weather Cap | No | Yes | No | Committed until complete removal |
 
 **What this means:** the table lists every physical ID, including duplicate titles. **Why it matters:** quantities, costs, and target/zone rules can be checked without opening structured data.
 

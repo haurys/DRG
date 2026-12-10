@@ -15,6 +15,10 @@ The supplied simulation configuration is historical. Do not run a formal maratho
 
 **Frozen card redesign under validation.** The live race path now executes Replenish, Treat/Prepare, combined Pace/Movement payment and Will, Pack preservation, installed Training/Gear, Fuel/remedies, Condition treatment/suppression, mandatory Event timing, Gut Checks, Effective Difficulty boundaries, Finish extension, and same-round placement. Validation uses bounded turn/round fixtures; it does not run the 8-runner marathon.
 
+## Working candidate
+
+`simulation/config-working-candidate.json` is the current design candidate. Its Condition rules are documented in [Conditions](DRG-Conditions.md): at most three active Conditions (the lowest Severity is discarded), −1 Movement Result for each untreated Condition, and revised Condition cards. Its card file is `simulation/variants/race_cards-conditions-proposed.json`; the Gear, Fuel, Training and combined card lists show that text, while `data/race_cards.json` and `data/Race-Cards.md` keep the printed baseline. Its 18 starting Energy, Race Day Forecast, Pace values and halved Difficulty are set in the config file and not yet written into the rulebook.
+
 ## Frozen 108-card redesign
 
 Current source: `DRG-Canonical-Playtest-Rules.md`, `DRG-Race-Card-Simulation-Effect-Definitions.md`, and `data/race_cards.json`. Non-Condition cards use either MOVEMENT (Effort plus 0/1/2 Energy by Effort band) or EFFECT (no printed Effort or card Movement cost). Conditions have Severity. The Pace costs and starting Energy remain unchanged.
