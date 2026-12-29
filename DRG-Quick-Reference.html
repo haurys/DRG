@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Downtown Run Game: Quick Reference</title>
+<style>
+@page { size: letter landscape; margin: 0.35in; }
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 10.3in; font: 9.6pt/1.3 "Segoe UI", Arial, sans-serif; color: #111; background: #fff; }
+header { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2.5pt solid #111; margin-bottom: 7pt; padding-bottom: 2pt; }
+h1 { font-size: 16pt; margin: 0; }
+main { display: grid; grid-template-columns: 1fr 1.1fr; gap: 0 16pt; }
+h2 { font-size: 11pt; margin: 8pt 0 2pt; border-bottom: 0.75pt solid #888; }
+section:first-child h2 { margin-top: 0; }
+p { margin: 2pt 0; }
+ol, ul { margin: 2pt 0; padding-left: 14pt; }
+table { width: 100%; border-collapse: collapse; margin: 3pt 0; font-size: 8.8pt; line-height: 1.2; }
+th { text-align: left; border-bottom: 1pt solid #111; padding: 1.5pt 4pt; }
+td { border-bottom: 0.5pt solid #bbb; padding: 1.7pt 4pt; vertical-align: top; }
+td.n, th.n { text-align: center; }
+.c td:first-child, .c td:nth-child(3) { white-space: nowrap; }
+section { break-inside: avoid; }
+.eq { border: 1.5pt solid #111; text-align: center; font-weight: 700; font-size: 11.5pt; padding: 4pt; margin: 4pt 0; }
+</style>
+</head>
+<body>
+<header><h1>Downtown Run Game: Quick Reference</h1><div>Start with 18 Energy, 6 cards and 1 Will. <b>First across the Finish wins.</b></div></header>
+<main>
+<div>
+<section><h2>Each round</h2>
+<ol>
+<li><b>Choose Pace</b> in secret, then reveal together.</li>
+<li><b>Form Packs</b> (from round 2): same Pace, within 2 spaces of the leader. Pay 1 less ⚡&#xFE0E; for Pace.</li>
+<li><b>Take turns</b> clockwise. If anyone crossed the Finish, the game ends after this round.</li>
+</ol>
+<table>
+<tr><th>Pace</th><th class="n">Movement</th><th class="n">Cost</th></tr>
+<tr><td>Easy ▷ (only at 3 Energy or less)</td><td class="n">+0</td><td class="n">0</td></tr>
+<tr><td>Steady ▶</td><td class="n">+1</td><td class="n">0</td></tr>
+<tr><td>Race ▶▶</td><td class="n">+3</td><td class="n">1 ⚡&#xFE0E;</td></tr>
+<tr><td>Push ▶▶▶</td><td class="n">+4</td><td class="n">2 ⚡&#xFE0E;</td></tr>
+</table></section>
+<section><h2>Your turn</h2>
+<ol>
+<li><b>Draw</b> 2 cards, up to 6 in hand. Put a Condition in front of you and draw again.</li>
+<li><b>Play up to 2 cards.</b> At least one must be for Effort or an Event's Effect.
+<ul><li>Event: one at most.</li>
+<li>Treat/Prepare: one at most, before or after you move. Slot Training or Gear, attach Gear to a Condition, or use Fuel.</li></ul></li>
+<li><b>Pay</b> Pace + bolts on your Effort cards − bolts on your slotted cards. Never below 0. If you're short, Will covers it once per race.</li>
+<li><b>Move</b> 1 space for each point:</li>
+</ol>
+<div class="eq">Movement = Effort + Pace − Difficulty − Severity</div>
+<ul>
+<li><b>Difficulty</b> is the number on the mile you start on. Entering a harder mile, lose the difference; an easier one, gain it.</li>
+<li><b>Severity</b> is the total on all your Conditions.</li>
+<li><b>→ on Events</b> is added last. Difficulty doesn't change it.</li>
+</ul></section>
+<section><h2>Gut Checks</h2>
+<table>
+<tr><th>Mile</th><th class="n">Effort needed</th><th class="n">Energy needed</th><th class="n">Turns to recover</th></tr>
+<tr><td>10</td><td class="n">25</td><td class="n">4</td><td class="n">4</td></tr>
+<tr><td>18</td><td class="n">30</td><td class="n">2</td><td class="n">3</td></tr>
+<tr><td>23</td><td class="n">35</td><td class="n">1</td><td class="n">2</td></tr>
+</table>
+<p>Effort counts your hand and slots, plus Strength Training +1, Pace Band +2 and Mental Toughness +3. You don't spend any of it. If only Energy is short, Will can cover it.</p>
+<p>If you fail, stop at the marker and check again each turn. Still short after your last recovery turn? You're out.</p></section>
+</div>
+<div>
+<section><h2>Slots</h2>
+<ul>
+<li><b>2 Training and 2 Gear</b>, with only one pair of shoes. To replace a card, discard it.</li>
+<li>Slotted bolts save Energy every turn. They never give you any.</li>
+<li>After 2 full turns in a slot, a card can be played for Effort.</li>
+</ul></section>
+<section><h2>Conditions</h2>
+<p>Three at most: if you draw a fourth, discard the lowest Severity (the new one if tied). At 0 Severity, discard the Condition and its Gear.</p>
+<table class="c">
+<tr><th>Condition</th><th class="n">Sev.</th><th>Prevented by</th><th>Treated by</th></tr>
+<tr><td>Twisted Ankle</td><td class="n">3</td><td>Trail Shoes, Elastic Wrap</td><td>Elastic Wrap −2, Aid</td></tr>
+<tr><td>Heat Exhaustion</td><td class="n">3</td><td>Singlet, All-Weather Cap</td><td>Water Bottle −2, Aid</td></tr>
+<tr><td>Cramp</td><td class="n">2</td><td>Compression Sleeves</td><td>Salt Tabs, Strength Training −1</td></tr>
+<tr><td>Dead Legs</td><td class="n">2</td><td>Cushion Trainers</td><td>Energy Chews −2, Long Run −2, Base Miles −1</td></tr>
+<tr><td>Dehydrated</td><td class="n">2</td><td>Hydration Belt</td><td>Electrolytes, Water</td></tr>
+<tr><td>Cold Chills</td><td class="n">2</td><td>Tech Shirt, Weather Shell</td><td>Weather Shell −2, Aid</td></tr>
+<tr><td>Nausea</td><td class="n">2</td><td>Long Run</td><td>Orange Slice, Aid</td></tr>
+<tr><td>Sore Feet</td><td class="n">2</td><td>Support Insoles</td><td>Support Insoles −2, Form Drills −1</td></tr>
+<tr><td>Gashed Knee</td><td class="n">2</td><td>Glare Shades, Elastic Wrap</td><td>Elastic Wrap −2, Aid</td></tr>
+<tr><td>Tight Calf</td><td class="n">1</td><td>Compression Sleeves</td><td>Compression Sleeves −2, Banana −2, Base Miles −1, Strength Training −1</td></tr>
+<tr><td>Blister</td><td class="n">1</td><td>Running Socks</td><td>Running Socks −2</td></tr>
+<tr><td>Side Stitch</td><td class="n">1</td><td>Pace Practice</td><td>Sports Drink, Pace Practice −2</td></tr>
+<tr><td>Hot Spot</td><td class="n">1</td><td>Anti-Chafe</td><td>Anti-Chafe −2, Form Drills −1</td></tr>
+</table></section>
+<section><h2>Along the course</h2>
+<ul>
+<li><b>Water</b> (miles 4, 8, 12, 16, 20, 24): remove Dehydrated. Hydration Belt gives 1 ⚡&#xFE0E;. Bad weather costs 1 ⚡&#xFE0E; unless you're protected.</li>
+<li><b>Aid</b> (miles 8, 16, 24): remove Nausea, Gashed Knee, Cold Chills, Twisted Ankle and Heat Exhaustion.</li>
+<li><b>Protection:</b> <b>Sun</b> Glare Shades · <b>Heat</b> Singlet, All-Weather Cap, Tech Shirt · <b>Rain</b> All-Weather Cap, Weather Shell · <b>Cold</b> Tech Shirt, Weather Shell · <b>Wind</b> Weather Shell or a Pack</li>
+<li><b>Finish:</b> one space past the end of mile 26. Ties: most Effort in hand, then Energy, then unused Will.</li>
+</ul></section>
+</div>
+</main>
+</body>
+</html>
