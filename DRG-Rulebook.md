@@ -158,9 +158,9 @@ An Event's Effect happens after you pay and before you move, unless noted here. 
 
 | Event | How it works |
 |---|---|
-| Headwind | The other runner moves 1 less space next round. |
-| Potholes, Wild Goose Chase | The other runner chooses: lose 1 ⚡ now, or move 1 less space next round. |
-| Untied Lace | Next round, the other runner moves 1 less space and can't join a Pack. |
+| Headwind | The other runner moves 3 fewer spaces next round. |
+| Potholes, Wild Goose Chase | The other runner chooses: lose 2 ⚡ now, or move 3 fewer spaces next round. They need 2 ⚡ to choose Energy. |
+| Untied Lace | Next round, the other runner moves 2 fewer spaces and can't join a Pack. |
 | Friendly Rival | You move 1 extra space now. The other runner moves 1 extra next round. |
 | Crowd Support | You and another runner each gain 1 ⚡. |
 | High Five | You and another runner each gain 1 ⚡. If you're in a Pack, choose someone in it. |

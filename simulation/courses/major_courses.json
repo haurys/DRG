@@ -56,7 +56,7 @@
    "terrain": "Flat",
    "elevation": "Flat",
    "difficulty": 1,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Fernsehturm sphere. Art prompt: A flat wide square with a very tall concrete TV tower topped by a silver sphere, a world clock, trams."
   },
@@ -76,7 +76,7 @@
    "terrain": "Flat",
    "elevation": "Flat",
    "difficulty": 1,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Spree River crossing. Art prompt: A flat bridge over a calm river with tour boats, an elevated S-Bahn railway alongside."
   },
@@ -96,7 +96,7 @@
    "terrain": "Flat",
    "elevation": "Flat",
    "difficulty": 2,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Department store, big crowds. Art prompt: A flat busy square with an art-deco department store, crowds and drum bands."
   },
@@ -106,7 +106,7 @@
    "terrain": "Rolling",
    "elevation": "Rolling",
    "difficulty": 2,
-   "surface": "Asphalt",
+   "surface": "Cobblestone",
    "route": "Road",
    "text": "Park edge, slight rollers. Art prompt: A road with gentle rises beside a wooded park, cobbled pavements, old apartment blocks."
   },
@@ -146,7 +146,7 @@
    "terrain": "Flat",
    "elevation": "Flat",
    "difficulty": 3,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Town hall tower. Art prompt: A flat square in front of a large town hall with a tall clock tower and a big open plaza."
   },
@@ -196,7 +196,7 @@
    "terrain": "Flat",
    "elevation": "Flat",
    "difficulty": 4,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "1930s ministry buildings. Art prompt: A flat semicircular plaza surrounded by massive stone 1930s office buildings."
   },
@@ -226,7 +226,7 @@
    "terrain": "Flat",
    "elevation": "Flat",
    "difficulty": 4,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Department store, metro pavilion. Art prompt: A flat square with a classic department store and a small ornate metro entrance pavilion. Berlin Marathon Deck Page 3"
   },
@@ -236,7 +236,7 @@
    "terrain": "Flat",
    "elevation": "Flat",
    "difficulty": 4,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Glass towers, Sony Center. Art prompt: A flat square of modern glass towers and a tented glass roof, a fragment of the Berlin Wall."
   },
@@ -246,7 +246,7 @@
    "terrain": "Flat",
    "elevation": "Flat",
    "difficulty": 4,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Twin cathedrals, concert hall. Art prompt: A flat square framed by two identical domed churches and a columned concert hall."
   },
@@ -418,7 +418,7 @@
    "terrain": "Drop, then climb",
    "elevation": "Incline",
    "difficulty": 4,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Dip over the Charles River, then a climb over the highway (Newton hill #1). Art prompt: The road dips down to a stone bridge over a rushing river with old mill buildings beside it, then climbs steeply up a highway overpass ahead with chain-link fencing and green highway signs. A clear valley-and-climb shape."
   },
@@ -508,7 +508,7 @@
    "terrain": "Flat",
    "elevation": "Flat",
    "difficulty": 4,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Triangle sign ('1 mile to go'), Fenway, Mass Ave underpass. Art prompt: A busy flat city square where several avenues meet. Old brick and limestone buildings, a large neon triangle sign rising on a rooftop, the green steel back of a historic ballpark visible down a side street. Overhead traffic lights and trolley wires. Just ahead, the road dips briefly into a short concrete underpass. Boston Marathon Deck Page 3"
   },
@@ -710,7 +710,7 @@
    "terrain": "Flat",
    "elevation": "Flat",
    "difficulty": 3,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Edwardian City Hall. Art prompt: A flat square with a sandstone city hall and a clock tower."
   },
@@ -802,7 +802,7 @@
    "terrain": "Flat",
    "elevation": "Flat",
    "difficulty": 1,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Underground roadway, lost GPS. Art prompt: A flat road dipping under the city into a dim concrete tunnel lit by lights, then bursting out among towers."
   },
@@ -812,7 +812,7 @@
    "terrain": "Flat",
    "elevation": "Flat",
    "difficulty": 1,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "First river crossing, Marina City. Art prompt: A flat carpeted bascule bridge over a green river, two round corncob-shaped towers on the bank."
   },
@@ -1042,7 +1042,7 @@
    "terrain": "Climb",
    "elevation": "Incline",
    "difficulty": 5,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Short hill, then Grant Park finish. Art prompt: A short sharp ramp up a road overpass with a sign reading only a hill, then a downhill to a finish gantry in a park. Chicago Marathon Deck Page 2"
   }
@@ -1134,7 +1134,7 @@
    "terrain": "Flat",
    "elevation": "Flat",
    "difficulty": 2,
-   "surface": "Asphalt",
+   "surface": "Cobblestone",
    "route": "Road",
    "text": "Riverside warehouses, cobbles. Art prompt: A flat narrow street between tall Victorian brick warehouses with iron walkways overhead, cobbled patches."
   },
@@ -1164,7 +1164,7 @@
    "terrain": "Climb",
    "elevation": "Incline",
    "difficulty": 3,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Blue-and-white bascule bridge. Art prompt: A road rising onto a Victorian bascule bridge with two neo-gothic stone towers and blue-and-white suspension chains, the River Thames below."
   },
@@ -1224,7 +1224,7 @@
    "terrain": "Rolling",
    "elevation": "Rolling",
    "difficulty": 3,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Glass towers, underpasses, lost GPS. Art prompt: A road dipping through glass skyscraper canyons, polished stone plazas and tunnels between towers, reflective surfaces everywhere. London Marathon Deck Page 6"
   },
@@ -1274,7 +1274,7 @@
    "terrain": "Rolling",
    "elevation": "Rolling",
    "difficulty": 4,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Riverside tunnels and underpasses. Art prompt: A road dipping into a short concrete underpass beside the river, a great domed cathedral glimpsed above."
   },
@@ -1316,7 +1316,7 @@
    "terrain": "Steep climb",
    "elevation": "Steep Incline",
    "difficulty": 3,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Massive suspension bridge climb. Art prompt: A long steep climb up the deck of a giant suspension bridge with towering steel towers and cables, the harbor and Manhattan skyline far below."
   },
@@ -1436,7 +1436,7 @@
    "terrain": "Climb",
    "elevation": "Incline",
    "difficulty": 3,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Into Queens. Art prompt: A short climb up a steel drawbridge over a narrow industrial creek, the full Manhattan skyline glittering across the river, a blank halfway banner strung overhead."
   },
@@ -1456,7 +1456,7 @@
    "terrain": "Steep climb",
    "elevation": "Steep Incline",
    "difficulty": 5,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Silent lower-deck climb. Art prompt: A long steady climb along the lower deck of a huge steel cantilever bridge, criss-crossing girders overhead casting striped shadows, dim and eerily quiet, the river and skyline flashing through the steel."
   },
@@ -1506,7 +1506,7 @@
    "terrain": "Climb",
    "elevation": "Incline",
    "difficulty": 5,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Into the Bronx. Art prompt: A short climb onto a modern steel truss bridge over a narrow river, the Bronx's brick buildings and elevated tracks ahead. New York City Marathon Deck Page 5"
   },
@@ -1526,7 +1526,7 @@
    "terrain": "Climb",
    "elevation": "Incline",
    "difficulty": 5,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Back to Manhattan. Art prompt: A short climb over an old steel swing bridge with ornate railings across a narrow river, Harlem brownstones ahead. New York City Marathon Deck Page 4"
   },
@@ -1588,7 +1588,7 @@
    "terrain": "Climb",
    "elevation": "Incline",
    "difficulty": 2,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Steel arch climb. Art prompt: A road climbing onto a giant grey steel arch bridge with granite pylons, the harbour below and the Opera House sails to the side."
   },
@@ -1618,7 +1618,7 @@
    "terrain": "Rolling",
    "elevation": "Rolling",
    "difficulty": 1,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Pyrmont Bridge. Art prompt: A road crossing an old swing bridge over a harbour with boats, a museum and city towers."
   },
@@ -1828,7 +1828,7 @@
    "terrain": "Flat",
    "elevation": "Flat",
    "difficulty": 4,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Under the sails. Art prompt: A flat forecourt below the white sail-shaped Opera House, Harbour Bridge behind, finish gantry. Sydney Marathon Deck Page 2"
   }
@@ -1850,7 +1850,7 @@
    "terrain": "Downhill",
    "elevation": "Descent",
    "difficulty": 1,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Railway underpass, Kabukicho neon signs. Art prompt: A broad road dipping under a steel railway bridge, dense neon signs and vertical shop banners of an entertainment district to one side, morning light."
   },
@@ -1920,7 +1920,7 @@
    "terrain": "Flat",
    "elevation": "Flat",
    "difficulty": 2,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Stone arch bridge with bronze kirin statues. Art prompt: A flat road crossing an ornate granite double-arch bridge with bronze lamp posts and winged mythical statues, an elevated expressway above the river."
   },
@@ -1950,7 +1950,7 @@
    "terrain": "Rolling",
    "elevation": "Rolling",
    "difficulty": 2,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Blue river bridge, Tokyo Skytree towering. Art prompt: A gently arched blue steel bridge over a river, an extremely tall white lattice broadcasting tower soaring into the sky beyond."
   },
@@ -1990,7 +1990,7 @@
    "terrain": "Rolling",
    "elevation": "Rolling",
    "difficulty": 3,
-   "surface": "Asphalt",
+   "surface": "Concrete",
    "route": "Road",
    "text": "Blue arch bridge over the Sumida. Art prompt: A broad road rising gently over a heavy blue steel arch bridge across a wide river, city towers ahead. Tokyo Marathon Deck Page 7"
   },

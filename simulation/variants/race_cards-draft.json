@@ -2132,9 +2132,9 @@
     "quantity": 1,
     "printing": 1,
     "category": "",
-    "effort": 5,
+    "effort": 2,
     "energy": null,
-    "effect_text": "Runner -→",
+    "effect_text": "Runner -→→→",
     "effect_type": "OTHER_DIRECT",
     "effect_value": null,
     "effect_target": "OTHER",
@@ -2142,19 +2142,19 @@
     "effect_timing": "MOVEMENT_OR_AFTER",
     "status": "FROZEN REDESIGN",
     "notes": "",
-    "movement_energy_cost": 2,
+    "movement_energy_cost": 0,
     "severity": null,
     "effect_components": [
       {
         "type": "direct_movement",
-        "value": -1,
+        "value": -3,
         "target": "OTHER",
         "timing": "NEXT_ROUND"
       }
     ],
     "movement_delta": 0,
-    "movement_energy_icon": "⚡⚡",
-    "bolts": 2
+    "movement_energy_icon": "",
+    "bolts": 0
   },
   {
     "id": "EV-002",
@@ -2163,9 +2163,9 @@
     "quantity": 1,
     "printing": 2,
     "category": "",
-    "effort": 7,
+    "effort": 3,
     "energy": null,
-    "effect_text": "Runner -→",
+    "effect_text": "Runner -→→→",
     "effect_type": "OTHER_DIRECT",
     "effect_value": null,
     "effect_target": "OTHER",
@@ -2173,19 +2173,19 @@
     "effect_timing": "MOVEMENT_OR_AFTER",
     "status": "FROZEN REDESIGN",
     "notes": "",
-    "movement_energy_cost": 3,
+    "movement_energy_cost": 0,
     "severity": null,
     "effect_components": [
       {
         "type": "direct_movement",
-        "value": -1,
+        "value": -3,
         "target": "OTHER",
         "timing": "NEXT_ROUND"
       }
     ],
     "movement_delta": 0,
-    "movement_energy_icon": "⚡⚡⚡",
-    "bolts": 3
+    "movement_energy_icon": "",
+    "bolts": 0
   },
   {
     "id": "EV-003",
@@ -2446,9 +2446,9 @@
     "quantity": 1,
     "printing": 1,
     "category": "",
-    "effort": 5,
+    "effort": 2,
     "energy": null,
-    "effect_text": "Runner -→ or -⚡",
+    "effect_text": "Runner -→→→ or -⚡⚡",
     "effect_type": "OTHER_CHOICE",
     "effect_value": null,
     "effect_target": "OTHER",
@@ -2456,27 +2456,27 @@
     "effect_timing": "IMMEDIATE_OR_NEXT_MOVEMENT",
     "status": "FROZEN REDESIGN",
     "notes": "",
-    "movement_energy_cost": 1,
+    "movement_energy_cost": 0,
     "severity": null,
     "effect_components": [
       {
         "type": "energy_delta",
-        "value": -1,
+        "value": -2,
         "target": "OTHER",
         "timing": "IMMEDIATE",
         "choice_group": "energy_or_movement"
       },
       {
         "type": "direct_movement",
-        "value": -1,
+        "value": -3,
         "target": "OTHER",
         "timing": "TARGET_NEXT_MOVEMENT",
         "choice_group": "energy_or_movement"
       }
     ],
     "movement_delta": 0,
-    "movement_energy_icon": "⚡",
-    "bolts": 1
+    "movement_energy_icon": "",
+    "bolts": 0
   },
   {
     "id": "EV-012",
@@ -2485,9 +2485,9 @@
     "quantity": 1,
     "printing": 2,
     "category": "",
-    "effort": 7,
+    "effort": 3,
     "energy": null,
-    "effect_text": "Runner -→ or -⚡",
+    "effect_text": "Runner -→→→ or -⚡⚡",
     "effect_type": "OTHER_CHOICE",
     "effect_value": null,
     "effect_target": "OTHER",
@@ -2495,27 +2495,27 @@
     "effect_timing": "IMMEDIATE_OR_NEXT_MOVEMENT",
     "status": "FROZEN REDESIGN",
     "notes": "",
-    "movement_energy_cost": 2,
+    "movement_energy_cost": 0,
     "severity": null,
     "effect_components": [
       {
         "type": "energy_delta",
-        "value": -1,
+        "value": -2,
         "target": "OTHER",
         "timing": "IMMEDIATE",
         "choice_group": "energy_or_movement"
       },
       {
         "type": "direct_movement",
-        "value": -1,
+        "value": -3,
         "target": "OTHER",
         "timing": "TARGET_NEXT_MOVEMENT",
         "choice_group": "energy_or_movement"
       }
     ],
     "movement_delta": 0,
-    "movement_energy_icon": "⚡⚡",
-    "bolts": 2
+    "movement_energy_icon": "",
+    "bolts": 0
   },
   {
     "id": "EV-013",
@@ -2921,9 +2921,9 @@
     "quantity": 1,
     "printing": 1,
     "category": "",
-    "effort": 8,
+    "effort": 3,
     "energy": null,
-    "effect_text": "Runner -→ or -⚡",
+    "effect_text": "Runner -→→→ or -⚡⚡",
     "effect_type": "OTHER_CHOICE",
     "effect_value": -1,
     "effect_target": "OTHER",
@@ -2931,27 +2931,27 @@
     "effect_timing": "IMMEDIATE_OR_NEXT_MOVEMENT",
     "status": "FROZEN REDESIGN",
     "notes": "",
-    "movement_energy_cost": 3,
+    "movement_energy_cost": 0,
     "severity": null,
     "effect_components": [
       {
         "type": "energy_delta",
-        "value": -1,
+        "value": -2,
         "target": "OTHER",
         "timing": "IMMEDIATE",
         "choice_group": "energy_or_movement"
       },
       {
         "type": "direct_movement",
-        "value": -1,
+        "value": -3,
         "target": "OTHER",
         "timing": "TARGET_NEXT_MOVEMENT",
         "choice_group": "energy_or_movement"
       }
     ],
     "movement_delta": 0,
-    "movement_energy_icon": "⚡⚡⚡",
-    "bolts": 3
+    "movement_energy_icon": "",
+    "bolts": 0
   },
   {
     "id": "EV-026",
@@ -3090,9 +3090,9 @@
     "quantity": 1,
     "printing": 1,
     "category": "",
-    "effort": 5,
+    "effort": 3,
     "energy": null,
-    "effect_text": "Runner -→; No Pack (1 Round)",
+    "effect_text": "Runner -→→; No Pack (1 Round)",
     "effect_type": "OTHER_DIRECT_AND_NO_PACK",
     "effect_value": -1,
     "effect_target": "OTHER",
@@ -3100,12 +3100,12 @@
     "effect_timing": "MOVEMENT_OR_AFTER",
     "status": "FROZEN REDESIGN",
     "notes": "",
-    "movement_energy_cost": 1,
+    "movement_energy_cost": 0,
     "severity": null,
     "effect_components": [
       {
         "type": "direct_movement",
-        "value": -1,
+        "value": -2,
         "target": "OTHER",
         "timing": "NEXT_ROUND"
       },
@@ -3117,8 +3117,8 @@
       }
     ],
     "movement_delta": 0,
-    "movement_energy_icon": "⚡",
-    "bolts": 1
+    "movement_energy_icon": "",
+    "bolts": 0
   },
   {
     "id": "CO-001",

@@ -23,8 +23,28 @@ VARIANTS = {'longrun2': [(LONG_RUN, 'bolts', 2)], 'cheap-gear': [(NARROW, 'bolts
             'effort6': [(NARROW, 'effort', 6)],
             'combined': [(LONG_RUN, 'bolts', 2), (NARROW, 'effort', 6)]}
 ADOPTED = 'combined'
+# Attack Events, adopted December 29, 2026 (tested in tools/attack_test.py): low Effort, no bolts, stronger Effect.
+# id: (Effort, spaces the target loses, card text)
+ATTACKS = {'EV-001': (2, 3, 'Runner -→→→'), 'EV-002': (3, 3, 'Runner -→→→'),
+           'EV-011': (2, 3, 'Runner -→→→ or -⚡⚡'), 'EV-012': (3, 3, 'Runner -→→→ or -⚡⚡'),
+           'EV-025': (3, 3, 'Runner -→→→ or -⚡⚡'), 'EV-030': (3, 2, 'Runner -→→; No Pack (1 Round)')}
 REASONS = {**{cid: reason for cid, (_, reason) in V2.items()},
+           **{cid: 'Attack: weak to run with, strong against a rival' for cid in ATTACKS},
            **{cid: 'Broad, but Effort 7 needs 2 bolts to be worth slotting' for cid in LONG_RUN}}
+
+
+
+def strengthen_attacks(cards):
+    for card in cards:
+        if card['id'] in ATTACKS:
+            effort, spaces, text = ATTACKS[card['id']]
+            card.update(effort=effort, bolts=0, movement_energy_cost=0, movement_energy_icon='', effect_text=text)
+            for part in card['effect_components']:
+                if part['type'] == 'direct_movement':
+                    part['value'] = -spaces
+                elif part['type'] == 'energy_delta':
+                    part['value'] = -2
+
 
 if __name__ == '__main__':
     base = json.loads((HERE / 'race_cards-bolts-v2.json').read_text(encoding='utf-8'))
@@ -40,6 +60,7 @@ if __name__ == '__main__':
             json.dumps(cards, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
         print(name)
         if name == ADOPTED:
+            strengthen_attacks(cards)
             (HERE / 'race_cards-draft.json').write_text(
                 json.dumps(cards, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
             before = {card['id']: card for card in base}
@@ -53,7 +74,7 @@ if __name__ == '__main__':
                 total[0] += card['effort']
                 total[1] += card['bolts']
                 rows.append(f"| {card['id']} | {card['title']} | {card['effort']} | {'⚡' * card['bolts'] or '—'} | "
-                            f"{card['effect_text']} | {REASONS[card['id']]}{' (changed in third pass)' if changed else ''} |")
+                            f"{card['effect_text']} | {REASONS[card['id']]}{' (changed in third pass)' if changed and card['id'] not in ATTACKS else ''} |")
             summary = ', '.join(f'{family} {effort} Effort / {bolts} bolts' for family, (effort, bolts) in totals.items())
             (ROOT / 'DRG-Draft-Card-Set.md').write_text('\n'.join([
                 '# Draft card set', '',

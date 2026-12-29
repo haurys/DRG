@@ -57,6 +57,7 @@ TRAINING_RESISTANCE = {
     'Form Drills': {'Hot Spot': 1, 'Sore Feet': 1},
 }
 OTHER_EVENTS = {'EV-001', 'EV-002', 'EV-011', 'EV-012', 'EV-019', 'EV-025', 'EV-030'}
+ATTACK_EVENTS = {'EV-001', 'EV-002', 'EV-011', 'EV-012', 'EV-025', 'EV-030'}
 BENEFICIAL_OTHER_EVENTS = {'EV-015', 'EV-016', 'EV-019', 'EV-020'}
 TARGET_REQUIRED_EVENTS = OTHER_EVENTS | BENEFICIAL_OTHER_EVENTS | {'EV-018'}
 DIRECT_PLUS = {'EV-003', 'EV-004', 'EV-008', 'EV-013', 'EV-019', 'EV-023', 'EV-027'}
@@ -1305,10 +1306,8 @@ class Sim:
             event_id = staged['card']['id']
             if event_id == 'EV-019':
                 direct += 1
-            if event_id in ('EV-001', 'EV-002', 'EV-030'):
-                direct -= 1
-            if event_id in ('EV-011', 'EV-012', 'EV-025'):
-                direct -= 1
+            if event_id in ATTACK_EVENTS:
+                direct -= self.attack_spaces(event_id)
         direct += sum(EVENT_SELF_COSTS[event_id].get('self_move', 0)
                       for event_id in ids & EVENT_SELF_COSTS.keys()
                       if not event_id in TARGET_REQUIRED_EVENTS or self.eligible_event_target(runner, event_id))
@@ -1437,6 +1436,16 @@ class Sim:
         score = progress_weight * moved - remaining / 8 - turns * 0.15
         if movement_result['to_space'] >= len(self.course) * 4 and movement_result['positive_finish_movement']:
             score += 1000
+        rivalry = self.cfg.get('ai_attack_value')
+        if rivalry:
+            # AI option: spaces a rival loses count as this share of a space gained, or a quarter of that
+            # when the rival is more than 16 spaces away.
+            for card in cards:
+                if card['id'] in ATTACK_EVENTS and card.get('use_mode') == 'EFFECT':
+                    rival = self.event_target(runner)
+                    if rival:
+                        near = abs(rival['quarter_mile_space'] - runner['quarter_mile_space']) <= 16
+                        score += 12 * rivalry * (1 if near else 0.25) * self.attack_spaces(card['id'])
         setup_baseline = condition_reference if condition_reference is not None else runner
         # Setup pays only over the visible remaining Course. Its card's lost Effort is
         # already charged through the full Movement comparison; replacement removes
@@ -2147,6 +2156,14 @@ class Sim:
             ranked = forced
         return list(max(ranked, key=lambda row: row[:3])[-1]) if ranked else []
 
+    def attack_spaces(self, event_id):
+        return self.attack_loss(event_id, 'direct_movement')
+
+    def attack_loss(self, event_id, kind):
+        """Spaces or Energy the printed attack card takes from its target."""
+        return next((-part['value'] for part in self.card(event_id).get('effect_components') or []
+                     if part['type'] == kind), 1)
+
     def event_target(self, source):
         locked = {event['target'] for runner in self.runners for event in runner['staged_events']
                   if event.get('target_lock', True)}
@@ -2213,10 +2230,8 @@ class Sim:
             event_id = event['card']['id']
             if event_id == 'EV-019':
                 direct += 1
-            if event_id in ('EV-001', 'EV-002', 'EV-030'):
-                direct -= 1
-            if event_id in ('EV-011', 'EV-012', 'EV-025'):
-                direct -= 1
+            if event_id in ATTACK_EVENTS:
+                direct -= self.attack_spaces(event_id)
         return effort_bonus, direct, ignore_difficulty
 
     def resolve_event_play(self, runner, card, target=None):
@@ -2255,13 +2270,15 @@ class Sim:
             return 'discard'
         if event_id in ('EV-011', 'EV-012', 'EV-025'):
             target = target or self.event_target(runner)
-            if target and target['energy'] > 0:
+            # AI option attack_energy_min: below this much Energy the target gives up spaces instead.
+            loss = self.attack_loss(event_id, 'energy_delta')
+            if target and target['energy'] >= self.cfg.get('attack_energy_min', loss):
                 if any(event.get('target_lock', True) for event in target['staged_events']):
                     raise ValueError('OTHER Target Lock violation')
-                self.apply_energy(target, -1, f'{card["title"]} Runner choice')
+                self.apply_energy(target, -loss, f'{card["title"]} Runner choice')
                 self.emit('EVENT_TARGET_CHOICE', target['player_id'],
                           {'card': event_id, 'source': runner['player_id'],
-                           'choice': 'lose 1 Energy', 'timing': 'IMMEDIATE'})
+                           'choice': f'lose {loss} Energy', 'timing': 'IMMEDIATE'})
                 return 'discard'
             return 'staged' if self.stage_other_event(runner, card, target) else 'discard'
         if event_id in OTHER_EVENTS:
