@@ -21,7 +21,7 @@
 | C-08-A | C-08 | A | Park | Dirt Path / Packed | Flat | 2 |
 | C-08-B | C-08 | B | Woodland | Dirt Trail / Rooted | Incline | 6 |
 | C-09-A | C-09 | A | Woodland | Dirt Trail / Rocky | Rolling | 5 |
-| C-09-B | C-09 | B | Woodland | Dirt Trail / Muddy | Steep Incline | 8 |
+| C-09-B | C-09 | B | Woodland | Dirt Trail / Muddy | Steep Incline | 6 |
 | C-10-A | C-10 | A | Rural | Dirt Road / Packed | Descent | 2 |
 | C-10-B | C-10 | B | Rural | Dirt Path / Uneven | Rolling | 4 |
 | C-11-A | C-11 | A | Park | Grass Path / Firm | Flat | 2 |
@@ -53,7 +53,7 @@
 | C-24-A | C-24 | A | Rural | Asphalt Road / Weathered | Flat | 1 |
 | C-24-B | C-24 | B | Rural | Dirt Road / Rutted | Incline | 5 |
 | C-25-A | C-25 | A | Rural | Dirt Road / Packed | Rolling | 3 |
-| C-25-B | C-25 | B | Rural | Gravel Road / Loose | Steep Incline | 7 |
+| C-25-B | C-25 | B | Rural | Gravel Road / Loose | Steep Incline | 6 |
 | C-26-A | C-26 | A | Woodland | Dirt Trail / Muddy | Rolling | 6 |
 | C-26-B | C-26 | B | High Country | Gravel Trail / Rocky | Incline | 6 |
 | C-27-A | C-27 | A | Historic District | Asphalt Street / Smooth | Flat | 1 |
@@ -61,6 +61,6 @@
 | C-28-A | C-28 | A | Downtown | Concrete Sidewalk / Smooth | Flat | 2 |
 | C-28-B | C-28 | B | Historic District | Brick Sidewalk / Uneven | Incline | 6 |
 | C-29-A | C-29 | A | Coastal | Asphalt Road / Weathered | Rolling | 2 |
-| C-29-B | C-29 | B | Coastal | Sand Beach / Deep Sand | Incline | 8 |
+| C-29-B | C-29 | B | Coastal | Sand Beach / Deep Sand | Incline | 6 |
 | C-30-A | C-30 | A | Civic District | Concrete Path / Smooth | Descent | 2 |
-| C-30-B | C-30 | B | Civic District | Brick Plaza / Uneven | Steep Incline | 8 |
+| C-30-B | C-30 | B | Civic District | Brick Plaza / Uneven | Steep Incline | 6 |

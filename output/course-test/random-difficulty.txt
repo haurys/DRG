@@ -1,0 +1,18 @@
+6p halved  diff 51 win 10.50 range 9-13 vs halved +0.00+/-0.00 | stuck 6.3% | difficulty takes 18% | gut/race 1.25 | dnf 0/360 {} | gap2 7.0 | no win 0
+   stuck % by mile Difficulty {1: '6% of 1192', 2: '6% of 1400', 3: '6% of 866', 4: '7% of 322'}
+6p cap6    diff 88 win 12.10 range 10-14 vs halved +1.60+/-0.30 | stuck 8.5% | difficulty takes 33% | gut/race 1.58 | dnf 3/360 {'failed_gut_check': 3} | gap2 7.8 | no win 0
+   stuck % by mile Difficulty {1: '3% of 459', 2: '6% of 683', 3: '7% of 629', 4: '8% of 916', 5: '10% of 565', 6: '12% of 1085'}
+6p full    diff 90 win 12.23 range 10-15 vs halved +1.73+/-0.31 | stuck 10.1% | difficulty takes 35% | gut/race 1.82 | dnf 7/360 {'failed_gut_check': 7} | gap2 8.8 | no win 0
+   stuck % by mile Difficulty {1: '3% of 462', 2: '8% of 649', 3: '8% of 622', 4: '8% of 866', 5: '9% of 530', 6: '11% of 663', 7: '14% of 85', 8: '24% of 483'}
+4p halved  diff 51 win 11.47 range 9-15 vs halved +0.00+/-0.00 | stuck 8.4% | difficulty takes 19% | gut/race 1.27 | dnf 1/160 {'failed_gut_check': 1} | gap2 8.8 | no win 0
+   stuck % by mile Difficulty {1: '7% of 555', 2: '7% of 633', 3: '10% of 470', 4: '12% of 172'}
+4p cap6    diff 88 win 13.57 range 11-18 vs halved +2.10+/-0.47 | stuck 10.5% | difficulty takes 34% | gut/race 1.25 | dnf 3/160 {'failed_gut_check': 3} | gap2 10.3 | no win 0
+   stuck % by mile Difficulty {1: '7% of 234', 2: '6% of 325', 3: '8% of 284', 4: '12% of 475', 5: '13% of 265', 6: '13% of 570'}
+4p full    diff 91 win 13.93 range 11-17 vs halved +2.45+/-0.49 | stuck 12.7% | difficulty takes 37% | gut/race 1.23 | dnf 3/160 {'failed_gut_check': 3} | gap2 10.8 | no win 0
+   stuck % by mile Difficulty {1: '7% of 216', 2: '9% of 312', 3: '6% of 280', 4: '11% of 465', 5: '13% of 263', 6: '15% of 389', 7: '24% of 42', 8: '29% of 235'}
+8p halved  diff 51 win 9.77 range 8-11 vs halved +0.00+/-0.00 | stuck 4.8% | difficulty takes 18% | gut/race 1.73 | dnf 0/240 {} | gap2 4.8 | no win 0
+   stuck % by mile Difficulty {1: '5% of 700', 2: '5% of 841', 3: '5% of 588', 4: '6% of 209'}
+8p cap6    diff 89 win 11.23 range 10-13 vs halved +1.47+/-0.35 | stuck 7.1% | difficulty takes 31% | gut/race 2.07 | dnf 1/240 {'failed_gut_check': 1} | gap2 6.6 | no win 0
+   stuck % by mile Difficulty {1: '4% of 315', 2: '4% of 378', 3: '7% of 399', 4: '8% of 553', 5: '6% of 342', 6: '10% of 700'}
+8p full    diff 92 win 11.33 range 9-13 vs halved +1.57+/-0.42 | stuck 7.6% | difficulty takes 34% | gut/race 2.30 | dnf 2/240 {'failed_gut_check': 2} | gap2 6.1 | no win 0
+   stuck % by mile Difficulty {1: '4% of 291', 2: '3% of 378', 3: '6% of 384', 4: '7% of 551', 5: '7% of 336', 6: '8% of 442', 7: '8% of 39', 8: '20% of 283'}

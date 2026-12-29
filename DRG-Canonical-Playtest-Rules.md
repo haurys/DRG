@@ -1,3 +1,5 @@
+> **Superseded for play.** The current rules are in the [Rulebook](DRG-Rulebook.md), with the cards in [Draft Card Set](DRG-Draft-Card-Set.md). This document is kept as design history and as the reference for the earlier simulator settings; where the two differ, the Rulebook wins.
+
 > **Working candidate:** the current design candidate is `simulation/config-working-candidate.json`. Its rules are in [Working candidate rules](#working-candidate-rules) below and take precedence over any conflicting rule later in this document, including the Stage 3 and Stage 2R notes.
 
 > **Stage 3 improvement candidate override:** The frozen text below records earlier rules. The active candidate draws up to two normal Race cards at Replenishment without exceeding six. One Treat/Prepare opportunity may occur before or after the combined Movement action. Movement must include at least one card, and completed payment, distance, Events, milestones, and Gut Checks cannot be changed retroactively. Finish or failed Marathon Gut Check interrupts the turn before post-Movement Treat/Prepare. Slot Movement may vacate a slot for a replacement installed afterward; the replacement begins its installation clock then. The Stage 2R Pace and Stopped Runner override still applies.
@@ -35,7 +37,7 @@ Pack preservation, Training and Gear still reduce the Pace Energy cost as writte
 **Movement Result = Effort from your one or two Movement cards + Pace bonus + installed bonuses + Event bonuses − Course Difficulty − 1 for each untreated Condition.**
 
 - **Each 1 of Movement Result moves one quarter-mile space.** This replaces the two-Effort-per-quarter-mile table under Effort, Movement, and Course. At each one-mile boundary, spend 1 Movement Result per quarter-mile already moved and adjust the remainder by the change in Difficulty, as written below.
-- **Course Difficulty is halved, rounded up.** A printed Difficulty of 3 counts as 2; 1 counts as 1; 0 stays 0.
+- **Course Difficulty is the number printed on the card, from 1 to 6.** It is no longer halved.
 - **Installed Training: +1 each.** Each installed Training card adds +1 to the Movement Result, in addition to its printed Effect.
 - **Equipped Gear: +1 each, up to the Difficulty.** Each equipped Gear card cancels 1 Difficulty on the mile where Movement starts, but never more than that mile's Difficulty. Attached Gear does not count.
 - **Movement card Energy cost:** Effort 1–3 costs 0, 4–6 costs 1 ⚡, 7+ costs 2 ⚡⚡ (unchanged).

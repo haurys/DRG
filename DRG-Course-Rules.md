@@ -15,7 +15,7 @@ Marathon examples: position 1 next to Start/Finish is outbound mile 1/return mil
 
 ## Per-side inventory and terminology
 
-The stored 60 sides are authoritative: Difficulty 1:9, 2:14, 3:9, 4:12, 5:5, 6:7, 7:1, 8:3; weighted total 210; mean 3.5. The older aggregate is superseded. Elevations are Steep Descent, Descent, Flat, Rolling, Incline, Steep Incline. Track is not a printed surface in this inventory.
+The stored 60 sides are authoritative: Difficulty 1:9, 2:14, 3:9, 4:12, 5:5, 6:11; weighted total 203; mean 3.4. Difficulty is capped at 6: C-09-B, C-29-B and C-30-B were 8 and C-25-B was 7 until December 29, 2026. The older aggregate is superseded. Elevations are Steep Descent, Descent, Flat, Rolling, Incline, Steep Incline. Track is not a printed surface in this inventory.
 
 ## Movement Model A and boundary
 

@@ -1,0 +1,2098 @@
+{
+ "Berlin": [
+  {
+   "mile": 1,
+   "name": "Victory Column Start",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Golden angel on the Siegessaule. Art prompt: A very wide flat boulevard through a park, a tall column topped with a golden winged statue on a roundabout ahead."
+  },
+  {
+   "mile": 2,
+   "name": "Reichstag & Government Quarter",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Glass dome, Chancellery. Art prompt: A flat road past a neoclassical parliament building with a glass dome and modern government buildings along a river."
+  },
+  {
+   "mile": 3,
+   "name": "Alt-Moabit",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Brick neighbourhood. Art prompt: A flat street of five-storey ornate apartment blocks with balconies, linden trees, tram lines."
+  },
+  {
+   "mile": 4,
+   "name": "Invalidenstrasse & Hauptbahnhof",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Glass central station. Art prompt: A flat avenue past a huge glass-and-steel central railway station, trams and modern offices."
+  },
+  {
+   "mile": 5,
+   "name": "Torstrasse",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Mitte cafes. Art prompt: A flat street through a trendy district of cafes, galleries and renovated apartment blocks."
+  },
+  {
+   "mile": 6,
+   "name": "Alexanderplatz & TV Tower",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Fernsehturm sphere. Art prompt: A flat wide square with a very tall concrete TV tower topped by a silver sphere, a world clock, trams."
+  },
+  {
+   "mile": 7,
+   "name": "Karl-Marx-Allee",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Socialist classicist boulevard. Art prompt: An extremely wide flat boulevard lined with monumental tiled socialist-era apartment blocks and twin domed towers."
+  },
+  {
+   "mile": 8,
+   "name": "Jannowitz Bridge",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Spree River crossing. Art prompt: A flat bridge over a calm river with tour boats, an elevated S-Bahn railway alongside."
+  },
+  {
+   "mile": 9,
+   "name": "Kottbusser Tor, Kreuzberg",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Elevated U-Bahn, street art. Art prompt: A flat street with a green elevated metro line on iron columns, graffiti-covered buildings, Turkish bakeries."
+  },
+  {
+   "mile": 10,
+   "name": "Hermannplatz, Neukolln",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Department store, big crowds. Art prompt: A flat busy square with an art-deco department store, crowds and drum bands."
+  },
+  {
+   "mile": 11,
+   "name": "Hasenheide Park",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Park edge, slight rollers. Art prompt: A road with gentle rises beside a wooded park, cobbled pavements, old apartment blocks."
+  },
+  {
+   "mile": 12,
+   "name": "Sudstern",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Church on a roundabout. Art prompt: A flat roundabout with a tall red-brick neo-gothic church in its centre, tree-lined streets radiating out."
+  },
+  {
+   "mile": 13,
+   "name": "Halfway: Yorckstrasse",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Railway bridges. Art prompt: A flat street crossing under rows of rusty steel railway bridges, a halfway banner."
+  },
+  {
+   "mile": 14,
+   "name": "Schoneberg",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Leafy residential streets. Art prompt: A flat leafy street of grand pre-war apartment buildings with stucco facades and balconies. Berlin Marathon Deck Page 7 Tips for keeping the deck consistent • Match the camera: every scene uses the same eye height and a centered vanishing point. • Make the terrain visible: downhills tilt toward the viewer and climbs rise toward the horizon. If a generator flattens a slope, add \"exaggerated perspective showing the slope.\" • Avoid trademarks: the prompts describe landmarks without race logos, sponsor names or banner text. Your own text overlay names each place. • Lay out the halves to match your cards: generate each mile as its own wide image, then place the return-leg image (14 to 26) upside down at the top of its card. Berlin Marathon Deck Page 8"
+  },
+  {
+   "mile": 15,
+   "name": "Rathaus Schoneberg",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Town hall tower. Art prompt: A flat square in front of a large town hall with a tall clock tower and a big open plaza."
+  },
+  {
+   "mile": 16,
+   "name": "Friedenau",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Quiet villas. Art prompt: A flat quiet residential street with villas behind hedges and mature chestnut trees."
+  },
+  {
+   "mile": 17,
+   "name": "Steglitz Schlossstrasse",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Shopping street. Art prompt: A flat shopping street with modern malls and an unusual angular tower building. Berlin Marathon Deck Page 6"
+  },
+  {
+   "mile": 18,
+   "name": "Wilder Eber Corner",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Famous party corner. Art prompt: A flat intersection packed with cheering crowds, bands on a stage, a corner pub with a wild boar sign."
+  },
+  {
+   "mile": 19,
+   "name": "Hohenzollerndamm",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Long straight avenue. Art prompt: A long flat avenue with wide pavements and big trees, apartment blocks stretching ahead. Berlin Marathon Deck Page 5"
+  },
+  {
+   "mile": 20,
+   "name": "Fehrbelliner Platz",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "1930s ministry buildings. Art prompt: A flat semicircular plaza surrounded by massive stone 1930s office buildings."
+  },
+  {
+   "mile": 21,
+   "name": "Kurfurstendamm West",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Grand shopping boulevard. Art prompt: A flat grand boulevard with a planted central median, elegant facades, luxury boutiques. Berlin Marathon Deck Page 4"
+  },
+  {
+   "mile": 22,
+   "name": "Memorial Church",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Bombed church spire. Art prompt: A flat road passing a ruined bombed church spire beside a modern octagonal blue-glass bell tower."
+  },
+  {
+   "mile": 23,
+   "name": "Wittenbergplatz & KaDeWe",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Department store, metro pavilion. Art prompt: A flat square with a classic department store and a small ornate metro entrance pavilion. Berlin Marathon Deck Page 3"
+  },
+  {
+   "mile": 24,
+   "name": "Potsdamer Platz",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Glass towers, Sony Center. Art prompt: A flat square of modern glass towers and a tented glass roof, a fragment of the Berlin Wall."
+  },
+  {
+   "mile": 25,
+   "name": "Leipziger Strasse & Gendarmenmarkt",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Twin cathedrals, concert hall. Art prompt: A flat square framed by two identical domed churches and a columned concert hall."
+  },
+  {
+   "mile": 26,
+   "name": "Unter den Linden & Brandenburg Gate",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Through the gate to the finish. Art prompt: A flat grand boulevard leading through a monumental sandstone gate topped by a chariot and four horses, finish gantry beyond. Berlin Marathon Deck Page 2"
+  }
+ ],
+ "Boston": [
+  {
+   "mile": 1,
+   "name": "Hopkinton Start Line",
+   "terrain": "Steep downhill",
+   "elevation": "Steep Descent",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Start arch, town common, steep drop down Main St. Art prompt: A small New England town's main street dropping steeply downhill from the start line. A painted start line across the asphalt, a tall metal start gantry overhead, crowd barriers lining both sides, a white church steeple and a town common with old oaks. Colonial-style homes with black shutters. The road clearly falls away ahead toward wooded hills."
+  },
+  {
+   "mile": 2,
+   "name": "Route 135 Descent",
+   "terrain": "Downhill",
+   "elevation": "Descent",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Wooded two-lane road, morning shade. Art prompt: A two-lane country road curving gently downhill through dense New England woods. Stone walls along the shoulders, utility poles, dappled shade from tall maples and pines. Faded yellow center lines. The road clearly descends ahead."
+  },
+  {
+   "mile": 3,
+   "name": "Ashland Rollers",
+   "terrain": "Downhill",
+   "elevation": "Descent",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Small-town homes, Ashland clock tower. Art prompt: A gently descending, winding road through a small mill town. Modest clapboard houses with front porches, a small white clock tower standing at the roadside, a railroad bridge in the distance. Lawns, mailboxes, picket fences."
+  },
+  {
+   "mile": 4,
+   "name": "Into Framingham",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Rolling road, open fields, fans in lawn chairs. Art prompt: A gently rolling suburban road rising and falling over low hills. Open grassy fields, scattered farmhouses, a red barn, empty lawn chairs set out along the roadside. Tall elms and maples. The road visibly undulates into the distance."
+  },
+  {
+   "mile": 5,
+   "name": "Framingham Straightaway",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Flat commercial strip. Art prompt: A long, perfectly flat, straight suburban commercial strip. Low-rise storefronts, a gas station, small plazas and parking lots, utility poles marching toward the horizon. Bright, open sky, plain and practical."
+  },
+  {
+   "mile": 6,
+   "name": "Framingham Train Depot",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Historic stone depot, rail crossing. Art prompt: A flat downtown road crossing railroad tracks with crossing gates and signals. A historic Romanesque stone train depot with a red tile roof beside the road, old brick commercial blocks, a small town square."
+  },
+  {
+   "mile": 7,
+   "name": "Lake Waushakum",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Water glimpses through the trees. Art prompt: A flat, quiet road with glimpses of a calm blue lake between trees on one side. Cattails and reeds at the water's edge, modest homes on the other side, a sandy shoreline. Peaceful and open."
+  },
+  {
+   "mile": 8,
+   "name": "Lake Cochituate",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Open, windy causeway with water on both sides. Art prompt: A rolling road along a narrow causeway with wide open water on both sides, wind-ruffled waves, a few sailboats. A guardrail, low shrubs, an open sky with drifting clouds. Exposed and breezy."
+  },
+  {
+   "mile": 9,
+   "name": "Natick Woods",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Quiet, tree-lined stretch. Art prompt: A gently rolling, tree-lined road through quiet woodland. Tall pines and birches, ferns along the shoulder, an old stone wall, a cluster of mailboxes at a driveway. Soft dappled light."
+  },
+  {
+   "mile": 10,
+   "name": "Natick Center",
+   "terrain": "Climb",
+   "elevation": "Incline",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "White church spire, town common. Art prompt: A modest climb into a classic New England town center. A tall white church with a spire, a town common with a gazebo and war memorial, brick storefronts, an old town hall."
+  },
+  {
+   "mile": 11,
+   "name": "Wellesley Line",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Rolling suburban road. Art prompt: A gently rolling suburban road through an affluent leafy town. Stone walls, manicured hedges, large colonial homes on wooded lots, a small town-line sign at the roadside."
+  },
+  {
+   "mile": 12,
+   "name": "The Scream Tunnel",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Wellesley College crowd with signs; a morale boost. Art prompt: A flat road running alongside a historic women's college campus. Ivy-covered Collegiate Gothic stone buildings, a long iron fence and stone wall, metal crowd barriers along the roadside covered in handmade cardboard signs, colorful balloons and pennants. Joyful energy."
+  },
+  {
+   "mile": 13,
+   "name": "Halfway: Wellesley Center",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "13.1 halfway banner, town shops. Art prompt: A gently rolling street through a charming upscale town center. Brick and Tudor-style shopfronts with awnings, flower boxes, a town hall with a turret, a blank banner strung across the road overhead."
+  },
+  {
+   "mile": 14,
+   "name": "Wellesley Rollers",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Leafy residential street. Art prompt: A gently rolling, quiet residential road. Large shingle-style homes behind stone walls, mature oaks and maples, a small pond glimpsed through the trees. Boston Marathon Deck Page 9 Tips for keeping the deck consistent • Match the camera: every scene uses the same eye height and a centered vanishing point. • Make the terrain visible: downhills tilt toward the viewer and climbs rise toward the horizon. If a generator flattens a slope, add \"exaggerated perspective showing the slope.\" • Avoid trademarks: the prompts describe landmarks without race logos, sponsor names or banner text. Your own text overlay names each place. • Lay out the halves to match your cards: generate each mile as its own wide image, then place the return-leg image (14 to 26) upside down at the top of its card. Boston Marathon Deck Page 10"
+  },
+  {
+   "mile": 15,
+   "name": "Wellesley Hills Drop",
+   "terrain": "Downhill",
+   "elevation": "Descent",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Long downhill that wears out the legs. Art prompt: A long, steady downhill on a wide suburban road. A stone clock tower in a small village square, upscale shops, houses on wooded hillsides. The road descends clearly into a valley. Boston Marathon Deck Page 8"
+  },
+  {
+   "mile": 16,
+   "name": "Lower Falls & Route 128 Bridge",
+   "terrain": "Drop, then climb",
+   "elevation": "Incline",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Dip over the Charles River, then a climb over the highway (Newton hill #1). Art prompt: The road dips down to a stone bridge over a rushing river with old mill buildings beside it, then climbs steeply up a highway overpass ahead with chain-link fencing and green highway signs. A clear valley-and-climb shape."
+  },
+  {
+   "mile": 17,
+   "name": "The Firehouse Turn",
+   "terrain": "Steep climb",
+   "elevation": "Steep Incline",
+   "difficulty": 5,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Newton fire station, right turn onto Comm Ave (hill #2). Art prompt: A sharp right-hand turn at a classic red-brick neighborhood fire station with tall arched red bay doors, then a steep climb up a broad tree-lined avenue. The hill rises visibly ahead. Boston Marathon Deck Page 7"
+  },
+  {
+   "mile": 18,
+   "name": "Commonwealth Avenue",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Grand homes, grassy median, carriage road. Art prompt: A gently rolling, very wide boulevard with a long grassy median of mature trees. A narrow carriage road runs alongside, large Victorian and Tudor-style mansions sit on deep lawns, and iron lampposts line the way."
+  },
+  {
+   "mile": 19,
+   "name": "Newton City Hall",
+   "terrain": "Climb",
+   "elevation": "Incline",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Hill #3, City Hall lawn. Art prompt: A moderate climb on a grand boulevard past a stately red-brick colonial-revival city hall with a white cupola, set on a wide sloping lawn with old trees. A carriage road runs parallel behind a grassy strip. Boston Marathon Deck Page 6"
+  },
+  {
+   "mile": 20,
+   "name": "Base of Heartbreak",
+   "terrain": "Steep climb",
+   "elevation": "Steep Incline",
+   "difficulty": 6,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Heartbreak Hill sign, a long grind ahead. Art prompt: A long, steep climb on a wide tree-lined boulevard, the road rising sharply toward a distant crest. A green street sign at the roadside, a grassy center median with old trees, large Victorian homes set back on lawns. Imposing, grinding uphill feeling."
+  },
+  {
+   "mile": 21,
+   "name": "Heartbreak Hill / Boston College",
+   "terrain": "Steep climb",
+   "elevation": "Steep Incline",
+   "difficulty": 6,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Hardest mile. Summit, BC students cheering, Gothic towers. Art prompt: The crest of a long, steep hill on a broad boulevard with a grassy median. At the top, Gothic Revival stone university buildings with tall towers and spires, maroon-and-gold banners on lampposts. The road behind is visibly steep; ahead it finally levels. Boston Marathon Deck Page 5"
+  },
+  {
+   "mile": 22,
+   "name": "Chestnut Hill Reservoir",
+   "terrain": "Steep downhill",
+   "elevation": "Steep Descent",
+   "difficulty": 5,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Steep drop to Cleveland Circle, reservoir alongside. Art prompt: A steep downhill avenue with a broad reservoir to one side, its water glittering behind a low iron fence and grassy embankment. Gothic stone college towers on the hill behind the viewer's shoulder, the road plunging down toward a busy intersection with trolley tracks."
+  },
+  {
+   "mile": 23,
+   "name": "Beacon Street",
+   "terrain": "Downhill",
+   "elevation": "Descent",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Trolley tracks, brownstones. Art prompt: A wide, gently descending avenue with trolley tracks in a tree-lined center median. Stately red-brick rowhouses and bow-front brownstones on both sides, wrought-iron railings, stoops. A distant city skyline appears at the end of the road. Boston Marathon Deck Page 4"
+  },
+  {
+   "mile": 24,
+   "name": "Coolidge Corner",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Dense crowds, storefronts; where runners hit the wall. Art prompt: A flat, busy urban avenue with a trolley track median of gravel and steel rails down the center. Three- and four-story brick buildings with ground-floor shops, cafes and awnings, an old marquee movie theater. Crosswalks and street lamps."
+  },
+  {
+   "mile": 25,
+   "name": "Kenmore Square",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Triangle sign ('1 mile to go'), Fenway, Mass Ave underpass. Art prompt: A busy flat city square where several avenues meet. Old brick and limestone buildings, a large neon triangle sign rising on a rooftop, the green steel back of a historic ballpark visible down a side street. Overhead traffic lights and trolley wires. Just ahead, the road dips briefly into a short concrete underpass. Boston Marathon Deck Page 3"
+  },
+  {
+   "mile": 26,
+   "name": "Right on Hereford, Left on Boylston",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Finish at Copley Square, Boston Public Library. Includes the final 0.2. Art prompt: A wide, flat city boulevard lined with elegant brownstones and shopfronts, metal crowd barriers and flags of many nations on both sides. In the distance a painted finish line and a large finish gantry stand in front of a grand granite library with arched windows, and a tall glass skyscraper rises behind. Blue-and-yellow bunting. Celebratory, triumphant mood."
+  }
+ ],
+ "Cape Town": [
+  {
+   "mile": 1,
+   "name": "Green Point Start",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Stadium, Signal Hill. Art prompt: A flat road beside a circular stadium, Signal Hill and Table Mountain behind."
+  },
+  {
+   "mile": 2,
+   "name": "Somerset Road",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "De Waterkant. Art prompt: A flat street with colourful cottages."
+  },
+  {
+   "mile": 3,
+   "name": "Foreshore",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Convention Centre. Art prompt: A flat wide road past a modern convention centre and harbour cranes."
+  },
+  {
+   "mile": 4,
+   "name": "Castle of Good Hope",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Star-shaped fort. Art prompt: A flat road passing a 17th-century star-shaped stone fort with a yellow gateway."
+  },
+  {
+   "mile": 5,
+   "name": "Woodstock",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Street-art murals. Art prompt: A flat street of Victorian semis covered in murals."
+  },
+  {
+   "mile": 6,
+   "name": "Salt River",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Old industrial strip. Art prompt: A rolling road past old factories and railway lines."
+  },
+  {
+   "mile": 7,
+   "name": "Observatory",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Bohemian village. Art prompt: A rolling street with cafes, painted shopfronts and Devil's Peak above."
+  },
+  {
+   "mile": 8,
+   "name": "Mowbray",
+   "terrain": "Climb",
+   "elevation": "Incline",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Rise to the suburbs. Art prompt: A gradual climb on a main road with Devil's Peak looming."
+  },
+  {
+   "mile": 9,
+   "name": "Rondebosch & UCT",
+   "terrain": "Climb",
+   "elevation": "Incline",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "University on the mountain. Art prompt: A climbing road beneath a university with columned buildings on the mountainside."
+  },
+  {
+   "mile": 10,
+   "name": "Newlands",
+   "terrain": "Climb",
+   "elevation": "Incline",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Rugby stadium, oaks. Art prompt: A road climbing through oak trees past a rugby stadium and a brewery."
+  },
+  {
+   "mile": 11,
+   "name": "Claremont",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Leafy suburbs. Art prompt: A rolling road with oaks and Cape Dutch gables."
+  },
+  {
+   "mile": 12,
+   "name": "Southern Turnaround",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Kenilworth. Art prompt: A rolling road with a turnaround, mountain backdrop."
+  },
+  {
+   "mile": 13,
+   "name": "Main Road: Halfway",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Heading back north. Art prompt: A rolling road with the mountain to the left, halfway banner."
+  },
+  {
+   "mile": 14,
+   "name": "Rosebank",
+   "terrain": "Downhill",
+   "elevation": "Descent",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Gentle descent. Art prompt: A road descending gently with suburban shops. Cape Town Marathon Deck Page 6 Tips for keeping the deck consistent • Match the camera: every scene uses the same eye height and a centered vanishing point. • Make the terrain visible: downhills tilt toward the viewer and climbs rise toward the horizon. If a generator flattens a slope, add \"exaggerated perspective showing the slope.\" • Avoid trademarks: the prompts describe landmarks without race logos, sponsor names or banner text. Your own text overlay names each place. • Lay out the halves to match your cards: generate each mile as its own wide image, then place the return-leg image (14 to 26) upside down at the top of its card. Cape Town Marathon Deck Page 7"
+  },
+  {
+   "mile": 15,
+   "name": "Mowbray Return",
+   "terrain": "Downhill",
+   "elevation": "Descent",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Downhill back to the city. Art prompt: A descending road with the city bowl ahead."
+  },
+  {
+   "mile": 16,
+   "name": "Observatory Return",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Flat stretch. Art prompt: A flat road with old cottages."
+  },
+  {
+   "mile": 17,
+   "name": "Albert Road",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Woodstock Exchange. Art prompt: A flat road with old warehouses. Cape Town Marathon Deck Page 5"
+  },
+  {
+   "mile": 18,
+   "name": "District Six",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Remembered neighbourhood. Art prompt: A flat road past open ground and a museum."
+  },
+  {
+   "mile": 19,
+   "name": "Grand Parade & City Hall",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Edwardian City Hall. Art prompt: A flat square with a sandstone city hall and a clock tower."
+  },
+  {
+   "mile": 20,
+   "name": "Company's Garden",
+   "terrain": "Climb",
+   "elevation": "Incline",
+   "difficulty": 5,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Slight climb, old garden. Art prompt: A road climbing gently past a historic garden with oaks and Parliament buildings. Cape Town Marathon Deck Page 4"
+  },
+  {
+   "mile": 21,
+   "name": "Long Street",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Victorian balconies. Art prompt: A rolling street with iron-lace balconies and colourful shops."
+  },
+  {
+   "mile": 22,
+   "name": "Bo-Kaap",
+   "terrain": "Climb",
+   "elevation": "Incline",
+   "difficulty": 5,
+   "surface": "Cobblestone",
+   "route": "Road",
+   "text": "Colourful houses. Art prompt: A steep cobbled climb between brightly painted houses with a mosque minaret."
+  },
+  {
+   "mile": 23,
+   "name": "Strand Street Descent",
+   "terrain": "Downhill",
+   "elevation": "Descent",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Down toward the harbour. Art prompt: A descending street toward the harbour. Cape Town Marathon Deck Page 3"
+  },
+  {
+   "mile": 24,
+   "name": "V&A Waterfront",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Clock tower, harbour. Art prompt: A flat harbour road with a red clock tower and fishing boats."
+  },
+  {
+   "mile": 25,
+   "name": "Granger Bay & Mouille Point",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Ocean and lighthouse. Art prompt: A flat seafront road with a red-and-white lighthouse and waves."
+  },
+  {
+   "mile": 26,
+   "name": "Vlei Road Finish",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Stadium, Signal Hill. Art prompt: A flat road to a finish gantry beside the stadium, Signal Hill above. Cape Town Marathon Deck Page 2"
+  }
+ ],
+ "Chicago": [
+  {
+   "mile": 1,
+   "name": "Grant Park Start",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Buckingham Fountain, skyline. Art prompt: A flat wide drive in a lakefront park, a big tiered fountain and a wall of skyscrapers ahead, start gantry."
+  },
+  {
+   "mile": 2,
+   "name": "Lower Randolph Tunnel",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Underground roadway, lost GPS. Art prompt: A flat road dipping under the city into a dim concrete tunnel lit by lights, then bursting out among towers."
+  },
+  {
+   "mile": 3,
+   "name": "State Street Bridge",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "First river crossing, Marina City. Art prompt: A flat carpeted bascule bridge over a green river, two round corncob-shaped towers on the bank."
+  },
+  {
+   "mile": 4,
+   "name": "LaSalle Street Canyon",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Board of Trade at the end. Art prompt: A flat street in a deep canyon of skyscrapers ending at an art-deco tower topped by a statue."
+  },
+  {
+   "mile": 5,
+   "name": "Lincoln Park Zoo",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Park and lagoon. Art prompt: A flat road through a park with a lagoon and a red-brick zoo building, skyline behind."
+  },
+  {
+   "mile": 6,
+   "name": "Lakeview",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Brownstones and greystones. Art prompt: A flat street lined with three-flat greystone homes and leafy trees."
+  },
+  {
+   "mile": 7,
+   "name": "Wrigleyville",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Ballpark marquee. Art prompt: A flat street past an ivy-covered brick ballpark with a red marquee sign above its entrance."
+  },
+  {
+   "mile": 8,
+   "name": "Boystown / Halsted",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Rainbow pylons, big party. Art prompt: A flat street with tall rainbow-striped pylons, drag performers' stages, cheering crowds."
+  },
+  {
+   "mile": 9,
+   "name": "Old Town",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Victorian row houses. Art prompt: A flat street with Victorian row houses, gas lamps, small taverns."
+  },
+  {
+   "mile": 10,
+   "name": "River North",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Galleries and lofts. Art prompt: A flat street of converted brick warehouse lofts and art galleries, the river ahead."
+  },
+  {
+   "mile": 11,
+   "name": "West Loop",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Fulton Market. Art prompt: A flat street through a former meatpacking district of brick warehouses turned restaurants."
+  },
+  {
+   "mile": 12,
+   "name": "West Town",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Murals and taquerias. Art prompt: A flat street of two-storey brick buildings with painted murals and corner shops."
+  },
+  {
+   "mile": 13,
+   "name": "United Center: Halfway",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Basketball arena statue. Art prompt: A flat wide road past a huge modern arena with a bronze statue of a leaping basketball player."
+  },
+  {
+   "mile": 14,
+   "name": "Jackson Boulevard",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Back toward the skyline. Art prompt: A flat boulevard heading east, the skyline and a tall black tower straight ahead. Chicago Marathon Deck Page 7 Tips for keeping the deck consistent • Match the camera: every scene uses the same eye height and a centered vanishing point. • Make the terrain visible: downhills tilt toward the viewer and climbs rise toward the horizon. If a generator flattens a slope, add \"exaggerated perspective showing the slope.\" • Avoid trademarks: the prompts describe landmarks without race logos, sponsor names or banner text. Your own text overlay names each place. • Lay out the halves to match your cards: generate each mile as its own wide image, then place the return-leg image (14 to 26) upside down at the top of its card. Chicago Marathon Deck Page 8"
+  },
+  {
+   "mile": 15,
+   "name": "Greektown",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Blue-and-white restaurants. Art prompt: A flat street with Greek restaurants, blue and white columns, flags strung overhead. Chicago Marathon Deck Page 6"
+  },
+  {
+   "mile": 16,
+   "name": "Little Italy",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Taylor Street. Art prompt: A flat street of Italian bakeries and restaurants, red-white-green flags and banners."
+  },
+  {
+   "mile": 17,
+   "name": "Medical District",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Hospitals and campus. Art prompt: A flat wide road past modern hospital towers and a university campus."
+  },
+  {
+   "mile": 18,
+   "name": "Pilsen",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Mexican murals. Art prompt: A flat street with vivid Mexican murals covering entire walls, papel picado strung overhead. Chicago Marathon Deck Page 5"
+  },
+  {
+   "mile": 19,
+   "name": "18th Street",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Mariachi bands. Art prompt: A flat busy street with mariachi bands, colourful shopfronts, churches with twin towers."
+  },
+  {
+   "mile": 20,
+   "name": "Canal Street",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Industrial stretch. Art prompt: A flat quiet industrial road with rail yards and warehouses, few spectators."
+  },
+  {
+   "mile": 21,
+   "name": "Chinatown",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Gate, pagoda, lion dancers. Art prompt: A flat street through an ornate Chinese gate with green tiled roofs, red lanterns and dancing lions. Chicago Marathon Deck Page 4"
+  },
+  {
+   "mile": 22,
+   "name": "Bridgeport & Sox Park",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Baseball stadium. Art prompt: A flat road past a big modern ballpark, Irish pubs, bungalows."
+  },
+  {
+   "mile": 23,
+   "name": "Bronzeville",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Historic Black Metropolis. Art prompt: A flat street with stately greystones, the Victory Monument with a bronze soldier."
+  },
+  {
+   "mile": 24,
+   "name": "Michigan Avenue South",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Long straight grind. Art prompt: A long flat avenue running straight north, the skyline slowly growing on the horizon. Chicago Marathon Deck Page 3"
+  },
+  {
+   "mile": 25,
+   "name": "South Loop",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Into the final mile. Art prompt: A flat avenue with new high-rises and crowds thickening."
+  },
+  {
+   "mile": 26,
+   "name": "Mount Roosevelt to the Finish",
+   "terrain": "Climb",
+   "elevation": "Incline",
+   "difficulty": 5,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Short hill, then Grant Park finish. Art prompt: A short sharp ramp up a road overpass with a sign reading only a hill, then a downhill to a finish gantry in a park. Chicago Marathon Deck Page 2"
+  }
+ ],
+ "London": [
+  {
+   "mile": 1,
+   "name": "Blackheath Start",
+   "terrain": "Downhill",
+   "elevation": "Descent",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Open heath, start gantries. Art prompt: A road descending from a wide open grassy heath, start gantries, rows of portable toilets in the distance, Victorian terraces on the edge."
+  },
+  {
+   "mile": 2,
+   "name": "Charlton Road",
+   "terrain": "Downhill",
+   "elevation": "Descent",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Suburban downhill. Art prompt: A suburban road sloping gently downhill between Victorian terraced houses with bay windows, chimney pots and small front gardens."
+  },
+  {
+   "mile": 3,
+   "name": "Woolwich Barracks",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Royal Artillery Barracks, start merges. Art prompt: A flat road past a very long Georgian barracks facade with columns, a parade ground, where two wide roads merge."
+  },
+  {
+   "mile": 4,
+   "name": "Charlton Riverside",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Thames-side industry. Art prompt: A flat road with glimpses of the River Thames, cranes and the silver curved shells of a tidal flood barrier."
+  },
+  {
+   "mile": 5,
+   "name": "Greenwich Approach",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Georgian terraces. Art prompt: A flat road into a historic riverside town of Georgian brick terraces, pubs with hanging baskets."
+  },
+  {
+   "mile": 6,
+   "name": "Cutty Sark",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Tea clipper under a glass canopy. Art prompt: A flat road circling a historic three-masted tall ship raised on a glass canopy, a grand domed naval college beyond."
+  },
+  {
+   "mile": 7,
+   "name": "Deptford",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "High street, old church spire. Art prompt: A flat bustling high street with market stalls, a baroque church tower, red buses parked."
+  },
+  {
+   "mile": 8,
+   "name": "Surrey Quays",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Docks and marinas. Art prompt: A flat road beside former docks turned into marinas, moored boats, brick warehouses converted to flats."
+  },
+  {
+   "mile": 9,
+   "name": "Rotherhithe",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Riverside warehouses, cobbles. Art prompt: A flat narrow street between tall Victorian brick warehouses with iron walkways overhead, cobbled patches."
+  },
+  {
+   "mile": 10,
+   "name": "Jamaica Road, Bermondsey",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Wide road, roaring crowds. Art prompt: A wide flat road through an inner-city neighbourhood, council estates and terraces, crowds of bunting."
+  },
+  {
+   "mile": 11,
+   "name": "Shad Thames Approach",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Tower Bridge towers appear. Art prompt: A flat road with two gothic stone bridge towers rising ahead above the rooftops."
+  },
+  {
+   "mile": 12,
+   "name": "Tower Bridge",
+   "terrain": "Climb",
+   "elevation": "Incline",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Blue-and-white bascule bridge. Art prompt: A road rising onto a Victorian bascule bridge with two neo-gothic stone towers and blue-and-white suspension chains, the River Thames below."
+  },
+  {
+   "mile": 13,
+   "name": "The Highway: Halfway",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Wapping, the half-way point. Art prompt: A flat dual carriageway along the north bank, warehouse apartments, a halfway banner overhead, Canary Wharf towers in the distance."
+  },
+  {
+   "mile": 14,
+   "name": "Limehouse",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Basin with narrowboats. Art prompt: A flat road past a marina basin with colourful narrowboats, a tall white church tower. London Marathon Deck Page 8 Tips for keeping the deck consistent • Match the camera: every scene uses the same eye height and a centered vanishing point. • Make the terrain visible: downhills tilt toward the viewer and climbs rise toward the horizon. If a generator flattens a slope, add \"exaggerated perspective showing the slope.\" • Avoid trademarks: the prompts describe landmarks without race logos, sponsor names or banner text. Your own text overlay names each place. • Lay out the halves to match your cards: generate each mile as its own wide image, then place the return-leg image (14 to 26) upside down at the top of its card. London Marathon Deck Page 9"
+  },
+  {
+   "mile": 15,
+   "name": "Westferry Road",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Into the Isle of Dogs. Art prompt: A flat road heading south with glass skyscrapers rising to the left and the river to the right."
+  },
+  {
+   "mile": 16,
+   "name": "Isle of Dogs",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Riverside estate, quiet stretch. Art prompt: A flat quiet road around the bend of the river, low housing estates, the domed arena visible across the water. London Marathon Deck Page 7"
+  },
+  {
+   "mile": 17,
+   "name": "Mudchute",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "City farm, open space. Art prompt: A flat road with a city farm's green fields on one side and the docklands light railway on concrete stilts above."
+  },
+  {
+   "mile": 18,
+   "name": "Canary Wharf",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Glass towers, underpasses, lost GPS. Art prompt: A road dipping through glass skyscraper canyons, polished stone plazas and tunnels between towers, reflective surfaces everywhere. London Marathon Deck Page 6"
+  },
+  {
+   "mile": 19,
+   "name": "West India Quay",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Dockside warehouses and towers. Art prompt: A road with small rises and dips beside a dock with Georgian warehouses reflected in still water and glass towers behind."
+  },
+  {
+   "mile": 20,
+   "name": "Poplar",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Elevated railway, back toward the city. Art prompt: A flat road beneath concrete elevated railway viaducts heading west, the city skyline ahead. London Marathon Deck Page 5"
+  },
+  {
+   "mile": 21,
+   "name": "The Highway Westbound",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Runners heading out on the other side. Art prompt: A flat dual carriageway, the City's skyscrapers including a gherkin-shaped tower ahead."
+  },
+  {
+   "mile": 22,
+   "name": "Tower of London",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Medieval fortress walls. Art prompt: A flat road past a medieval stone fortress with a central white keep and turrets, a grassy moat. London Marathon Deck Page 4"
+  },
+  {
+   "mile": 23,
+   "name": "Lower Thames Street Tunnel",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Riverside tunnels and underpasses. Art prompt: A road dipping into a short concrete underpass beside the river, a great domed cathedral glimpsed above."
+  },
+  {
+   "mile": 24,
+   "name": "Victoria Embankment",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Thames, Cleopatra's Needle. Art prompt: A flat tree-lined river embankment with ornate cast-iron lamps, an ancient obelisk, a giant observation wheel across the river. London Marathon Deck Page 3"
+  },
+  {
+   "mile": 25,
+   "name": "Big Ben & Westminster",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Clock tower, Houses of Parliament. Art prompt: A flat road turning beside a gothic clock tower and the ornate facade of a riverside parliament building."
+  },
+  {
+   "mile": 26,
+   "name": "Birdcage Walk to The Mall",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Buckingham Palace, red road, finish. Art prompt: A flat red-surfaced ceremonial avenue lined with plane trees and Union flags, a grand palace and golden-topped memorial, finish gantry ahead. London Marathon Deck Page 2"
+  }
+ ],
+ "New York City": [
+  {
+   "mile": 1,
+   "name": "Verrazzano-Narrows Bridge",
+   "terrain": "Steep climb",
+   "elevation": "Steep Incline",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Massive suspension bridge climb. Art prompt: A long steep climb up the deck of a giant suspension bridge with towering steel towers and cables, the harbor and Manhattan skyline far below."
+  },
+  {
+   "mile": 2,
+   "name": "Into Brooklyn",
+   "terrain": "Downhill",
+   "elevation": "Descent",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Bridge descent, Bay Ridge. Art prompt: A long descent off a suspension bridge into a neighborhood, the bridge's towers behind."
+  },
+  {
+   "mile": 3,
+   "name": "Bay Ridge",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Fourth Avenue begins. Art prompt: A flat wide avenue with brick row houses and shops, crowds and bands."
+  },
+  {
+   "mile": 4,
+   "name": "Sunset Park",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Long gentle rise. Art prompt: A long avenue with a barely noticeable gradual rise, brownstones, Latin bakeries."
+  },
+  {
+   "mile": 5,
+   "name": "Park Slope",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Fourth Avenue continues. Art prompt: A gently undulating avenue with apartment buildings and brownstone side streets."
+  },
+  {
+   "mile": 6,
+   "name": "Atlantic Avenue & Barclays Center",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Rusty arena, clock tower. Art prompt: A flat intersection by a rust-coloured steel arena and an old bank clock tower."
+  },
+  {
+   "mile": 7,
+   "name": "Fort Greene",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Lafayette Avenue. Art prompt: A gently rolling tree-lined street with brownstones and stoops."
+  },
+  {
+   "mile": 8,
+   "name": "Bedford-Stuyvesant",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Brownstone blocks. Art prompt: A gently rolling avenue with ornate brownstones and churches."
+  },
+  {
+   "mile": 9,
+   "name": "Williamsburg Hasidic Section",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Quiet stretch. Art prompt: A quiet street with brick apartment buildings and few spectators."
+  },
+  {
+   "mile": 10,
+   "name": "Williamsburg",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Hip Bedford Avenue. Art prompt: A flat street with cafes, murals, converted factories."
+  },
+  {
+   "mile": 11,
+   "name": "Greenpoint",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Polish bakeries. Art prompt: A flat street with Polish delis and an old church."
+  },
+  {
+   "mile": 12,
+   "name": "McGuinness Boulevard",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Toward the Pulaski. Art prompt: A wide flat boulevard with low industrial buildings."
+  },
+  {
+   "mile": 13,
+   "name": "Pulaski Bridge: Halfway",
+   "terrain": "Climb",
+   "elevation": "Incline",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Into Queens. Art prompt: A short climb up a steel drawbridge over a narrow industrial creek, the full Manhattan skyline glittering across the river, a blank halfway banner strung overhead."
+  },
+  {
+   "mile": 14,
+   "name": "Long Island City",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Queens loop. Art prompt: A flat street between gleaming new glass apartment towers and old brick warehouses, an elevated subway line, Manhattan towers peeking between buildings. New York City Marathon Deck Page 8 Tips for keeping the deck consistent • Match the camera: every scene uses the same eye height and a centered vanishing point. • Make the terrain visible: downhills tilt toward the viewer and climbs rise toward the horizon. If a generator flattens a slope, add \"exaggerated perspective showing the slope.\" • Avoid trademarks: the prompts describe landmarks without race logos, sponsor names or banner text. Your own text overlay names each place. • Lay out the halves to match your cards: generate each mile as its own wide image, then place the return-leg image (14 to 26) upside down at the top of its card. New York City Marathon Deck Page 9"
+  },
+  {
+   "mile": 15,
+   "name": "Queensboro Bridge",
+   "terrain": "Steep climb",
+   "elevation": "Steep Incline",
+   "difficulty": 5,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Silent lower-deck climb. Art prompt: A long steady climb along the lower deck of a huge steel cantilever bridge, criss-crossing girders overhead casting striped shadows, dim and eerily quiet, the river and skyline flashing through the steel."
+  },
+  {
+   "mile": 16,
+   "name": "First Avenue Roar",
+   "terrain": "Downhill",
+   "elevation": "Descent",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Descent into Manhattan. Art prompt: A sweeping curved ramp descending off a steel bridge onto a very wide avenue, both sidewalks packed many deep behind barriers, flags and balloons, a wall of apartment towers stretching north. New York City Marathon Deck Page 7"
+  },
+  {
+   "mile": 17,
+   "name": "Upper East Side",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "First Avenue. Art prompt: A very wide gently undulating avenue lined with tall brick apartment towers, awnings, delis on the corners, barriers and flags stretching to the horizon."
+  },
+  {
+   "mile": 18,
+   "name": "First Avenue North",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Long gradual drag. Art prompt: A long straight avenue that seems to go on forever, rows of brick apartment buildings and fire escapes, autumn trees in planters, water cups scattered on the asphalt. New York City Marathon Deck Page 6"
+  },
+  {
+   "mile": 19,
+   "name": "East Harlem",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Spanish Harlem murals. Art prompt: A gently rolling avenue with vibrant painted murals on building walls, tall red-brick public housing towers, bodegas with bright signs, Puerto Rican flags."
+  },
+  {
+   "mile": 20,
+   "name": "Willis Avenue Bridge",
+   "terrain": "Climb",
+   "elevation": "Incline",
+   "difficulty": 5,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Into the Bronx. Art prompt: A short climb onto a modern steel truss bridge over a narrow river, the Bronx's brick buildings and elevated tracks ahead. New York City Marathon Deck Page 5"
+  },
+  {
+   "mile": 21,
+   "name": "The Bronx (2026 Route)",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "New five-turn section in Mott Haven. Art prompt: A street through a Bronx neighbourhood of brick apartment buildings and colourful murals, sharp turns marked by barriers, a DJ booth on the corner."
+  },
+  {
+   "mile": 22,
+   "name": "Madison Avenue Bridge",
+   "terrain": "Climb",
+   "elevation": "Incline",
+   "difficulty": 5,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Back to Manhattan. Art prompt: A short climb over an old steel swing bridge with ornate railings across a narrow river, Harlem brownstones ahead. New York City Marathon Deck Page 4"
+  },
+  {
+   "mile": 23,
+   "name": "Fifth Avenue",
+   "terrain": "Steep climb",
+   "elevation": "Steep Incline",
+   "difficulty": 6,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Long climb. Art prompt: A long relentless uphill avenue with a park's stone wall and autumn trees on one side and grand pre-war apartment buildings and museums on the other."
+  },
+  {
+   "mile": 24,
+   "name": "Central Park Entry",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Engineers' Gate. Art prompt: A road turning through a stone gateway into a park, rolling asphalt drive under arching red and golden trees, old iron lamp posts. New York City Marathon Deck Page 3"
+  },
+  {
+   "mile": 25,
+   "name": "Central Park Drive",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Rolling park roads. Art prompt: A rolling park drive past grey rock outcrops, a lake glimpsed through trees, golden autumn leaves on the road, skyscrapers rising above the treetops."
+  },
+  {
+   "mile": 26,
+   "name": "Central Park South to the Finish",
+   "terrain": "Climb",
+   "elevation": "Incline",
+   "difficulty": 5,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Uphill finish. Art prompt: A road along the southern edge of a park with horse carriages and luxury hotels, rising slightly past a circle with a tall column, then turning into the park to a finish gantry flanked by grandstands. New York City Marathon Deck Page 2"
+  }
+ ],
+ "Sydney": [
+  {
+   "mile": 1,
+   "name": "North Sydney Start",
+   "terrain": "Downhill",
+   "elevation": "Descent",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Miller Street towers. Art prompt: A road sloping downhill between North Sydney office towers, start gantry, crowds."
+  },
+  {
+   "mile": 2,
+   "name": "Sydney Harbour Bridge",
+   "terrain": "Climb",
+   "elevation": "Incline",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Steel arch climb. Art prompt: A road climbing onto a giant grey steel arch bridge with granite pylons, the harbour below and the Opera House sails to the side."
+  },
+  {
+   "mile": 3,
+   "name": "Into The Rocks",
+   "terrain": "Downhill",
+   "elevation": "Descent",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Bridge descent, sandstone. Art prompt: A road descending off the bridge toward old sandstone warehouses and terraces."
+  },
+  {
+   "mile": 4,
+   "name": "Barangaroo",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Harbourside towers. Art prompt: A flat harbourside road with glass towers and a sandstone headland park."
+  },
+  {
+   "mile": 5,
+   "name": "Darling Harbour",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Pyrmont Bridge. Art prompt: A road crossing an old swing bridge over a harbour with boats, a museum and city towers."
+  },
+  {
+   "mile": 6,
+   "name": "Pyrmont",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Sandstone and wharves. Art prompt: A rolling street with sandstone terraces and old wool stores."
+  },
+  {
+   "mile": 7,
+   "name": "Ultimo & Haymarket",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "University and Chinatown edge. Art prompt: A rolling street with a crumpled-paper brick building and Chinatown arches."
+  },
+  {
+   "mile": 8,
+   "name": "Surry Hills",
+   "terrain": "Climb",
+   "elevation": "Incline",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Terrace-house climb. Art prompt: A street climbing between Victorian terrace houses with iron lace balconies."
+  },
+  {
+   "mile": 9,
+   "name": "Moore Park",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Stadium precinct. Art prompt: A road along fig trees with a cricket ground's grandstand."
+  },
+  {
+   "mile": 10,
+   "name": "Anzac Parade Outbound",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Long wide boulevard. Art prompt: A long wide road with a light-rail line, fig trees and low buildings."
+  },
+  {
+   "mile": 11,
+   "name": "Kensington",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Racecourse fringe. Art prompt: A rolling boulevard past a racecourse and apartments."
+  },
+  {
+   "mile": 12,
+   "name": "Anzac Parade Turnaround",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Hairpin near the university. Art prompt: A wide road with cones marking a turnaround and university buildings."
+  },
+  {
+   "mile": 13,
+   "name": "Anzac Parade: Halfway",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Halfway home. Art prompt: A rolling boulevard heading back north, city towers on the horizon, halfway banner."
+  },
+  {
+   "mile": 14,
+   "name": "Anzac Parade Return",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Light rail alongside. Art prompt: A long avenue with light rail tracks and Moreton Bay figs. Sydney Marathon Deck Page 7 Tips for keeping the deck consistent • Match the camera: every scene uses the same eye height and a centered vanishing point. • Make the terrain visible: downhills tilt toward the viewer and climbs rise toward the horizon. If a generator flattens a slope, add \"exaggerated perspective showing the slope.\" • Avoid trademarks: the prompts describe landmarks without race logos, sponsor names or banner text. Your own text overlay names each place. • Lay out the halves to match your cards: generate each mile as its own wide image, then place the return-leg image (14 to 26) upside down at the top of its card. Sydney Marathon Deck Page 8"
+  },
+  {
+   "mile": 15,
+   "name": "Into Centennial Park",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Grand gates. Art prompt: A flat road through ornate sandstone-and-iron park gates. Sydney Marathon Deck Page 6"
+  },
+  {
+   "mile": 16,
+   "name": "Centennial Park Grand Drive",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Wide open parkland. Art prompt: A flat loop road with palms, ponds and paperbark trees, open grassy fields."
+  },
+  {
+   "mile": 17,
+   "name": "Centennial Park Ponds",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Black swans. Art prompt: A flat road beside a lake with black swans and reeds."
+  },
+  {
+   "mile": 18,
+   "name": "Paddington",
+   "terrain": "Climb",
+   "elevation": "Incline",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Oxford Street climb. Art prompt: A road climbing between Victorian terraces and boutique shops, a sandstone barracks wall. Sydney Marathon Deck Page 5"
+  },
+  {
+   "mile": 19,
+   "name": "Oxford Street",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Taylor Square. Art prompt: A rolling street with cafes, rainbow flags and old pubs."
+  },
+  {
+   "mile": 20,
+   "name": "Darlinghurst",
+   "terrain": "Downhill",
+   "elevation": "Descent",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Descent toward the city. Art prompt: A road descending past sandstone buildings and towers."
+  },
+  {
+   "mile": 21,
+   "name": "Hyde Park & St Mary's",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Cathedral, Archibald fountain. Art prompt: A flat road by a park with an avenue of fig trees and a sandstone gothic cathedral. Sydney Marathon Deck Page 4"
+  },
+  {
+   "mile": 22,
+   "name": "Woolloomooloo",
+   "terrain": "Downhill",
+   "elevation": "Descent",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Finger wharf. Art prompt: A road descending to a long timber wharf, naval ships moored."
+  },
+  {
+   "mile": 23,
+   "name": "The Domain",
+   "terrain": "Climb",
+   "elevation": "Incline",
+   "difficulty": 5,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Art gallery climb. Art prompt: A road climbing past a classical sandstone art gallery and parkland."
+  },
+  {
+   "mile": 24,
+   "name": "Mrs Macquarie's Chair",
+   "terrain": "Climb",
+   "elevation": "Incline",
+   "difficulty": 5,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Late climb, harbour view. Art prompt: A road climbing toward a headland with a sandstone seat, the Opera House and Harbour Bridge across the water. Sydney Marathon Deck Page 3"
+  },
+  {
+   "mile": 25,
+   "name": "Royal Botanic Garden",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Harbour foreshore. Art prompt: A rolling path through gardens with palms and sea walls."
+  },
+  {
+   "mile": 26,
+   "name": "Opera House Finish",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Under the sails. Art prompt: A flat forecourt below the white sail-shaped Opera House, Harbour Bridge behind, finish gantry. Sydney Marathon Deck Page 2"
+  }
+ ],
+ "Tokyo": [
+  {
+   "mile": 1,
+   "name": "Shinjuku Skyscraper Start",
+   "terrain": "Downhill",
+   "elevation": "Descent",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Twin towers of the Metropolitan Government Building, start gantry. Art prompt: A wide avenue sloping gently downhill between gleaming Shinjuku skyscrapers, the twin-towered Metropolitan Government Building rising behind, a start gantry and crowd barriers along the road."
+  },
+  {
+   "mile": 2,
+   "name": "Under the Shinjuku Tracks",
+   "terrain": "Downhill",
+   "elevation": "Descent",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Railway underpass, Kabukicho neon signs. Art prompt: A broad road dipping under a steel railway bridge, dense neon signs and vertical shop banners of an entertainment district to one side, morning light."
+  },
+  {
+   "mile": 3,
+   "name": "Yasukuni-dori East",
+   "terrain": "Downhill",
+   "elevation": "Descent",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Long gentle descent, office towers. Art prompt: A long straight city avenue gently descending eastward, mid-rise office buildings, gingko trees along the sidewalk, overhead traffic signals."
+  },
+  {
+   "mile": 4,
+   "name": "Ichigaya Moat",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Old Edo castle moat, rowing boats. Art prompt: A road running beside a wide still moat with stone embankments and grassy slopes, small rowing boats, train lines along the far bank."
+  },
+  {
+   "mile": 5,
+   "name": "Iidabashi",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Elevated expressway, canal. Art prompt: A flat urban road under a curving elevated expressway, a narrow canal with stone walls beside it, compact shops and lamp posts."
+  },
+  {
+   "mile": 6,
+   "name": "Suidobashi & Tokyo Dome",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "White domed stadium, amusement-park rollercoaster. Art prompt: A flat avenue passing a huge white air-supported domed stadium with a looping rollercoaster track and a Ferris wheel behind it."
+  },
+  {
+   "mile": 7,
+   "name": "Kanda",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Bookshop district, old shopfronts. Art prompt: A flat street lined with narrow second-hand bookshops, wooden carts of books on the sidewalk, vertical signs, small cafes."
+  },
+  {
+   "mile": 8,
+   "name": "Akihabara Fringe",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 1,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Electronics towers, anime billboards. Art prompt: A flat road with tall buildings covered in colourful electronics and anime billboards, elevated railway tracks crossing overhead."
+  },
+  {
+   "mile": 9,
+   "name": "Nihonbashi Bridge",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Stone arch bridge with bronze kirin statues. Art prompt: A flat road crossing an ornate granite double-arch bridge with bronze lamp posts and winged mythical statues, an elevated expressway above the river."
+  },
+  {
+   "mile": 10,
+   "name": "Kuramae & the Sumida",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Riverside warehouses, river views. Art prompt: A flat riverside avenue beside a broad river, low warehouses and modern apartments, a distant tall broadcasting tower on the skyline."
+  },
+  {
+   "mile": 11,
+   "name": "Asakusa Kaminarimon",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Giant red lantern gate of Senso-ji. Art prompt: A flat street passing a vermilion temple gate with an enormous red paper lantern hanging in its centre, guardian statues, shops with paper lanterns."
+  },
+  {
+   "mile": 12,
+   "name": "Komagata Bridge & Skytree",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Blue river bridge, Tokyo Skytree towering. Art prompt: A gently arched blue steel bridge over a river, an extremely tall white lattice broadcasting tower soaring into the sky beyond."
+  },
+  {
+   "mile": 13,
+   "name": "Ryogoku Sumo Hall",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Green-roofed sumo arena, colourful banners. Art prompt: A road past a large arena with a green copper roof and tall colourful vertical banners on poles along its front, gentle bridge approach."
+  },
+  {
+   "mile": 14,
+   "name": "Kiyosumi",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 2,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Quiet residential canals. Art prompt: A quiet flat street crossing small canals with railings, low residential buildings, potted plants outside doorways. Tokyo Marathon Deck Page 8 Tips for keeping the deck consistent • Match the camera: every scene uses the same eye height and a centered vanishing point. • Make the terrain visible: downhills tilt toward the viewer and climbs rise toward the horizon. If a generator flattens a slope, add \"exaggerated perspective showing the slope.\" • Avoid trademarks: the prompts describe landmarks without race logos, sponsor names or banner text. Your own text overlay names each place. • Lay out the halves to match your cards: generate each mile as its own wide image, then place the return-leg image (14 to 26) upside down at the top of its card. Tokyo Marathon Deck Page 9"
+  },
+  {
+   "mile": 15,
+   "name": "Monzen-nakacho",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Tomioka Hachimangu shrine, festival lanterns. Art prompt: A flat street outside a shrine with a large red torii gate, paper lanterns strung across the road, a small market street."
+  },
+  {
+   "mile": 16,
+   "name": "Eitai Bridge",
+   "terrain": "Rolling",
+   "elevation": "Rolling",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Blue arch bridge over the Sumida. Art prompt: A broad road rising gently over a heavy blue steel arch bridge across a wide river, city towers ahead. Tokyo Marathon Deck Page 7"
+  },
+  {
+   "mile": 17,
+   "name": "Kayabacho Return",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Business district canyon. Art prompt: A flat avenue through a business district of stone-clad office blocks, expressway ramps overhead, crosswalk stripes."
+  },
+  {
+   "mile": 18,
+   "name": "Ginza Chuo-dori",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Luxury flagship stores. Art prompt: A wide flat boulevard lined with glossy luxury flagship stores, glass and stone facades, elegant street lamps. Tokyo Marathon Deck Page 6"
+  },
+  {
+   "mile": 19,
+   "name": "Ginza 4-chome Clock",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 3,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Wako clock tower corner. Art prompt: A flat grand intersection with a curved neo-Renaissance building topped by an ornate clock tower, department stores on every corner."
+  },
+  {
+   "mile": 20,
+   "name": "Hibiya & the Palace Moat",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Imperial Palace walls, pine trees. Art prompt: A flat avenue beside the wide Imperial Palace moat, massive stone walls and sculpted black pines, an old gatehouse. Tokyo Marathon Deck Page 5"
+  },
+  {
+   "mile": 21,
+   "name": "Hibiya-dori South",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Tokyo Tower appears ahead. Art prompt: A flat wide avenue heading toward a red-and-white lattice tower rising above the rooftops, ginkgo trees lining the road."
+  },
+  {
+   "mile": 22,
+   "name": "Zojoji & Tokyo Tower",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Temple gate beneath the tower. Art prompt: A flat road passing a large red-lacquered temple gate with the red-and-white lattice tower rising directly behind it. Tokyo Marathon Deck Page 4"
+  },
+  {
+   "mile": 23,
+   "name": "Tamachi Turnaround",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Hairpin turnaround cones. Art prompt: A flat broad road with a line of orange cones marking a hairpin turnaround, elevated railway and modern office towers behind."
+  },
+  {
+   "mile": 24,
+   "name": "Shimbashi Northbound",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Salaryman district, rail arches. Art prompt: A flat avenue running under brick railway arches with small izakaya restaurants and red lanterns tucked beneath them. Tokyo Marathon Deck Page 3"
+  },
+  {
+   "mile": 25,
+   "name": "Hibiya Park",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Park gates, fountain. Art prompt: A flat road beside a green park with ornate iron gates, a fountain and autumn-toned trees, a grand old hotel across the street."
+  },
+  {
+   "mile": 26,
+   "name": "Gyoko-dori Finish",
+   "terrain": "Flat",
+   "elevation": "Flat",
+   "difficulty": 4,
+   "surface": "Asphalt",
+   "route": "Road",
+   "text": "Tokyo Station red-brick facade. Art prompt: A broad flat ceremonial avenue lined with ginkgo trees leading to a long red-brick station building with twin domes, finish gantry across the road. Tokyo Marathon Deck Page 2"
+  }
+ ]
+}

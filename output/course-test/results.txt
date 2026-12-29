@@ -1,0 +1,36 @@
+mode    course          diff  win rd   +/- vs rand   gut  dnf  gap2 leads  nrg  pace S/R/P%  no-win
+halved  Random            51   10.68  0.28    0.00  1.20    0   5.8  1.70  2.1  30/27/32  0
+printed Berlin            63   11.05  0.30    0.38  1.02    2   7.2  1.52  2.7  30/26/35  0
+printed Boston            73   11.78  0.37    1.10  1.18    1   7.2  1.75  1.7  30/26/33  0
+printed Cape Town         68   11.30  0.32    0.62  1.32    1   7.6  1.65  1.9  30/25/34  0
+printed Chicago           64   11.20  0.33    0.53  1.00    1   6.2  1.55  2.8  30/26/34  0
+printed London            64   11.15  0.35    0.47  1.00    2   7.0  1.60  2.0  30/26/34  0
+printed New York City     73   11.72  0.31    1.05  1.10    0   6.3  1.75  1.6  29/27/33  0
+printed Sydney            68   11.38  0.35    0.70  1.02    0   7.3  1.73  2.1  29/26/34  0
+printed Tokyo             63   11.05  0.32    0.38  1.00    2   7.8  1.52  2.4  29/26/35  0
+halved  Berlin            38   10.25  0.25   -0.42  1.20    0   4.6  1.65  3.2  30/24/35  0
+halved  Boston            43   10.45  0.26   -0.23  1.23    0   7.0  1.32  2.7  31/23/35  0
+halved  Cape Town         42   10.35  0.24   -0.33  1.10    0   4.8  1.40  2.9  29/26/34  0
+halved  Chicago           39   10.25  0.25   -0.42  1.23    0   5.0  1.65  3.2  30/24/36  0
+halved  London            39   10.22  0.24   -0.45  1.15    0   6.0  1.65  2.7  30/24/37  0
+halved  New York City     45   10.45  0.22   -0.23  1.27    1   5.6  1.62  2.5  29/25/36  0
+halved  Sydney            40   10.25  0.22   -0.42  1.15    0   6.6  1.75  2.5  31/24/36  0
+halved  Tokyo             38   10.22  0.26   -0.45  1.20    0   5.0  1.70  3.1  30/24/35  0
+slotted % of held
+halved  Random          {'Hill Repeats': 20, 'Downhill Practice': 5, 'Trail Runs': 37, 'Trail Shoes': 10, 'Road Trainers': 4, 'Form Drills': 25, 'Support Insoles': 12}
+printed Berlin          {'Hill Repeats': 4, 'Downhill Practice': 3, 'Trail Runs': 23, 'Trail Shoes': 4, 'Road Trainers': 15, 'Form Drills': 51, 'Support Insoles': 4}
+printed Boston          {'Hill Repeats': 17, 'Downhill Practice': 6, 'Trail Runs': 21, 'Trail Shoes': 6, 'Road Trainers': 21, 'Form Drills': 23, 'Support Insoles': 6}
+printed Cape Town       {'Hill Repeats': 18, 'Downhill Practice': 8, 'Trail Runs': 21, 'Trail Shoes': 3, 'Road Trainers': 13, 'Form Drills': 45, 'Support Insoles': 4}
+printed Chicago         {'Hill Repeats': 5, 'Downhill Practice': 3, 'Trail Runs': 25, 'Trail Shoes': 4, 'Road Trainers': 16, 'Form Drills': 51, 'Support Insoles': 4}
+printed London          {'Hill Repeats': 5, 'Downhill Practice': 1, 'Trail Runs': 26, 'Trail Shoes': 1, 'Road Trainers': 14, 'Form Drills': 42, 'Support Insoles': 2}
+printed New York City   {'Hill Repeats': 15, 'Downhill Practice': 3, 'Trail Runs': 26, 'Trail Shoes': 3, 'Road Trainers': 17, 'Form Drills': 28, 'Support Insoles': 7}
+printed Sydney          {'Hill Repeats': 19, 'Downhill Practice': 10, 'Trail Runs': 24, 'Trail Shoes': 4, 'Road Trainers': 17, 'Form Drills': 34, 'Support Insoles': 0}
+printed Tokyo           {'Hill Repeats': 5, 'Downhill Practice': 3, 'Trail Runs': 22, 'Trail Shoes': 4, 'Road Trainers': 17, 'Form Drills': 49, 'Support Insoles': 3}
+halved  Berlin          {'Hill Repeats': 6, 'Downhill Practice': 4, 'Trail Runs': 21, 'Trail Shoes': 2, 'Road Trainers': 23, 'Form Drills': 52, 'Support Insoles': 1}
+halved  Boston          {'Hill Repeats': 16, 'Downhill Practice': 9, 'Trail Runs': 24, 'Trail Shoes': 9, 'Road Trainers': 18, 'Form Drills': 14, 'Support Insoles': 3}
+halved  Cape Town       {'Hill Repeats': 11, 'Downhill Practice': 7, 'Trail Runs': 25, 'Trail Shoes': 2, 'Road Trainers': 17, 'Form Drills': 36, 'Support Insoles': 2}
+halved  Chicago         {'Hill Repeats': 7, 'Downhill Practice': 4, 'Trail Runs': 21, 'Trail Shoes': 2, 'Road Trainers': 22, 'Form Drills': 52, 'Support Insoles': 1}
+halved  London          {'Hill Repeats': 10, 'Downhill Practice': 2, 'Trail Runs': 26, 'Trail Shoes': 0, 'Road Trainers': 23, 'Form Drills': 46, 'Support Insoles': 1}
+halved  New York City   {'Hill Repeats': 22, 'Downhill Practice': 4, 'Trail Runs': 25, 'Trail Shoes': 3, 'Road Trainers': 20, 'Form Drills': 27, 'Support Insoles': 1}
+halved  Sydney          {'Hill Repeats': 16, 'Downhill Practice': 5, 'Trail Runs': 23, 'Trail Shoes': 2, 'Road Trainers': 23, 'Form Drills': 28, 'Support Insoles': 0}
+halved  Tokyo           {'Hill Repeats': 6, 'Downhill Practice': 4, 'Trail Runs': 21, 'Trail Shoes': 2, 'Road Trainers': 23, 'Form Drills': 52, 'Support Insoles': 1}

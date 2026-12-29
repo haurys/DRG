@@ -228,7 +228,7 @@
     "surface": "Dirt",
     "route": "Trail",
     "condition": "Muddy",
-    "difficulty": 8,
+    "difficulty": 6,
     "elevation": "Steep Incline",
     "special_rule": null,
     "notes": ""
@@ -644,7 +644,7 @@
     "surface": "Gravel",
     "route": "Road",
     "condition": "Loose",
-    "difficulty": 7,
+    "difficulty": 6,
     "elevation": "Steep Incline",
     "special_rule": null,
     "notes": ""
@@ -748,7 +748,7 @@
     "surface": "Sand",
     "route": "Beach",
     "condition": "Deep Sand",
-    "difficulty": 8,
+    "difficulty": 6,
     "elevation": "Incline",
     "special_rule": null,
     "notes": ""
@@ -774,7 +774,7 @@
     "surface": "Brick",
     "route": "Plaza",
     "condition": "Uneven",
-    "difficulty": 8,
+    "difficulty": 6,
     "elevation": "Steep Incline",
     "special_rule": null,
     "notes": ""
