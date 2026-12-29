@@ -92,6 +92,9 @@ class OriginalEquation(unittest.TestCase):
         self.assertEqual((cost['final'], cost['slot_leftover']), (0, 2 - before_slots))
         self.assertEqual(sim.preserved_card_cost(r, 'Race', 3), 3 - (2 - before_slots))
 
+    def test_current_rules_have_no_easy_pace(self):
+        self.assertEqual(list(WC_PACE), ['Steady', 'Race', 'Push'])
+
     def test_slot_preserve_never_gains(self):
         sim, r = fixture(slot_preserve_energy=True, pace=WC_PACE, easy_recover_max_energy=None)
         sim.install_training(r, card('TR-001'))

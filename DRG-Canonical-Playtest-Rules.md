@@ -25,7 +25,6 @@ These rules are set in `simulation/config-working-candidate.json` and override t
 
 | Pace | Movement bonus | Energy | When you can choose it |
 |---|---:|---|---|
-| Easy ▷ | +0 | **Gain 1 ⚡** | Only at 3 Energy or less, or when no other Pace is legal |
 | Steady ▶ | +1 | 0 | Any time |
 | Race ▶▶ | +3 | 1 ⚡ | Any time |
 | Push ▶▶▶ | +4 | 2 ⚡ | Any time |

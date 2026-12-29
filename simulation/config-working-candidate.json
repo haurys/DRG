@@ -12,11 +12,6 @@
   "race_cards_path": "simulation/variants/race_cards-conditions-proposed.json",
   "condition_rules": "proposed",
   "pace": {
-    "Easy": {
-      "modifier": 0,
-      "energy_cost": 0,
-      "energy_gain": 1
-    },
     "Steady": {
       "modifier": 1,
       "energy_cost": 0
@@ -59,7 +54,6 @@
   "training_slots": 2,
   "gear_slots": 2,
   "movement_result_per_space": 1,
-  "easy_max_energy": 3,
   "free_movement_effort_max": 3,
   "training_effort_bonus": 1,
   "gear_difficulty_reduction": 1,

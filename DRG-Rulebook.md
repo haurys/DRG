@@ -9,9 +9,9 @@ You are running a marathon through downtown. Pick your Pace, play your cards and
 - **108 Race Cards:** 20 Training, 20 Gear, 22 Fuel, 30 Events and 16 Conditions
 - **30 Course Cards** (each game uses 13) and a **Start/Finish card**
 - **8 Forecast Cards**
-- For each runner: a runner token, a set of four Pace cards, a Will token and a way to track Energy
+- For each runner: a runner token, a set of three Pace cards, a Will token and a way to track Energy
 
-**Symbols:** ⚡ Energy · → one space of movement · ▷ Easy · ▶ Steady · ▶▶ Race · ▶▶▶ Push
+**Symbols:** ⚡ Energy · → one space of movement · ▶ Steady · ▶▶ Race · ▶▶▶ Push
 
 ## Setup
 
@@ -31,12 +31,11 @@ You are running a marathon through downtown. Pick your Pace, play your cards and
 
 ### Pace
 
-| Pace | Movement | Energy cost | When you can choose it |
-|---|---|---|---|
-| Easy ▷ | +0 | 0 | Only at 3 Energy or less |
-| Steady ▶ | +1 | 0 | Any time |
-| Race ▶▶ | +3 | 1 ⚡ | Any time |
-| Push ▶▶▶ | +4 | 2 ⚡ | Any time |
+| Pace | Movement | Energy cost |
+|---|---|---|
+| Steady ▶ | +1 | 0 |
+| Race ▶▶ | +3 | 1 ⚡ |
+| Push ▶▶▶ | +4 | 2 ⚡ |
 
 If a Condition stops you using your Pace, or you can't pay for it, drop to the fastest Pace you can use.
 
@@ -76,7 +75,7 @@ Each card does one job at a time: its **Effort** or its **Effect**.
 
 Energy you gain later this turn can't pay for this turn.
 
-**Will:** once per race, spend your Will to cover whatever Energy you're short. If you still can't pay for any card, you don't move this turn.
+**Will:** once per race, spend your Will to cover whatever Energy you're short. If you still can't pay for your Pace and a card, you don't move this turn.
 
 ### Moving
 

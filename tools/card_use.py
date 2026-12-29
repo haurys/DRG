@@ -1,5 +1,5 @@
 """Per-card use: how often each card that reaches a hand is slotted, attached, used for Effect, played for
-Effort, or never played. Runs the original-equation setup (slots preserve Energy, Easy with no gain).
+Effort, or never played. Runs the original-equation setup (slots preserve Energy, three Paces: no Easy).
 
 python tools/card_use.py --cards simulation/variants/race_cards-bolts-v2.json --output output/card-use/NAME.json
     [--races 150] [--players 6] [--set KEY=JSON ...]
@@ -27,7 +27,7 @@ from build_severity_scaled import SEVERITY  # noqa: E402
 BASE = {'condition_severity': SEVERITY, 'severity_movement_divisor': 1, 'condition_movement_per_condition': 0,
         'condition_movement_untreated_only': False, 'training_effort_bonus': 0, 'gear_difficulty_reduction': 0,
         'slot_preserve_energy': True,
-        'pace': {'Easy': {'modifier': 0, 'energy_cost': 0}, 'Steady': {'modifier': 1, 'energy_cost': 0},
+        'pace': {'Steady': {'modifier': 1, 'energy_cost': 0},
                  'Race': {'modifier': 3, 'energy_cost': -1}, 'Push': {'modifier': 4, 'energy_cost': -2}}}
 
 
