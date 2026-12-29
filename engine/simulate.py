@@ -99,6 +99,8 @@ def movement_energy_cost(card):
     effort = card.get('effort')
     if effort is None:
         raise ValueError('Condition cannot be used for Movement')
+    if 'bolts' in card:  # playtest card files may print bolts per card, not by Effort
+        return card['bolts']
     free_max = MOVEMENT_COST_TIERS['free_max']
     return 0 if effort <= free_max else 1 if effort <= MOVEMENT_COST_TIERS['one_max'] else 2
 
@@ -421,6 +423,8 @@ class Sim:
         CONDITION_DEFS.update(BASE_CONDITION_DEFS)
         if CONDITION_RULES['proposed']:
             CONDITION_DEFS.update({t: (sev, CONDITION_DEFS[t][1]) for t, sev in PROPOSED_SEVERITY.items()})
+        # Playtest option: printed Severity per Condition title (the card file must print the same values).
+        CONDITION_DEFS.update({t: (sev, CONDITION_DEFS[t][1]) for t, sev in cfg.get('condition_severity', {}).items()})
         ATTACHMENT.clear()
         ATTACHMENT.update(BASE_ATTACHMENT)
         ATTACH_TARGETS.clear()
@@ -672,6 +676,16 @@ class Sim:
                 self.emit('CONDITION_PREVENT', runner['player_id'],
                           {'condition': card['id'], 'source': preventer})
                 return self.draw_one(runner, True)
+            # Playtest option: Gear held in hand may be discarded to stop a Condition it prevents.
+            if self.cfg.get('react_prevent'):
+                reactor = next((c for c in runner['hand'] if c['family'] == 'Gear'
+                                and card['title'] in self.slot_prevents.get(c['title'], ())), None)
+                if reactor:
+                    runner['hand'].remove(reactor)
+                    self.discard.extend([card, reactor])
+                    self.emit('CONDITION_REACT', runner['player_id'],
+                              {'condition': card['id'], 'source_card': reactor['id']})
+                    return self.draw_one(runner, True)
             condition = make_condition(card)
             bonus = (self.forecast or {}).get('severity_bonus', {}).get(card['title'], 0)
             if bonus:
@@ -754,6 +768,7 @@ class Sim:
         self.emit('TRAINING_INSTALL', runner['player_id'], {'card': card['id'],
                   'remaining_turns': entry['remaining_turns'],
                   'replaced': replaced['card']['id'] if replaced else None})
+        self.apply_slot_gain(runner, card)
         options = TRAINING_RESISTANCE.get(card['title'], {})
         matching = [condition for condition in runner['active_conditions']
                     if condition['title'] in options and condition['current_severity'] > 0]
@@ -791,6 +806,14 @@ class Sim:
         self.emit('GEAR_EQUIP', runner['player_id'], {'card': card['id'],
                   'remaining_turns': entry['remaining_turns'],
                   'replaced': replaced['card']['id'] if replaced else None})
+        self.apply_slot_gain(runner, card)
+
+    def apply_slot_gain(self, runner, card):
+        """Playtest option: slotting a Training or Gear card gains its printed bolts once."""
+        if self.cfg.get('slot_gain_bolts'):
+            bolts = movement_energy_cost(card)
+            if bolts:
+                self.apply_energy(runner, bolts, f'Slotted {card["id"]}')
 
     def attach_gear(self, runner, card, condition):
         amount = ATTACHMENT[card['title']][1]
@@ -1051,9 +1074,23 @@ class Sim:
         if (self.cfg.get('easy_no_repeat') and runner['previous_pace'] == 'Easy'
                 and len(candidates) > 1):
             candidates = [pace for pace in candidates if pace != 'Easy']
+        if (self.cfg.get('push_no_repeat') and runner['previous_pace'] == 'Push'
+                and len(candidates) > 1):
+            candidates = [pace for pace in candidates if pace != 'Push']  # no Push two rounds in a row
         easy_max = self.cfg.get('easy_max_energy')
         if easy_max is not None and runner['energy'] > easy_max and len(candidates) > 1:
             candidates = [pace for pace in candidates if pace != 'Easy']  # Easy as a low-Energy fail-safe.
+        budget = self.cfg.get('ai_pace_budget')
+        if budget and len(candidates) > 1:
+            # AI option: a pacing plan. Spread stored Energy (plus expected income) over the
+            # expected remaining turns and avoid Paces whose base cost exceeds that rate.
+            remaining = max(0, len(self.course) * 4 - runner['quarter_mile_space'])
+            turns_left = max(1.0, remaining / budget.get('quarters_per_turn', 8))
+            rate = runner['energy'] / turns_left + budget.get('income_per_turn', 0.5)
+            within = [p for p in candidates
+                      if abs(self.cfg['pace'][p]['energy_cost']) <= rate + budget.get('slack', 0)]
+            if within:
+                candidates = within
         scored = []
         for pace in candidates:
             preview = copy.deepcopy(runner)
@@ -1119,12 +1156,30 @@ class Sim:
     def installed_energy(self, runner):
         """Once per runner-turn, on the Movement's starting Course side and locked Pace."""
         side = self.course[min(runner['quarter_mile_space'] // 4, len(self.course) - 1)]
-        return self.energy_gains_on_side(runner, side)
+        gains = self.energy_gains_on_side(runner, side)
+        # Playtest option: each installed Training / equipped Gear card gives +N Energy per
+        # runner-turn, up to install_energy_cap in total.
+        if self.cfg.get('slot_bolts_per_turn'):
+            for item in runner['active_training'] + runner['equipped_gear']:
+                bolts = movement_energy_cost(item['card'])
+                if bolts:
+                    gains.append(('install-bonus:' + item['card']['id'], bolts))
+        per = self.cfg.get('install_energy_per_card', 0)
+        if per:
+            cap = self.cfg.get('install_energy_cap')
+            total = 0
+            for item in runner['active_training'] + runner['equipped_gear']:
+                amount = per if cap is None else min(per, cap - total)
+                if amount <= 0:
+                    break
+                gains.append(('install-bonus:' + item['card']['id'], amount))
+                total += amount
+        return gains
 
     def apply_installed_energy(self, runner):
         for card_id, amount in self.installed_energy(runner):
             self.apply_energy(runner, amount, f'Installed {card_id}')
-            if self.card(card_id)['title'] == 'Pace Watch':
+            if not card_id.startswith('install-bonus:') and self.card(card_id)['title'] == 'Pace Watch':
                 item = next(i for i in runner['equipped_gear'] if i['card']['id'] == card_id)
                 self.emit('GPS_WATCH_TICK', runner['player_id'], {'card': card_id,
                           'round': self.round, 'nominal_gain': amount,
@@ -1145,6 +1200,8 @@ class Sim:
             zone.append({'card': card, 'remaining_turns':
                          (TRAINING_DURATION if action == 'training' else GEAR_DURATION).get(card['title']),
                          'installed_turn': projected['race_turn_number']})
+            if self.cfg.get('slot_gain_bolts'):
+                projected['energy'] += movement_energy_cost(card)
             if action == 'training':
                 options = TRAINING_RESISTANCE.get(card['title'], {})
                 matching = [c for c in projected['active_conditions']
@@ -1195,7 +1252,7 @@ class Sim:
         self.drop_adjusted_pack(projected)
         projected['energy'] += sum(amount for _, amount in self.installed_energy(projected))
         cost = self.pace_cost(projected, projected['pace'])['final']
-        total = cost + movement_cost
+        total = cost + self.preserved_card_cost(projected, projected['pace'], movement_cost)
         if total > projected['energy']:
             if allow_will and projected['will_available']:
                 projected['will_available'] = False
@@ -1226,7 +1283,8 @@ class Sim:
             candidate['pace'] = pace
             self.drop_adjusted_pack(candidate)
             energy = candidate['energy'] + sum(amount for _, amount in self.installed_energy(candidate))
-            if (energy >= self.pace_cost(candidate, pace)['final'] + movement_cost or
+            if (energy >= self.pace_cost(candidate, pace)['final'] +
+                    self.preserved_card_cost(candidate, pace, movement_cost) or
                     allow_will and candidate['will_available']):
                 return pace
         return None
@@ -1448,9 +1506,25 @@ class Sim:
                 old_mod = gut_check([], old_titles, self.installed_titles(setup_baseline, 'gear'))['modifiers']
                 new_mod = gut_check([], new_titles, self.installed_titles(prepared, 'gear'))['modifiers']
                 score += horizon * (new_mod - old_mod)
+            if self.cfg.get('ai_slot_value'):
+                # AI option: also count bolts preserved from Movement card costs (typical 2 per turn);
+                # cost_delta above only sees the Pace part.
+                old_left = self.pace_cost(current, current['pace'])['slot_leftover']
+                new_left = self.pace_cost(prepared, prepared['pace'])['slot_leftover']
+                score += horizon * 2 * (min(2, new_left) - min(2, old_left))
             old_prevented = set().union(*(self.slot_prevents.get(t, set()) for t in self.installed_titles(setup_baseline, 'gear')))
             new_prevented = set().union(*(self.slot_prevents.get(t, set()) for t in self.installed_titles(prepared, 'gear')))
-            score += horizon * 0.5 * len(new_prevented - old_prevented)
+            if self.cfg.get('ai_slot_value'):
+                # Prevention from Training counts too, weighted by Severity and copies in the deck.
+                # 0.25 keeps the average Condition near the flat 0.5 used otherwise.
+                old_prevented |= set().union(*(self.slot_prevents.get(t, set()) for t in old_titles))
+                new_prevented |= set().union(*(self.slot_prevents.get(t, set()) for t in new_titles))
+                copies = collections.Counter(c['title'] for c in self.cards if c['family'] == 'Condition')
+                score += horizon * 0.25 * (
+                    sum(CONDITION_DEFS[t][0] * copies[t] for t in new_prevented)
+                    - sum(CONDITION_DEFS[t][0] * copies[t] for t in old_prevented))
+            else:
+                score += horizon * 0.5 * len(new_prevented - old_prevented)
         if plan and plan['action'] in ('fuel', 'attach'):
             future = {c['id']: c for c in prepared['active_conditions']}
             reduction = sum(max(0, c['effective_severity'] -
@@ -1492,7 +1566,14 @@ class Sim:
                 need = self.marathon_gut[upcoming]
                 score += (12 - distance) / 12 * (min(prepared_effort, need['prepared_effort']) * 1.3
                          + min(energy, need['energy']) * 3)
-        score += min(energy, 5) * 0.8 + max(0, energy - 5) * 0.15
+        budget_weight = self.cfg.get('ai_energy_weight')
+        if budget_weight:
+            # AI option: stored Energy is a race budget. Each Energy up to the expected
+            # remaining turns is worth budget_weight; any surplus is worth little.
+            need = max(1.0, turns)
+            score += budget_weight * min(energy, need) + 0.15 * max(0, energy - need)
+        else:
+            score += min(energy, 5) * 0.8 + max(0, energy - 5) * 0.15
         if energy == 0 and remaining > 0:
             score -= 4
         if runner['will_available'] and not paid['will_available']:
@@ -1924,7 +2005,7 @@ class Sim:
             sources.append('Pack')
         training = self.installed_titles(runner, 'training')
         gear = self.installed_titles(runner, 'gear')
-        if pace == 'Race' and 'Long Run' in training:
+        if 'Long Run' in training and (pace == 'Race' or pace in self.cfg.get('long_run_extra_paces', ())):
             sources.append('Long Run')
         if pace == 'Steady' and 'Pace Practice' in training:
             sources.append('Pace Practice')
@@ -1939,17 +2020,33 @@ class Sim:
         staged_extra = 0
         sources = self.pace_preservation(runner, pace)
         final = max(0, base + condition_extra + staged_extra - len(sources))
+        # Playtest option slot_preserve_energy: each slotted Training/Gear card preserves its
+        # printed bolts of this turn's spending (Pace first, then Movement card costs). Never a gain.
+        preserve = self.slot_preservation(runner)
+        slot_preserved = min(preserve, final)
+        final -= slot_preserved
         recover_max = self.cfg.get('easy_recover_max_energy')
         if gain and condition_extra == 0 and (recover_max is None or runner['energy'] <= recover_max):
             final -= gain
         return {'base': base, 'condition_extra': condition_extra, 'staged_extra': staged_extra,
                 'preservation_sources': sources, 'energy_gain': gain if final < 0 else 0,
+                'slot_preserved': slot_preserved, 'slot_leftover': preserve - slot_preserved,
                 'final': final}
+
+    def slot_preservation(self, runner):
+        if not self.cfg.get('slot_preserve_energy'):
+            return 0
+        return sum(movement_energy_cost(item['card'])
+                   for item in runner['active_training'] + runner['equipped_gear'])
+
+    def preserved_card_cost(self, runner, pace, movement_cost):
+        return max(0, movement_cost - self.pace_cost(runner, pace)['slot_leftover'])
 
     def pay_pace(self, runner, movement_cost=0, allow_will=True):
         runner['pace'] = self.payable_pace(runner)
         cost = self.pace_cost(runner, runner['pace'])
         will_used = False
+        movement_cost = max(0, movement_cost - cost['slot_leftover'])
         total = cost['final'] + movement_cost
         shortfall = max(0, total - runner['energy'])
         if shortfall:
@@ -2224,6 +2321,8 @@ class Sim:
             if event_id == 'EV-017':
                 cycled = tough_decision_cycle(runner['hand'])
                 for old in cycled:
+                    if old not in runner['hand']:  # already spent by react_prevent on the last draw
+                        continue
                     runner['hand'].remove(old)
                     self.discard.append(old)
                     self.draw_one(runner, True)
@@ -2706,7 +2805,8 @@ class Sim:
         runner['pace'] = selected
         self.drop_adjusted_pack(runner, log=True)
         self.apply_installed_energy(runner)
-        _, will_used = self.pay_pace(runner, card_cost, allow_will=payment_allow_will)
+        pace_paid, will_used = self.pay_pace(runner, card_cost, allow_will=payment_allow_will)
+        leftover = pace_paid['slot_leftover']
         for card, source in zip(played, sources):
             if source == 'hand':
                 runner['hand'].remove(card)
@@ -2714,6 +2814,9 @@ class Sim:
             card['use_mode'] = mode
             if mode == 'MOVEMENT':
                 cost = movement_energy_cost(card)
+                preserved = min(leftover, cost)
+                leftover -= preserved
+                cost -= preserved
                 before = runner['energy']
                 paid = min(before, cost)
                 covered = cost - paid

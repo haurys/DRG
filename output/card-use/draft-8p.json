@@ -1,0 +1,618 @@
+{
+ "cards_file": "simulation/variants/race_cards-draft.json",
+ "set": {
+  "ai_slot_value": true
+ },
+ "races": 40,
+ "players": 8,
+ "rounds_mean": 18.05,
+ "totals": {
+  "pace:Push": 1241,
+  "pace:Race": 1140,
+  "CONDITION_APPLY": 940,
+  "pace:Steady": 1333,
+  "pace:Easy": 428,
+  "finished": 317,
+  "runners": 320,
+  "CONDITION_PREVENT": 19
+ },
+ "cards": {
+  "EV-001": {
+   "held": 69,
+   "effort": 14,
+   "effect": 5,
+   "unused": 50
+  },
+  "EV-002": {
+   "held": 105,
+   "effort": 73,
+   "effect": 1,
+   "unused": 31
+  },
+  "EV-003": {
+   "held": 123,
+   "effort": 33,
+   "effect": 37,
+   "unused": 53
+  },
+  "EV-004": {
+   "held": 113,
+   "effort": 74,
+   "effect": 12,
+   "unused": 27
+  },
+  "EV-005": {
+   "held": 88,
+   "effort": 34,
+   "effect": 3,
+   "unused": 51
+  },
+  "EV-006": {
+   "held": 63,
+   "effort": 32,
+   "effect": 2,
+   "unused": 29
+  },
+  "EV-007": {
+   "held": 117,
+   "effort": 51,
+   "effect": 17,
+   "unused": 49
+  },
+  "EV-008": {
+   "held": 110,
+   "effect": 40,
+   "effort": 19,
+   "unused": 51
+  },
+  "EV-009": {
+   "held": 93,
+   "effort": 27,
+   "effect": 11,
+   "unused": 55
+  },
+  "EV-010": {
+   "held": 66,
+   "effort": 33,
+   "effect": 5,
+   "unused": 28
+  },
+  "EV-011": {
+   "held": 78,
+   "effect": 7,
+   "effort": 18,
+   "unused": 53
+  },
+  "EV-012": {
+   "held": 93,
+   "effort": 75,
+   "effect": 1,
+   "unused": 17
+  },
+  "EV-013": {
+   "held": 116,
+   "effort": 80,
+   "effect": 12,
+   "unused": 24
+  },
+  "EV-014": {
+   "held": 123,
+   "effort": 57,
+   "effect": 6,
+   "unused": 60
+  },
+  "EV-015": {
+   "held": 117,
+   "effort": 58,
+   "effect": 13,
+   "unused": 46
+  },
+  "EV-016": {
+   "held": 121,
+   "effort": 93,
+   "effect": 7,
+   "unused": 21
+  },
+  "EV-017": {
+   "held": 79,
+   "effort": 41,
+   "effect": 5,
+   "unused": 33
+  },
+  "EV-018": {
+   "held": 105,
+   "effort": 35,
+   "effect": 16,
+   "unused": 54
+  },
+  "EV-019": {
+   "held": 126,
+   "effort": 109,
+   "effect": 3,
+   "unused": 14
+  },
+  "EV-020": {
+   "held": 93,
+   "effort": 32,
+   "effect": 7,
+   "unused": 54
+  },
+  "EV-021": {
+   "held": 132,
+   "effort": 113,
+   "effect": 16,
+   "unused": 3
+  },
+  "EV-022": {
+   "held": 138,
+   "effort": 116,
+   "effect": 12,
+   "unused": 10
+  },
+  "EV-023": {
+   "held": 135,
+   "effort": 104,
+   "effect": 10,
+   "unused": 21
+  },
+  "EV-024": {
+   "held": 129,
+   "effort": 105,
+   "effect": 16,
+   "unused": 8
+  },
+  "EV-025": {
+   "held": 113,
+   "effort": 84,
+   "effect": 2,
+   "unused": 27
+  },
+  "EV-026": {
+   "held": 100,
+   "effort": 24,
+   "effect": 37,
+   "unused": 39
+  },
+  "EV-027": {
+   "held": 109,
+   "effect": 14,
+   "effort": 73,
+   "unused": 22
+  },
+  "EV-028": {
+   "held": 104,
+   "effort": 37,
+   "effect": 24,
+   "unused": 43
+  },
+  "EV-029": {
+   "held": 121,
+   "effort": 29,
+   "effect": 41,
+   "unused": 51
+  },
+  "EV-030": {
+   "held": 102,
+   "effort": 49,
+   "effect": 5,
+   "unused": 48
+  },
+  "FU-001": {
+   "held": 115,
+   "fuel": 51,
+   "effort": 21,
+   "unused": 43
+  },
+  "FU-002": {
+   "held": 137,
+   "effort": 92,
+   "fuel": 12,
+   "unused": 33
+  },
+  "FU-003": {
+   "held": 134,
+   "effort": 113,
+   "fuel": 9,
+   "unused": 12
+  },
+  "FU-004": {
+   "held": 121,
+   "effort": 30,
+   "fuel": 39,
+   "unused": 52
+  },
+  "FU-005": {
+   "held": 95,
+   "effort": 54,
+   "fuel": 24,
+   "unused": 17
+  },
+  "FU-006": {
+   "held": 128,
+   "fuel": 39,
+   "effort": 34,
+   "unused": 55
+  },
+  "FU-007": {
+   "held": 90,
+   "fuel": 28,
+   "effort": 28,
+   "unused": 34
+  },
+  "FU-008": {
+   "held": 108,
+   "fuel": 45,
+   "effort": 17,
+   "unused": 46
+  },
+  "FU-009": {
+   "held": 104,
+   "effort": 74,
+   "fuel": 21,
+   "unused": 9
+  },
+  "FU-010": {
+   "held": 131,
+   "fuel": 59,
+   "effort": 38,
+   "unused": 34
+  },
+  "FU-011": {
+   "held": 131,
+   "effort": 46,
+   "fuel": 44,
+   "unused": 41
+  },
+  "FU-012": {
+   "held": 133,
+   "effort": 105,
+   "fuel": 18,
+   "unused": 10
+  },
+  "FU-013": {
+   "held": 145,
+   "effort": 47,
+   "fuel": 48,
+   "unused": 50
+  },
+  "FU-014": {
+   "held": 118,
+   "effort": 53,
+   "fuel": 24,
+   "unused": 41
+  },
+  "FU-015": {
+   "held": 136,
+   "effort": 106,
+   "fuel": 14,
+   "unused": 16
+  },
+  "FU-016": {
+   "held": 133,
+   "effort": 64,
+   "fuel": 34,
+   "unused": 35
+  },
+  "FU-017": {
+   "held": 120,
+   "effort": 84,
+   "fuel": 25,
+   "unused": 11
+  },
+  "FU-018": {
+   "held": 151,
+   "effort": 128,
+   "fuel": 10,
+   "unused": 13
+  },
+  "FU-019": {
+   "held": 140,
+   "fuel": 22,
+   "effort": 86,
+   "unused": 32
+  },
+  "FU-020": {
+   "held": 144,
+   "effort": 112,
+   "fuel": 19,
+   "unused": 13
+  },
+  "FU-021": {
+   "held": 136,
+   "fuel": 67,
+   "effort": 38,
+   "unused": 31
+  },
+  "FU-022": {
+   "held": 114,
+   "effort": 80,
+   "fuel": 28,
+   "unused": 6
+  },
+  "GE-001": {
+   "held": 135,
+   "effort": 108,
+   "slot": 8,
+   "effort_slot": 2,
+   "unused": 19
+  },
+  "GE-002": {
+   "held": 130,
+   "effort": 119,
+   "slot": 4,
+   "effort_slot": 1,
+   "unused": 7
+  },
+  "GE-003": {
+   "held": 71,
+   "effort": 38,
+   "slot": 16,
+   "attach": 2,
+   "effort_slot": 3,
+   "unused": 15
+  },
+  "GE-004": {
+   "held": 98,
+   "effort": 68,
+   "slot": 26,
+   "effort_slot": 8,
+   "unused": 4
+  },
+  "GE-005": {
+   "held": 141,
+   "effort": 115,
+   "slot": 10,
+   "effort_slot": 6,
+   "unused": 16
+  },
+  "GE-006": {
+   "held": 77,
+   "effort": 39,
+   "slot": 30,
+   "effort_slot": 6,
+   "unused": 8
+  },
+  "GE-007": {
+   "held": 122,
+   "effort": 99,
+   "slot": 17,
+   "effort_slot": 6,
+   "unused": 6
+  },
+  "GE-008": {
+   "held": 86,
+   "effort": 47,
+   "slot": 21,
+   "effort_slot": 6,
+   "unused": 18
+  },
+  "GE-009": {
+   "held": 118,
+   "effort": 51,
+   "slot": 26,
+   "effort_slot": 6,
+   "unused": 41
+  },
+  "GE-010": {
+   "held": 112,
+   "slot": 11,
+   "effort": 45,
+   "effort_slot": 2,
+   "unused": 56
+  },
+  "GE-011": {
+   "held": 136,
+   "effort": 113,
+   "slot": 12,
+   "effort_slot": 2,
+   "unused": 11
+  },
+  "GE-012": {
+   "held": 114,
+   "effort": 92,
+   "slot": 12,
+   "effort_slot": 6,
+   "unused": 10
+  },
+  "GE-013": {
+   "held": 107,
+   "effort": 94,
+   "slot": 9,
+   "effort_slot": 4,
+   "attach": 1,
+   "unused": 3
+  },
+  "GE-014": {
+   "held": 78,
+   "slot": 19,
+   "effort": 46,
+   "effort_slot": 6,
+   "attach": 1,
+   "unused": 12
+  },
+  "GE-015": {
+   "held": 72,
+   "effort": 41,
+   "slot": 29,
+   "effort_slot": 9,
+   "unused": 2
+  },
+  "GE-016": {
+   "held": 132,
+   "effort": 93,
+   "slot": 27,
+   "unused": 12
+  },
+  "GE-017": {
+   "held": 114,
+   "effort": 59,
+   "slot": 7,
+   "effort_slot": 3,
+   "attach": 1,
+   "unused": 47
+  },
+  "GE-018": {
+   "held": 109,
+   "effort": 82,
+   "slot": 22,
+   "effort_slot": 10,
+   "unused": 5
+  },
+  "GE-019": {
+   "held": 118,
+   "slot": 11,
+   "effort_slot": 4,
+   "effort": 66,
+   "attach": 1,
+   "unused": 40
+  },
+  "GE-020": {
+   "held": 119,
+   "effort": 101,
+   "slot": 9,
+   "effort_slot": 4,
+   "attach": 2,
+   "unused": 7
+  },
+  "TR-001": {
+   "held": 108,
+   "effort": 77,
+   "slot": 25,
+   "effort_slot": 10,
+   "unused": 6
+  },
+  "TR-002": {
+   "held": 110,
+   "effort": 70,
+   "slot": 27,
+   "effort_slot": 9,
+   "unused": 13
+  },
+  "TR-003": {
+   "held": 108,
+   "effort": 76,
+   "slot": 26,
+   "effort_slot": 9,
+   "unused": 6
+  },
+  "TR-004": {
+   "held": 129,
+   "effort": 97,
+   "slot": 17,
+   "effort_slot": 4,
+   "unused": 15
+  },
+  "TR-005": {
+   "held": 125,
+   "effort": 102,
+   "slot": 15,
+   "effort_slot": 6,
+   "unused": 8
+  },
+  "TR-006": {
+   "held": 118,
+   "effort": 94,
+   "slot": 14,
+   "effort_slot": 3,
+   "unused": 10
+  },
+  "TR-007": {
+   "held": 138,
+   "effort": 123,
+   "slot": 6,
+   "effort_slot": 1,
+   "unused": 9
+  },
+  "TR-008": {
+   "held": 143,
+   "effort": 132,
+   "slot": 4,
+   "effort_slot": 2,
+   "unused": 7
+  },
+  "TR-009": {
+   "held": 100,
+   "slot": 27,
+   "effort_slot": 4,
+   "effort": 71,
+   "unused": 2
+  },
+  "TR-010": {
+   "held": 114,
+   "effort": 82,
+   "slot": 18,
+   "effort_slot": 7,
+   "unused": 14
+  },
+  "TR-011": {
+   "held": 104,
+   "effort": 45,
+   "slot": 24,
+   "effort_slot": 5,
+   "unused": 35
+  },
+  "TR-012": {
+   "held": 108,
+   "effort": 56,
+   "slot": 24,
+   "effort_slot": 3,
+   "unused": 28
+  },
+  "TR-013": {
+   "held": 81,
+   "slot": 28,
+   "effort": 47,
+   "effort_slot": 8,
+   "unused": 6
+  },
+  "TR-014": {
+   "held": 98,
+   "effort": 60,
+   "slot": 22,
+   "effort_slot": 8,
+   "unused": 16
+  },
+  "TR-015": {
+   "held": 89,
+   "effort": 29,
+   "slot": 25,
+   "effort_slot": 8,
+   "unused": 35
+  },
+  "TR-016": {
+   "held": 70,
+   "effort": 15,
+   "slot": 30,
+   "effort_slot": 3,
+   "unused": 25
+  },
+  "TR-017": {
+   "held": 82,
+   "slot": 30,
+   "effort": 37,
+   "effort_slot": 8,
+   "unused": 15
+  },
+  "TR-018": {
+   "held": 126,
+   "effort": 79,
+   "slot": 11,
+   "effort_slot": 3,
+   "unused": 36
+  },
+  "TR-019": {
+   "held": 122,
+   "effort": 97,
+   "slot": 16,
+   "effort_slot": 8,
+   "unused": 9
+  },
+  "TR-020": {
+   "held": 134,
+   "effort": 117,
+   "slot": 11,
+   "effort_slot": 6,
+   "unused": 6
+  }
+ }
+}
