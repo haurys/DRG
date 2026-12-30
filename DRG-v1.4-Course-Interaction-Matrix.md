@@ -4,6 +4,8 @@
 
 A coverage audit joining the 60 one-mile lanes of 30 physical two-mile Course cards to current Race-card counterplay.
 
+> **Update, December 29, 2026:** Ground (Smooth, Muddy, Rocky and so on) is no longer game data. It appears only in the artwork, as listed in [Course artwork notes](data/Course-Art-Notes.md). Any mention of footing below is history.
+
 ## How to use it
 
 Read frequency and side IDs first, then support and strategy. “General” means Pace, affordable Effort, Fuel, Will, and visible planning; it is not a new specialist Effect.
@@ -57,25 +59,6 @@ Trail routes and inclines support some difficult natural lanes; Dirt, Grass, Rol
 | Rolling | 18 | C-01-B, C-04-A, C-05-B, C-07-B, C-09-A, C-10-B, C-12-A, C-14-A, C-15-A, C-17-B, C-19-A, C-20-A, C-21-B, C-22-B, C-25-A, C-26-A, C-27-B, C-29-A | 2–6 | — | — | — | EV-014 Good Line ignores Difficulty; EV-005 Sudden Rain can add Difficulty | Use visible Difficulty, Pace, hand Effort, Will, and legal Event effects; no property-specific bonus | POTENTIAL COVERAGE GAP |
 | Steep Descent | 3 | C-12-B, C-18-A, C-23-A | 2–5 | TR-018 Downhill Practice | — | — | EV-014 Good Line ignores Difficulty; EV-005 Sudden Rain can add Difficulty | Install/retain TR-018 Downhill Practice | WELL COVERED |
 | Steep Incline | 6 | C-04-B, C-09-B, C-16-B, C-23-B, C-25-B, C-30-B | 4–8 | TR-009 Hill Repeats, TR-010 Hill Repeats | — | — | EV-014 Good Line ignores Difficulty; EV-005 Sudden Rain can add Difficulty | Install/retain TR-009 Hill Repeats, TR-010 Hill Repeats | WELL COVERED |
-
-**What this means:** printed Course data determines frequency and Difficulty; matching card text identifies direct support. **Why it matters:** an unsupported printed descriptor is not necessarily a mechanical defect, while frequent hard terrain with no counterplay would merit closer study.
-
-## Footing descriptors
-
-| Property | Sides | Course IDs | Difficulty | Training | Gear | Condition | Event | Player strategy | Coverage |
-|---|---|---|---|---|---|---|---|---|---|
-| Cracked | 7 | C-05-A, C-07-B, C-13-B, C-15-B, C-17-B, C-19-A, C-20-A | 2–4 | — | — | — | General Event effects remain available | Use visible Difficulty, Pace, hand Effort, Will, and legal Event effects; no property-specific bonus | INTENTIONALLY UNSUPPORTED |
-| Deep Sand | 1 | C-29-B | 8–8 | — | — | — | General Event effects remain available | Use visible Difficulty, Pace, hand Effort, Will, and legal Event effects; no property-specific bonus | INTENTIONALLY UNSUPPORTED |
-| Firm | 4 | C-11-A, C-12-A, C-20-B, C-23-B | 2–6 | — | — | — | General Event effects remain available | Use visible Difficulty, Pace, hand Effort, Will, and legal Event effects; no property-specific bonus | INTENTIONALLY UNSUPPORTED |
-| Loose | 1 | C-25-B | 7–7 | — | — | — | General Event effects remain available | Use visible Difficulty, Pace, hand Effort, Will, and legal Event effects; no property-specific bonus | POTENTIAL COVERAGE GAP |
-| Muddy | 2 | C-09-B, C-26-A | 6–8 | — | — | — | General Event effects remain available | Use visible Difficulty, Pace, hand Effort, Will, and legal Event effects; no property-specific bonus | POTENTIAL COVERAGE GAP |
-| Packed | 4 | C-08-A, C-10-A, C-21-B, C-25-A | 2–3 | — | — | — | General Event effects remain available | Use visible Difficulty, Pace, hand Effort, Will, and legal Event effects; no property-specific bonus | INTENTIONALLY UNSUPPORTED |
-| Rocky | 3 | C-09-A, C-22-A, C-26-B | 5–6 | — | — | — | General Event effects remain available | Use visible Difficulty, Pace, hand Effort, Will, and legal Event effects; no property-specific bonus | POTENTIAL COVERAGE GAP |
-| Rooted | 2 | C-08-B, C-23-A | 5–6 | — | — | — | General Event effects remain available | Use visible Difficulty, Pace, hand Effort, Will, and legal Event effects; no property-specific bonus | POTENTIAL COVERAGE GAP |
-| Rutted | 1 | C-24-B | 5–5 | — | — | — | General Event effects remain available | Use visible Difficulty, Pace, hand Effort, Will, and legal Event effects; no property-specific bonus | INTENTIONALLY UNSUPPORTED |
-| Smooth | 19 | C-01-A, C-01-B, C-02-A, C-03-A, C-03-B, C-04-B, C-06-A, C-06-B, C-07-A, C-13-A, C-14-B, C-15-A, C-16-A, C-17-A, C-18-B, C-19-B, C-27-A, C-28-A, C-30-A | 1–4 | — | — | — | General Event effects remain available | Use visible Difficulty, Pace, hand Effort, Will, and legal Event effects; no property-specific bonus | INTENTIONALLY UNSUPPORTED |
-| Uneven | 10 | C-05-B, C-10-B, C-11-B, C-12-B, C-14-A, C-21-A, C-22-B, C-27-B, C-28-B, C-30-B | 3–8 | — | — | — | General Event effects remain available | Use visible Difficulty, Pace, hand Effort, Will, and legal Event effects; no property-specific bonus | POTENTIAL COVERAGE GAP |
-| Weathered | 6 | C-02-B, C-04-A, C-16-B, C-18-A, C-24-A, C-29-A | 1–4 | — | — | — | General Event effects remain available | Use visible Difficulty, Pace, hand Effort, Will, and legal Event effects; no property-specific bonus | INTENTIONALLY UNSUPPORTED |
 
 **What this means:** printed Course data determines frequency and Difficulty; matching card text identifies direct support. **Why it matters:** an unsupported printed descriptor is not necessarily a mechanical defect, while frequent hard terrain with no counterplay would merit closer study.
 

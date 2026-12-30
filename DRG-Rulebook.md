@@ -112,6 +112,8 @@ While a card is slotted:
 - its bolts save you Energy every turn;
 - its Effort counts toward Gut Checks.
 
+**Terrain Effects** ("Asphalt: +⚡") work when the mile you start your turn on matches. "Trail/Rolling" means either one, and you still gain only 1 ⚡ if the mile is both.
+
 **Replacing:** to slot a card when your slots are full, discard one that's there.
 
 **Playing a slotted card for Effort:** you can do this once it has been slotted for 2 full turns. A card slotted on turn 3 can be played from turn 5. It leaves the slot first, so you lose its Effect and pay its bolts.
@@ -145,8 +147,8 @@ A Condition's **Severity slows you down every turn** until you treat it. Many al
 | Dehydrated | 2 | ▶, ▶▶ and ▶▶▶ cost 1 more ⚡ | Hydration Belt | Electrolytes, Water |
 | Cold Chills | 2 | ▶▶ and ▶▶▶ cost 1 more ⚡ | Tech Shirt, Weather Shell | Weather Shell −2, Aid |
 | Nausea | 2 | No Fuel Effects, except to remedy Nausea | Long Run | Orange Slice, Aid |
-| Sore Feet | 2 | Concrete and Asphalt: +2 Difficulty | Support Insoles | Support Insoles −2, Form Drills −1 |
-| Gashed Knee | 2 | Trail: +2 Difficulty | Glare Shades, Elastic Wrap | Elastic Wrap −2, Aid |
+| Sore Feet | 2 | Concrete: +2 Difficulty | Support Insoles | Support Insoles −2, Form Drills −1 |
+| Gashed Knee | 2 | Trail or any Descent: +2 Difficulty | Glare Shades, Elastic Wrap | Elastic Wrap −2, Aid |
 | Tight Calf | 1 | ▶▶▶ costs 1 more ⚡ | Compression Sleeves | Compression Sleeves −2, Banana −2, Base Miles −1, Strength Training −1 |
 | Blister (2 cards) | 1 | ▶▶▶ costs 1 more ⚡ | Running Socks | Running Socks −2 |
 | Side Stitch | 1 | ▶▶▶ costs 1 more ⚡ | Pace Practice | Sports Drink, Pace Practice −2 |

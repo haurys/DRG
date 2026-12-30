@@ -27,6 +27,9 @@ BASE_CONDITION_DEFS = dict(CONDITION_DEFS)
 # printed -> effects, so Dead Legs and Side Stitch cost Energy, Hot Spot has no extra effect,
 # and Gashed Knee (Severity 4) makes Trail routes 2 harder. Set per Sim.
 CONDITION_RULES = {'proposed': False}
+# Where terrain Conditions apply; rebuilt per Sim from the card set (difficulty_delta components).
+BASE_SORE_SURFACES, BASE_KNEE_ELEVATIONS = ('Concrete', 'Asphalt'), ()
+CONDITION_RULES.update(sore_surfaces=BASE_SORE_SURFACES, knee_elevations=BASE_KNEE_ELEVATIONS)
 PROPOSED_SEVERITY = {'Gashed Knee': 4}
 TRAINING_DURATION = {}
 GEAR_DURATION = {'Tempo Trainers': 5, 'Carbon Racers': 3, 'Pace Watch': 2}
@@ -170,7 +173,7 @@ def apply_remedy(condition, remedy):
     return condition if condition['persistent'] else None
 
 
-def condition_effects(condition, pace=None, surface=None, route=None):
+def condition_effects(condition, pace=None, surface=None, route=None, elevation=None):
     severity = condition.get('effective_severity', 0)
     title = condition['title']
     result = {'effort_penalty': 0, 'difficulty_penalty': 0, 'direct_movement': 0, 'extra_energy': 0,
@@ -183,7 +186,7 @@ def condition_effects(condition, pace=None, surface=None, route=None):
             result['extra_energy'] = 1
         elif title == 'Side Stitch' and pace == 'Push':
             result['extra_energy'] = 1
-        elif title == 'Gashed Knee' and route == 'Trail':
+        elif title == 'Gashed Knee' and (route == 'Trail' or elevation in CONDITION_RULES['knee_elevations']):
             result['difficulty_penalty'] = 2
         if title in ('Dead Legs', 'Side Stitch', 'Gashed Knee', 'Hot Spot'):
             return result
@@ -191,7 +194,7 @@ def condition_effects(condition, pace=None, surface=None, route=None):
         result['direct_movement'] = -1
     if title == 'Gashed Knee':
         result['direct_movement'] = -1
-    if title == 'Sore Feet' and surface in ('Concrete', 'Asphalt'):
+    if title == 'Sore Feet' and surface in CONDITION_RULES['sore_surfaces']:
         result['difficulty_penalty'] = 2
     if title == 'Cramp':
         result['push_available'] = False
@@ -223,7 +226,8 @@ def training_difficulty_reduction(title, elevation):
 
 
 def effective_difficulty(segment, conditions=(), training=(), course_bonus=0):
-    penalties = sum(condition_effects(c, surface=segment.get('surface'), route=segment.get('route'))['difficulty_penalty']
+    penalties = sum(condition_effects(c, surface=segment.get('surface'), route=segment.get('route'),
+                                      elevation=segment.get('elevation'))['difficulty_penalty']
                     for c in conditions)
     reductions = sum(training_difficulty_reduction(t, segment.get('elevation')) for t in training)
     return max(0, segment['difficulty'] + penalties + course_bonus - reductions)
@@ -419,7 +423,8 @@ class Sim:
         # Prevention (slotted Gear or installed Training), Gear attachments and Fuel treatments:
         # the built-in tables plus whatever the card set's effect_components say.
         self.slot_prevents = {title: set(conditions) for title, conditions in SLOT_PREVENTS.items()}
-        CONDITION_RULES['proposed'] = cfg.get('condition_rules') == 'proposed'
+        CONDITION_RULES.update(proposed=cfg.get('condition_rules') == 'proposed',
+                               sore_surfaces=BASE_SORE_SURFACES, knee_elevations=BASE_KNEE_ELEVATIONS)
         CONDITION_DEFS.clear()
         CONDITION_DEFS.update(BASE_CONDITION_DEFS)
         if CONDITION_RULES['proposed']:
@@ -437,6 +442,10 @@ class Sim:
         for card in self.cards:
             for effect in card.get('effect_components') or []:
                 kind, family = effect.get('type'), card.get('family')
+                if kind == 'difficulty_delta' and card['title'] == 'Sore Feet' and effect.get('surface'):
+                    CONDITION_RULES['sore_surfaces'] = tuple(effect['surface'])
+                elif kind == 'difficulty_delta' and card['title'] == 'Gashed Knee':
+                    CONDITION_RULES['knee_elevations'] = tuple(effect.get('or_elevation', ()))
                 if family in ('Gear', 'Training') and kind == 'condition_prevention':
                     self.slot_prevents.setdefault(card['title'], set()).add(effect['condition'])
                 elif family == 'Gear' and kind == 'condition_suppression':
@@ -1150,7 +1159,8 @@ class Sim:
                               (effect[field] if isinstance(effect[field], list) else [effect[field]])
                               for field, value in [('pace', runner['pace']), ('route', side['route']),
                                                    ('surface', side['surface']), ('elevation', side['elevation'])])
-                if applies:
+                # or_elevation: these elevations also count, whatever the route ("Trail/Rolling").
+                if applies or side['elevation'] in effect.get('or_elevation', ()):
                     gains.append((entry['card']['id'], effect['energy_delta']))
         return gains
 
@@ -2018,6 +2028,13 @@ class Sim:
             sources.append('Long Run')
         if pace == 'Steady' and 'Pace Practice' in training:
             sources.append('Pace Practice')
+        # Gear that makes a Pace free on one surface ("Asphalt: No -⚡ at Race"), by the starting mile.
+        for item in runner['equipped_gear']:
+            for effect in item['card'].get('effect_components') or []:
+                if effect['type'] == 'pace_preserve' and effect['pace'] == pace:
+                    side = self.course[min(runner['quarter_mile_space'] // 4, len(self.course) - 1)]
+                    if effect.get('surface', side['surface']) == side['surface']:
+                        sources.append(item['card']['title'])
         return sources
 
     def pace_cost(self, runner, pace):

@@ -517,7 +517,7 @@
     "category": "Technique",
     "effort": 5,
     "energy": null,
-    "effect_text": "Trail: +⚡",
+    "effect_text": "Trail/Rolling: +⚡",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -531,6 +531,9 @@
       {
         "type": "energy_gain",
         "route": "Trail",
+        "or_elevation": [
+          "Rolling"
+        ],
         "energy_delta": 1
       }
     ],
@@ -546,7 +549,7 @@
     "category": "Technique",
     "effort": 5,
     "energy": null,
-    "effect_text": "Trail: +⚡",
+    "effect_text": "Trail/Rolling: +⚡",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -560,6 +563,9 @@
       {
         "type": "energy_gain",
         "route": "Trail",
+        "or_elevation": [
+          "Rolling"
+        ],
         "energy_delta": 1
       }
     ],
@@ -715,7 +721,7 @@
     "effect_timing": "INSTALLED_TRIGGER",
     "status": "FROZEN REDESIGN",
     "notes": "",
-    "movement_energy_cost": 1,
+    "movement_energy_cost": 2,
     "severity": null,
     "effect_components": [
       {
@@ -724,9 +730,9 @@
         "energy_delta": 1
       }
     ],
-    "movement_energy_icon": "⚡",
+    "movement_energy_icon": "⚡⚡",
     "is_footwear": true,
-    "bolts": 1
+    "bolts": 2
   },
   {
     "id": "GE-002",
@@ -745,7 +751,7 @@
     "effect_timing": "INSTALLED_TRIGGER",
     "status": "FROZEN REDESIGN",
     "notes": "",
-    "movement_energy_cost": 1,
+    "movement_energy_cost": 2,
     "severity": null,
     "effect_components": [
       {
@@ -754,9 +760,9 @@
         "energy_delta": 1
       }
     ],
-    "movement_energy_icon": "⚡",
+    "movement_energy_icon": "⚡⚡",
     "is_footwear": true,
-    "bolts": 1
+    "bolts": 2
   },
   {
     "id": "GE-003",
@@ -835,7 +841,7 @@
     "category": "Footwear",
     "effort": 7,
     "energy": null,
-    "effect_text": "Trail: +⚡⚡; Prevent Twisted Ankle",
+    "effect_text": "Trail/Rolling: +⚡; Prevent Twisted Ankle",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -843,22 +849,25 @@
     "effect_timing": "INSTALLED_TRIGGER",
     "status": "FROZEN REDESIGN",
     "notes": "",
-    "movement_energy_cost": 1,
+    "movement_energy_cost": 2,
     "severity": null,
     "effect_components": [
       {
         "type": "energy_gain",
         "route": "Trail",
-        "energy_delta": 2
+        "or_elevation": [
+          "Rolling"
+        ],
+        "energy_delta": 1
       },
       {
         "type": "condition_prevention",
         "condition": "Twisted Ankle"
       }
     ],
-    "movement_energy_icon": "⚡",
+    "movement_energy_icon": "⚡⚡",
     "is_footwear": true,
-    "bolts": 1
+    "bolts": 2
   },
   {
     "id": "GE-006",
@@ -1368,7 +1377,7 @@
     "effect_timing": "INSTALLED_TRIGGER",
     "status": "FROZEN REDESIGN",
     "notes": "",
-    "movement_energy_cost": 1,
+    "movement_energy_cost": 2,
     "severity": null,
     "effect_components": [
       {
@@ -1386,9 +1395,9 @@
         "severity_delta": -2
       }
     ],
-    "movement_energy_icon": "⚡",
+    "movement_energy_icon": "⚡⚡",
     "is_footwear": false,
-    "bolts": 1
+    "bolts": 2
   },
   {
     "id": "FU-001",
@@ -3342,7 +3351,7 @@
     "category": "",
     "effort": null,
     "energy": null,
-    "effect_text": "Concrete/Asphalt: +2",
+    "effect_text": "Concrete: +2",
     "effect_type": "difficulty_delta",
     "effect_value": null,
     "effect_target": null,
@@ -3356,8 +3365,7 @@
       {
         "type": "difficulty_delta",
         "surface": [
-          "Concrete",
-          "Asphalt"
+          "Concrete"
         ],
         "difficulty_delta": 2
       }
@@ -3462,7 +3470,7 @@
     "category": "",
     "effort": null,
     "energy": null,
-    "effect_text": "Trail: +2",
+    "effect_text": "Trail/Descent: +2",
     "effect_type": "difficulty_delta",
     "effect_value": null,
     "effect_target": null,
@@ -3477,6 +3485,10 @@
         "type": "difficulty_delta",
         "route": [
           "Trail"
+        ],
+        "or_elevation": [
+          "Descent",
+          "Steep Descent"
         ],
         "difficulty_delta": 2
       }

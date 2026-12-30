@@ -28,8 +28,21 @@ ADOPTED = 'combined'
 ATTACKS = {'EV-001': (2, 3, 'Runner -→→→'), 'EV-002': (3, 3, 'Runner -→→→'),
            'EV-011': (2, 3, 'Runner -→→→ or -⚡⚡'), 'EV-012': (3, 3, 'Runner -→→→ or -⚡⚡'),
            'EV-025': (3, 3, 'Runner -→→→ or -⚡⚡'), 'EV-030': (3, 2, 'Runner -→→; No Pack (1 Round)')}
+# Terrain cards, adopted December 29, 2026 (tested in tools/card_setup_test.py).
+# id: (bolts, card text, replacement for the first effect component, reason); None keeps what is there.
+TRAIL = {'type': 'energy_gain', 'route': 'Trail', 'or_elevation': ['Rolling'], 'energy_delta': 1}
+TERRAIN = {
+    **dict.fromkeys(('TR-015', 'TR-016'), (2, 'Trail/Rolling: +⚡', TRAIL, 'Moderate: Trail and Rolling miles')),
+    'GE-005': (2, 'Trail/Rolling: +⚡; Prevent Twisted Ankle', TRAIL,
+               'Moderate: Trail and Rolling Energy, prevents Twisted Ankle; 2 bolts make it worth slotting'),
+    **dict.fromkeys(('GE-001', 'GE-002'), (2, None, None, 'Moderate: Energy on Asphalt; 2 bolts make it worth slotting')),
+    'GE-020': (2, None, None, 'Moderate: Concrete Energy, prevents and treats Sore Feet; 2 bolts make it worth slotting'),
+    'CO-009': (None, 'Concrete: +2', {'type': 'difficulty_delta', 'surface': ['Concrete'], 'difficulty_delta': 2}, None),
+    'CO-013': (None, 'Trail/Descent: +2', {'type': 'difficulty_delta', 'route': ['Trail'],
+                                           'or_elevation': ['Descent', 'Steep Descent'], 'difficulty_delta': 2}, None)}
 REASONS = {**{cid: reason for cid, (_, reason) in V2.items()},
            **{cid: 'Attack: weak to run with, strong against a rival' for cid in ATTACKS},
+           **{cid: change[3] for cid, change in TERRAIN.items()},
            **{cid: 'Broad, but Effort 7 needs 2 bolts to be worth slotting' for cid in LONG_RUN}}
 
 
@@ -44,6 +57,17 @@ def strengthen_attacks(cards):
                     part['value'] = -spaces
                 elif part['type'] == 'energy_delta':
                     part['value'] = -2
+
+
+
+def adopt_terrain(cards):
+    for card in cards:
+        if card['id'] in TERRAIN:
+            bolts, text, effect, _ = TERRAIN[card['id']]
+            if bolts is not None:
+                card.update(bolts=bolts, movement_energy_cost=bolts, movement_energy_icon='⚡' * bolts)
+            if text:
+                card['effect_text'], card['effect_components'][0] = text, dict(effect)
 
 
 if __name__ == '__main__':
@@ -61,6 +85,7 @@ if __name__ == '__main__':
         print(name)
         if name == ADOPTED:
             strengthen_attacks(cards)
+            adopt_terrain(cards)
             (HERE / 'race_cards-draft.json').write_text(
                 json.dumps(cards, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
             before = {card['id']: card for card in base}
@@ -74,7 +99,7 @@ if __name__ == '__main__':
                 total[0] += card['effort']
                 total[1] += card['bolts']
                 rows.append(f"| {card['id']} | {card['title']} | {card['effort']} | {'⚡' * card['bolts'] or '—'} | "
-                            f"{card['effect_text']} | {REASONS[card['id']]}{' (changed in third pass)' if changed and card['id'] not in ATTACKS else ''} |")
+                            f"{card['effect_text']} | {REASONS[card['id']]}{' (changed in third pass)' if changed and card['id'] not in {**ATTACKS, **TERRAIN} else ''} |")
             summary = ', '.join(f'{family} {effort} Effort / {bolts} bolts' for family, (effort, bolts) in totals.items())
             (ROOT / 'DRG-Draft-Card-Set.md').write_text('\n'.join([
                 '# Draft card set', '',
