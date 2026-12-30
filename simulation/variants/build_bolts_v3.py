@@ -82,6 +82,100 @@ def update_events(cards):
             card.update(effect_text=text, **fields)
 
 
+# Adopted December 30, 2026 (tested in tools/event_test.py): 13 good, 13 bad and 4 rival Events.
+# Good Events have low Effort, bad ones high Effort, and a rival card also costs the runner who plays it.
+WILD_BOLTS = {'good': 0, 'rival': 0, 'bad': 1}  # and 1 more above Effort 6
+WILD_REASONS = {'good': 'Good: helps you, so its Effort is low', 'bad': 'Bad: hurts, so its Effort is high',
+                'rival': 'Rival: hits another runner and costs you too'}
+
+
+def adopt_wild_events(cards):
+    source = json.loads((HERE / 'race_cards-events-balanced.json').read_text(encoding='utf-8'))
+    balanced = {c.get('replaces', c['id']): c for c in source if c['family'] == 'Event'}
+    # Helpful Runner stays, so Dropped Gel takes the second Tailwind's place instead.
+    balanced['EV-004'] = {**balanced['EV-020'], 'replaces': 'EV-004'}
+    balanced['EV-020'] = {'effort': 3, 'event_balance': 'good'}
+    for i, card in enumerate(cards):
+        if card['family'] != 'Event':
+            continue
+        new = balanced[card['id']]
+        if new.get('replaces'):
+            card = cards[i] = copy.deepcopy(new)
+        kind = new['event_balance']
+        bolts = WILD_BOLTS[kind] + (new['effort'] > 6)
+        card.update(effort=new['effort'], event_balance=kind, bolts=bolts, movement_energy_cost=bolts,
+                    movement_energy_icon='⚡' * bolts)
+        if kind == 'rival':
+            card['self_cost'] = new['self_cost']
+
+
+# Rarely slotted cards, adopted December 30, 2026 (tested in tools/slot_card_test.py).
+# title: (Effort, bolts, effects to add or None, reason)
+SLOT_CARDS = {
+    'Weather Shell': (6, 2, None, 'Three kinds of weather and Cold Chills; 2 bolts make it worth slotting'),
+    'Compression Sleeves': (5, 2, None, 'Prevents two Conditions; 2 bolts make it worth slotting'),
+    'Elastic Wrap': (5, 2, None, 'Prevents two Conditions; 2 bolts make it worth slotting'),
+    'Downhill Practice': (4, 2, [{'type': 'energy_gain', 'elevation': ['Descent', 'Steep Descent'], 'energy_delta': 1}],
+                          'Easier Descents and Energy on them'),
+    'Intervals': (6, 2, None, 'Best slot for runners who Push')}
+
+
+def adopt_slot_cards(cards):
+    for card in cards:
+        if card['title'] in SLOT_CARDS:
+            effort, bolts, extra, _ = SLOT_CARDS[card['title']]
+            card.update(effort=effort, bolts=bolts, movement_energy_cost=bolts, movement_energy_icon='⚡' * bolts)
+            card['effect_components'] += extra or []
+            if card['title'] == 'Intervals':
+                card['effect_components'][0]['energy_delta'] = 2
+
+
+# Card text in the wording standard (DRG-Card-Wording.md), adopted December 30, 2026. Other cards already followed it.
+WORDING = {
+    'Long Run': '▶▶: No -⚡; Prevent Nausea; Treat Dead Legs -2', 'Base Miles': '▶: +⚡; Treat Dead Legs or Tight Calf -1',
+    'Hill Repeats': 'Incline: Difficulty -2; Steep Incline: Difficulty -1', 'Intervals': '▶▶▶: +⚡⚡',
+    'Downhill Practice': 'Descent: Difficulty -2; Steep Descent: Difficulty -1; Any Descent: +⚡',
+    'Strength Training': 'Gut Check: Effort +1; Treat Cramp or Tight Calf -1',
+    'Pace Practice': '▶: No -⚡; Prevent Side Stitch; Treat Side Stitch -2',
+    'Form Drills': 'Flat: +⚡; Treat Hot Spot or Sore Feet -1', 'Mental Toughness': 'Gut Check: Effort +3',
+    'Pace Band': 'Gut Check: Effort +2', 'Running Socks': 'Prevent Blister; or Treat Blister -2',
+    'All-Weather Cap': 'Heat/Rain: No -⚡; Prevent Heat Exhaustion', 'Tech Shirt': 'Heat/Cold: No -⚡; Prevent Cold Chills',
+    'Glare Shades': 'Sun: No -⚡; Prevent Gashed Knee', 'Singlet': 'Heat: No -⚡; Prevent Heat Exhaustion',
+    'Weather Shell': 'Cold/Rain/Wind: No -⚡; Prevent Cold Chills; or Treat Cold Chills -2',
+    'Tempo Trainers': '▶/▶▶: +⚡ (5 turns)', 'Carbon Racers': '▶▶/▶▶▶: +⚡⚡ (3 turns)', 'Pace Watch': '+⚡ (2 turns)',
+    'Hydration Belt': 'Water: +⚡; Prevent Dehydrated', 'Anti-Chafe': 'Prevent Hot Spot; or Treat Hot Spot -2',
+    'Elastic Wrap': 'Prevent Twisted Ankle and Gashed Knee; or Treat either one -2',
+    'Compression Sleeves': 'Prevent Cramp and Tight Calf; or Treat Tight Calf -2',
+    'Support Insoles': 'Concrete: +⚡; Prevent Sore Feet; or Treat Sore Feet -2',
+    'Energy Chews': '+⚡⚡; or Treat Dead Legs -2', 'Banana': '+⚡⚡; or Treat Tight Calf -2',
+    'Water Bottle': '+⚡⚡; or Treat Heat Exhaustion -2', 'Sports Drink': '+⚡⚡; or Remedy Side Stitch',
+    'Electrolytes': '+⚡⚡; or Remedy Dehydrated', 'Salt Tabs': '+⚡⚡; or Remedy Cramp',
+    'Orange Slice': '+⚡⚡; or Remedy Nausea',
+    'Headwind': '-⚡; Runner -→→→ next round', 'Potholes': '-⚡; Runner chooses -⚡⚡ or -→→→ next round',
+    'Wild Goose Chase': '-→; Runner chooses -⚡⚡ or -→→→ next round',
+    'Untied Lace': '-→; Runner -→→ and No Pack next round',
+    'Sudden Rain': 'Your next mile: Difficulty +1 (4 rounds)', 'Hot Spell': 'Heat: Everyone -⚡ next round',
+    'Cold Snap': 'Cold: Everyone -⚡ next round', 'Congestion': 'Everyone -→ next round',
+    'Friendly Rival': '+→; Runner +→ next round', 'Helpful Runner': 'Runner +→ next round', 'Perfect Rhythm': '+→→',
+    'Crosswind': 'Everyone on your mile -⚡', 'Uneven Pavement': 'Choose -→ or -⚡', 'Distracting Sign': 'Choose -→ or -⚡',
+    'Hot Spot': '', 'Sore Feet': 'Concrete: Difficulty +2', 'Nausea': 'No Fuel Effects except Remedy Nausea',
+    'Gashed Knee': 'Trail/Descent: Difficulty +2', 'Twisted Ankle': 'No ▶▶/▶▶▶', 'Heat Exhaustion': 'No ▶▶/▶▶▶'}
+
+
+def reword(cards):
+    assert WORDING.keys() <= {card['title'] for card in cards}
+    for card in cards:
+        card['effect_text'] = WORDING.get(card['title'], card['effect_text'])
+        # Printed number. The new Events keep their own engine ids but print the number of the card they replaced.
+        card['card_number'] = card.get('replaces', card['id'])
+
+
+def reason(card):
+    if card['family'] == 'Event':
+        return WILD_REASONS[card['event_balance']]
+    return SLOT_CARDS[card['title']][-1] if card['title'] in SLOT_CARDS else REASONS[card['id']]
+
+
 if __name__ == '__main__':
     base = json.loads((HERE / 'race_cards-bolts-v2.json').read_text(encoding='utf-8'))
     for name, changes in VARIANTS.items():
@@ -99,20 +193,23 @@ if __name__ == '__main__':
             strengthen_attacks(cards)
             adopt_terrain(cards)
             update_events(cards)
+            # The set as it stood on December 29, 2026; tools/event_test.py and tools/slot_card_test.py compare with it.
+            (HERE / 'race_cards-draft-dec29.json').write_text(
+                json.dumps(cards, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+            adopt_wild_events(cards)
+            adopt_slot_cards(cards)
+            reword(cards)
             (HERE / 'race_cards-draft.json').write_text(
                 json.dumps(cards, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
-            before = {card['id']: card for card in base}
             rows, totals = [], {}
             for card in cards:
                 if card['family'] == 'Condition':
                     continue
-                old = before[card['id']]
-                changed = (old['effort'], old['bolts']) != (card['effort'], card['bolts'])
                 total = totals.setdefault(card['family'], [0, 0])
                 total[0] += card['effort']
                 total[1] += card['bolts']
-                rows.append(f"| {card['id']} | {card['title']} | {card['effort']} | {'⚡' * card['bolts'] or '—'} | "
-                            f"{card['effect_text']} | {REASONS[card['id']]}{' (changed in third pass)' if changed and card['id'] not in {**ATTACKS, **TERRAIN} else ''} |")
+                rows.append(f"| {card['card_number']} | {card['title']} | {card['effort']} | {'⚡' * card['bolts'] or '—'} | "
+                            f"{card['effect_text']} | {reason(card)} |")
             summary = ', '.join(f'{family} {effort} Effort / {bolts} bolts' for family, (effort, bolts) in totals.items())
             (ROOT / 'DRG-Draft-Card-Set.md').write_text('\n'.join([
                 '# Draft card set', '',

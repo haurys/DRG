@@ -27,7 +27,9 @@ REPRICED = {'EV-004': (5, 1), 'EV-005': (6, 1), 'EV-006': (7, 1), 'EV-010': (7, 
 # Runner kept in place of the second Tailwind (Dropped Gel moves to that card's place).
 WILD_BOLTS = {'good': 0, 'rival': 0, 'bad': 1}
 BOTH = {'always_event_effect': True, 'ai_help_last': True}
-ARMS = {'either': ({}, {}), 'both': ({}, BOTH), 'repriced': (REPRICED, BOTH), 'wild': (None, BOTH)}
+# The first four arms start from the cards of December 29, 2026; 'now' is the current card set, as it stands.
+OLD_CARDS = 'race_cards-draft-dec29.json'
+ARMS = {'now': ({}, BOTH), 'either': ({}, {}), 'both': ({}, BOTH), 'repriced': (REPRICED, BOTH), 'wild': (None, BOTH)}
 REAL_LOAD = engine.load_json
 
 
@@ -75,10 +77,10 @@ def race(args):
     prices, extra = ARMS[arm]
     engine.copy = types.SimpleNamespace(deepcopy=fast_copy)
     cfg = load_json(ROOT / 'simulation/config-working-candidate.json')
-    cfg.update(player_count=players, seed=seed, race_cards_path='simulation/variants/race_cards-draft.json',
+    cfg.update(player_count=players, seed=seed, race_cards_path='simulation/variants/' + ('race_cards-draft.json' if arm == 'now' else OLD_CARDS),
                ai_slot_value=True, **{**BASE, 'always_event_effect': False, 'ai_help_last': False, **extra})
     engine.load_json = lambda path: (apply_events(REAL_LOAD(path), prices, bool(extra))
-                                     if str(path).endswith('race_cards-draft.json') else REAL_LOAD(path))
+                                     if str(path).endswith(OLD_CARDS) else REAL_LOAD(path))
     try:
         sim = CourseSim(ROOT, cfg)
     finally:
@@ -121,7 +123,7 @@ if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('--races', type=int, default=40)
     ap.add_argument('--players', type=int, default=6)
-    ap.add_argument('--arms', nargs='+', default=list(ARMS), help='always include either: it is the comparison')
+    ap.add_argument('--arms', nargs='+', default=[x for x in ARMS if x != 'now'], help='always include either: it is the comparison')
     a = ap.parse_args()
     jobs = [(k, arm, a.players, 40000 + i) for i in range(a.races) for k in ('marathon', 'random') for arm in a.arms]
     with ProcessPoolExecutor(10) as pool:
@@ -136,7 +138,14 @@ if __name__ == '__main__':
                 d = [r[f] - old[r['seed']][f] for r in g]
                 line += f"{f} {st.mean(r[f] for r in g):.2f} ({st.mean(d):+.2f}+/-{1.96 * st.stdev(d) / len(d) ** .5 if len(d) > 1 else 0:.2f}) "
             print(line)
-    cards = {c['id']: c for c in load_json(ROOT / 'simulation/variants/race_cards-draft.json')}
+    cards = {c['id']: c for c in load_json(ROOT / 'simulation/variants' / OLD_CARDS)}
+    slots, held = ({arm: collections.Counter() for arm in a.arms} for _ in range(2))
+    for r in rows:
+        slots[r['arm']].update(r['slots'])
+        held[r['arm']].update(r['held'])
+    print('Training and Gear: % slotted when drawn, ' + ' / '.join(a.arms))
+    for t in sorted({t for s in slots.values() for t in s}):
+        print(f'  {t:20}', ' / '.join(f'{100 * slots[x][t] / max(1, held[x][t]):.0f}' for x in a.arms))
     print('Events: % played when drawn, ' + ' / '.join(a.arms))
     for arm in a.arms:
         g = [r for r in rows if r['arm'] == arm]

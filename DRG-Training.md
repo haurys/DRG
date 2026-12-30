@@ -1,5 +1,7 @@
 # Training — frozen Race Card redesign
 
+> **Out of date.** The current Race Cards are in [DRG-Race-Card-List.pdf](DRG-Race-Card-List.pdf), and the current rules are in [DRG-Rulebook.md](DRG-Rulebook.md). This file is kept for history.
+
 > **Working candidate:** this list shows the card text used by `simulation/config-working-candidate.json` (`simulation/variants/race_cards-conditions-proposed.json`). The printed-baseline data in `data/race_cards.json` and its mirror `data/Race-Cards.md` are unchanged.
 
 20 physical cards. A non-Condition card uses printed Effort and pays its Movement Energy cost **or** resolves its Effect without printed Effort or Movement Energy cost.

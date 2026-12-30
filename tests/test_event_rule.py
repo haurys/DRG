@@ -44,6 +44,24 @@ class EventRule(unittest.TestCase):
         losses = {e['player_id']: e['payload']['actual_loss'] for e in sim.events if e['type'] == 'GLOBAL_WEATHER'}
         self.assertEqual([losses[r['player_id']] for r in sim.runners], [1, 1, 0])
 
+    def test_current_set_is_13_good_13_bad_4_rival(self):
+        events = [c for c in fixture().cards if c['family'] == 'Event']
+        kinds = [c['event_balance'] for c in events]
+        self.assertEqual([kinds.count(k) for k in ('good', 'bad', 'rival')], [13, 13, 4])
+        self.assertEqual(sorted(c['card_number'] for c in events), [f'EV-{n:03}' for n in range(1, 31)])
+
+    def test_rival_cards_cost_their_player_only_when_they_hit(self):
+        for target_left, energy, spaces in ((True, 9, -1), (False, 10, 0)):
+            sim = fixture()
+            a, b, c = sim.runners
+            for r in (b, c):
+                r['finished'] = not target_left
+            a['energy'] = 10
+            play(sim, 'EV-001')
+            card, _ = play(sim, 'EV-025', c if target_left else None)
+            self.assertEqual(a['energy'], energy)
+            self.assertEqual(sim.event_current_effects(a, [card])[1], spaces)
+
     def test_congestion_slows_everyone_next_round_only(self):
         sim = fixture()
         card, _ = play(sim, 'EV-009')

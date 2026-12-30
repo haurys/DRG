@@ -1,5 +1,7 @@
 # DRG Race Card Simulation Effect Definitions
 
+> **Out of date.** The current Race Cards are in [DRG-Race-Card-List.pdf](DRG-Race-Card-List.pdf), and the current rules are in [DRG-Rulebook.md](DRG-Rulebook.md). This file is kept for history.
+
 **Status:** Frozen specification for the next simulation
 **Source:** Latest `RaceCards.docx` plus the frozen clarifications established after import.
 **Purpose:** Provide explicit simulation semantics behind the compact printed card Effects.

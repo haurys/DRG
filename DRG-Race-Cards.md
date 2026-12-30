@@ -1,5 +1,7 @@
 # Race cards — frozen redesign
 
+> **Out of date.** The current Race Cards are in [DRG-Race-Card-List.pdf](DRG-Race-Card-List.pdf), and the current rules are in [DRG-Rulebook.md](DRG-Rulebook.md). This file is kept for history.
+
 > **Working candidate:** this list shows the card text used by `simulation/config-working-candidate.json` (`simulation/variants/race_cards-conditions-proposed.json`). The printed-baseline data in `data/race_cards.json` and its mirror `data/Race-Cards.md` are unchanged.
 
 Exactly 108 physical IDs: Training 20, Gear 20, Fuel 22, Event 30, Condition 16.

@@ -1,5 +1,7 @@
 # Condition — working candidate
 
+> **Out of date.** The current Race Cards are in [DRG-Race-Card-List.pdf](DRG-Race-Card-List.pdf), and the current rules are in [DRG-Rulebook.md](DRG-Rulebook.md). This file is kept for history.
+
 > **Working candidate:** these are the Condition cards and rules used by `simulation/config-working-candidate.json` (card file `simulation/variants/race_cards-conditions-proposed.json`, engine option `condition_rules: "proposed"`). The printed-baseline cards in `data/race_cards.json` are unchanged; the earlier printed text is listed at the end.
 
 16 physical cards. A Condition prints **Severity**, not Effort. It enters play when drawn and cannot be played for Movement.

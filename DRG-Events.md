@@ -1,5 +1,7 @@
 # Event — frozen Race Card redesign
 
+> **Out of date.** The current Race Cards are in [DRG-Race-Card-List.pdf](DRG-Race-Card-List.pdf), and the current rules are in [DRG-Rulebook.md](DRG-Rulebook.md). This file is kept for history.
+
 30 physical cards. A non-Condition card uses printed Effort and pays its Movement Energy cost **or** resolves its Effect without printed Effort or Movement Energy cost.
 
 | ID | Title | Effort / Severity | Movement Energy cost | Effect |

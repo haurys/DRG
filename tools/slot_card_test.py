@@ -14,7 +14,7 @@ from card_use import BASE, ROOT, load_json
 from event_test import BOTH, apply_events
 
 BASE.update(BOTH)
-CARDS = {c['title']: c for c in load_json(ROOT / 'simulation/variants/race_cards-draft.json')}
+CARDS = {c['title']: c for c in load_json(ROOT / 'simulation/variants/race_cards-draft-dec29.json')}
 
 
 def plus(title, *parts):

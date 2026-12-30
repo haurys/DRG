@@ -112,17 +112,17 @@ While a card is slotted:
 - its bolts save you Energy every turn;
 - its Effort counts toward Gut Checks.
 
-**Terrain Effects** ("Asphalt: +⚡") work when the mile you start your turn on matches. "Trail/Rolling" means either one, and you still gain only 1 ⚡ if the mile is both.
+**Terrain Effects** ("Asphalt: +⚡") work when the mile you start your turn on matches. "Trail/Rolling" means either one, and you still gain only 1 ⚡ if the mile is both. "Any Descent" means Descent or Steep Descent.
 
 **Replacing:** to slot a card when your slots are full, discard one that's there.
 
 **Playing a slotted card for Effort:** you can do this once it has been slotted for 2 full turns. A card slotted on turn 3 can be played from turn 5. It leaves the slot first, so you lose its Effect and pay its bolts.
 
-**"(3 Rounds)":** the card works for that many of your turns, counting the turn you slot it. Then discard it.
+**"(3 turns)":** the card works for that many of your turns, counting the turn you slot it. Then discard it.
 
 **Attaching Gear:** some Gear can treat a Condition you already have. Attach it to that Condition instead of slotting it. One Gear card per Condition, and it stays there until the Condition is discarded.
 
-**Two-part cards:** "Slotted: Prevent Blister; Blister: -2" means slot it to stop Blisters, or attach it to lower one by 2.
+**Reading a card:** a semicolon means "and", and "; or" means choose one. "Prevent Blister; or Treat Blister -2" means slot it to stop Blisters, or attach it to lower one by 2.
 
 ## Fuel
 
@@ -136,13 +136,13 @@ A Condition's **Severity slows you down every turn** until you treat it. Many al
 - **Treat:** lower its Severity with Fuel, attached Gear or Training. "Remedy" lowers it to 0.
 - **At 0 Severity,** a Condition no longer slows you and its Effect stops. If it can heal, discard it and any Gear attached to it.
 - **Permanent Conditions stay for the whole race,** even at 0 Severity, and so does Gear attached to them. These are Blister, Hot Spot, Tight Calf, Dead Legs, Sore Feet, Twisted Ankle and Gashed Knee. They still count toward your limit of three.
-- **Training that lowers a Condition** ("Dead Legs: -2") works on one you have when you slot it. While it stays slotted, it also lowers any new one you draw.
+- **Training that lowers a Condition** ("Treat Dead Legs -2") works on one you have when you slot it. While it stays slotted, it also lowers any new one you draw.
 - **Three at most:** if you draw a fourth, discard the one with the lowest Severity. If the new one is tied for lowest, discard the new one.
 
 | Condition | Severity | Effect | Prevented by | Treated by |
 |---|---|---|---|---|
-| Twisted Ankle | 3 | No faster than ▶ | Trail Shoes, Elastic Wrap | Elastic Wrap −2, Aid |
-| Heat Exhaustion | 3 | No faster than ▶ | Singlet, All-Weather Cap | Water Bottle −2, Aid |
+| Twisted Ankle | 3 | No ▶▶ or ▶▶▶ | Trail Shoes, Elastic Wrap | Elastic Wrap −2, Aid |
+| Heat Exhaustion | 3 | No ▶▶ or ▶▶▶ | Singlet, All-Weather Cap | Water Bottle −2, Aid |
 | Cramp (2 cards) | 2 | No ▶▶▶ | Compression Sleeves | Salt Tabs, Strength Training −1 |
 | Dead Legs | 2 | ▶▶ and ▶▶▶ cost 1 more ⚡ | Cushion Trainers | Energy Chews −2, Long Run −2, Base Miles −1 |
 | Dehydrated | 2 | ▶, ▶▶ and ▶▶▶ cost 1 more ⚡ | Hydration Belt | Electrolytes, Water |
@@ -159,20 +159,24 @@ A Condition's **Severity slows you down every turn** until you treat it. Many al
 
 When you play an Event, you get its Effort and its Effect happens too. The Effect happens after you pay and before you move, unless noted here. **"Runner"** means another runner you choose. **"Everyone"** includes you. If there's no runner you can choose, that part of the Effect does nothing, and you still get the Effort.
 
+The 30 Events are 13 good, 13 bad and 4 rival cards. Good Events have low Effort. Bad ones hurt but have high Effort. Rival cards hit another runner and cost you something too. If you can't choose a runner for a rival card, you don't pay its cost.
+
 | Event | How it works |
 |---|---|
-| Headwind | The other runner moves 3 fewer spaces next round. |
-| Potholes, Wild Goose Chase | The other runner chooses: lose 2 ⚡ now, or move 3 fewer spaces next round. They need 2 ⚡ to choose Energy. |
-| Untied Lace | Next round, the other runner moves 2 fewer spaces and can't join a Pack. |
+| Headwind | You lose 1 ⚡. The other runner moves 3 fewer spaces next round. |
+| Potholes, Wild Goose Chase | You lose 1 ⚡ (Potholes) or move 1 fewer space (Wild Goose Chase). The other runner chooses: lose 2 ⚡ now, or move 3 fewer spaces next round. They need 2 ⚡ to choose Energy. |
+| Untied Lace | You move 1 fewer space. Next round, the other runner moves 2 fewer spaces and can't join a Pack. |
 | Friendly Rival | You move 1 extra space now. The other runner moves 1 extra next round. |
 | Crowd Support | You and another runner each gain 1 ⚡. |
 | High Five | You and another runner each gain 1 ⚡. If you're in a Pack, choose someone in it. |
 | Helpful Runner | Another runner moves 1 extra space next round. |
 | Hot Spell, Cold Snap | Everyone loses 1 ⚡ at the start of next round, unless their slotted Gear protects them from Heat (Hot Spell) or Cold (Cold Snap). |
 | Congestion | Everyone moves 1 fewer space next round. |
+| Crosswind | Everyone on your mile loses 1 ⚡, including you. |
+| Uneven Pavement, Distracting Sign | You choose: move 1 fewer space, or lose 1 ⚡. |
+| Porta-Potty | You move 2 fewer spaces and gain 1 ⚡. |
 | Sudden Rain | The next mile ahead of you has +1 Difficulty for everyone. Lasts 4 rounds, counting this one. |
 | Good Line | Ignore Difficulty for your whole move this turn. Severity still counts. |
-| Tough Decision | After you move, discard 2 cards from your hand and draw 2. |
 
 A runner who already has Headwind, Potholes, Wild Goose Chase or Untied Lace waiting for them can't be hit by another until it's over.
 

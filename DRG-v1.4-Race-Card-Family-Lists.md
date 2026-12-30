@@ -1,5 +1,7 @@
 # v1.4 Race Card Family Lists
 
+> **Out of date.** The current Race Cards are in [DRG-Race-Card-List.pdf](DRG-Race-Card-List.pdf), and the current rules are in [DRG-Rulebook.md](DRG-Rulebook.md). This file is kept for history.
+
 ## What this document is
 
 A complete audit of the 108 physical Race cards, including Conditions.
