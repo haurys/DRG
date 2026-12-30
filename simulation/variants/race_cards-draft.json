@@ -2298,7 +2298,7 @@
     "category": "",
     "effort": 6,
     "energy": null,
-    "effect_text": "-⚡ (1 Round)",
+    "effect_text": "Everyone -⚡ next round",
     "effect_type": "SELF_WEATHER_ENERGY_LOSS",
     "effect_value": 1,
     "effect_target": "SELF",
@@ -2320,7 +2320,8 @@
     ],
     "movement_delta": 0,
     "movement_energy_icon": "⚡⚡",
-    "bolts": 2
+    "bolts": 2,
+    "everyone": true
   },
   {
     "id": "EV-007",
@@ -2393,7 +2394,7 @@
     "category": "",
     "effort": 4,
     "energy": null,
-    "effect_text": "-→",
+    "effect_text": "Everyone -→ next round",
     "effect_type": "SELF_DIRECT_LOSS",
     "effect_value": null,
     "effect_target": "SELF",
@@ -2413,7 +2414,8 @@
     ],
     "movement_delta": -1,
     "movement_energy_icon": "⚡",
-    "bolts": 1
+    "bolts": 1,
+    "everyone": true
   },
   {
     "id": "EV-010",
@@ -2424,7 +2426,7 @@
     "category": "",
     "effort": 6,
     "energy": null,
-    "effect_text": "-⚡ (1 Round)",
+    "effect_text": "Everyone -⚡ next round",
     "effect_type": "SELF_WEATHER_ENERGY_LOSS",
     "effect_value": null,
     "effect_target": "SELF",
@@ -2446,7 +2448,8 @@
     ],
     "movement_delta": 0,
     "movement_energy_icon": "⚡⚡",
-    "bolts": 2
+    "bolts": 2,
+    "everyone": true
   },
   {
     "id": "EV-011",
@@ -2777,7 +2780,7 @@
     "category": "",
     "effort": 5,
     "energy": null,
-    "effect_text": "Runner +⚡",
+    "effect_text": "Runner +→ next round",
     "effect_type": "OTHER_ENERGY_GAIN",
     "effect_value": 1,
     "effect_target": "OTHER",
@@ -2797,7 +2800,8 @@
     ],
     "movement_delta": 0,
     "movement_energy_icon": "⚡",
-    "bolts": 1
+    "bolts": 1,
+    "runner_moves": 1
   },
   {
     "id": "EV-021",

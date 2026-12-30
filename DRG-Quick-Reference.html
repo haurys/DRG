@@ -42,10 +42,10 @@ section { break-inside: avoid; }
 <section><h2>Your turn</h2>
 <ol>
 <li><b>Draw</b> 2 cards, up to 6 in hand. Put a Condition in front of you and draw again.</li>
-<li><b>Play up to 2 cards.</b> At least one must be for Effort or an Event's Effect.
-<ul><li>Event: one at most.</li>
+<li><b>Play up to 2 cards.</b> At least one must be for Effort or an Event.
+<ul><li>Event: one at most. You get its Effort <b>and</b> its Effect, and pay its bolts.</li>
 <li>Treat/Prepare: one at most, before or after you move. Slot Training or Gear, attach Gear to a Condition, or use Fuel.</li></ul></li>
-<li><b>Pay</b> Pace + bolts on your Effort cards − bolts on your slotted cards. Never below 0. If you're short, Will covers it once per race.</li>
+<li><b>Pay</b> Pace + bolts on your Effort and Event cards − bolts on your slotted cards. Never below 0. If you're short, Will covers it once per race.</li>
 <li><b>Move</b> 1 space for each point:</li>
 </ol>
 <div class="eq">Movement = Effort + Pace − Difficulty − Severity</div>
@@ -72,7 +72,7 @@ section { break-inside: avoid; }
 <li>After 2 full turns in a slot, a card can be played for Effort.</li>
 </ul></section>
 <section><h2>Conditions</h2>
-<p>Three at most: if you draw a fourth, discard the lowest Severity (the new one if tied). At 0 Severity, discard the Condition and its Gear.</p>
+<p>Three at most: if you draw a fourth, discard the lowest Severity (the new one if tied). At 0 Severity it stops hurting you. Discard it and its Gear, unless it's permanent: Blister, Hot Spot, Tight Calf, Dead Legs, Sore Feet, Twisted Ankle and Gashed Knee stay all race.</p>
 <table class="c">
 <tr><th>Condition</th><th class="n">Sev.</th><th>Prevented by</th><th>Treated by</th></tr>
 <tr><td>Twisted Ankle</td><td class="n">3</td><td>Trail Shoes, Elastic Wrap</td><td>Elastic Wrap −2, Aid</td></tr>
@@ -91,8 +91,8 @@ section { break-inside: avoid; }
 </table></section>
 <section><h2>Along the course</h2>
 <ul>
-<li><b>Water</b> (miles 4, 8, 12, 16, 20, 24): remove Dehydrated. Hydration Belt gives 1 ⚡&#xFE0E;. Bad weather costs 1 ⚡&#xFE0E; unless you're protected.</li>
-<li><b>Aid</b> (miles 8, 16, 24): remove Nausea, Gashed Knee, Cold Chills, Twisted Ankle and Heat Exhaustion.</li>
+<li><b>Water</b> (miles 4, 8, 12, 16, 20, 24): discard Dehydrated. Hydration Belt gives 1 ⚡&#xFE0E;. Bad weather costs 1 ⚡&#xFE0E; unless you're protected.</li>
+<li><b>Aid</b> (miles 8, 16, 24): discard Nausea, Cold Chills and Heat Exhaustion. Gashed Knee and Twisted Ankle drop to 0 Severity.</li>
 <li><b>Protection:</b> <b>Sun</b> Glare Shades · <b>Heat</b> Singlet, All-Weather Cap, Tech Shirt · <b>Rain</b> All-Weather Cap, Weather Shell · <b>Cold</b> Tech Shirt, Weather Shell · <b>Wind</b> Weather Shell or a Pack</li>
 <li><b>Finish:</b> one space past the end of mile 26. Ties: most Effort in hand, then Energy, then unused Will.</li>
 </ul></section>

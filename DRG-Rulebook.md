@@ -53,15 +53,15 @@ If the draw pile runs out, shuffle the discard pile to make a new one.
 
 ### Playing cards
 
-Each card does one job at a time: its **Effort** or its **Effect**.
+Training, Gear and Fuel do one job at a time: their **Effort** or their **Effect**. **Events are the wild cards: you always get both.**
 
 | Play it for | What happens |
 |---|---|
-| **Effort** (any card except a Condition) | Add its Effort to your movement and pay its bolts. Ignore its Effect. |
-| **An Event's Effect** | Do what it says. It adds no Effort and you don't pay its bolts. |
+| **Effort** (Training, Gear or Fuel) | Add its Effort to your movement and pay its bolts. Ignore its Effect. |
+| **An Event** | Add its Effort to your movement, pay its bolts **and** do what its Effect says, good or bad. |
 | **Treat/Prepare** | Slot Training or Gear, attach Gear to a Condition, or use Fuel. It adds no Effort and you don't pay its bolts. |
 
-- **At least one card must be for movement:** a card played for Effort, or an Event's Effect.
+- **At least one card must be for movement:** a card played for Effort, or an Event.
 - **Treat/Prepare once per turn at most,** before or after you move. It uses one of your 2 card plays.
 - **Play one Event per turn at most.**
 
@@ -69,7 +69,7 @@ Each card does one job at a time: its **Effort** or its **Effect**.
 
 1. Gain any ⚡ from your slotted cards that match your Pace or the mile you're starting on.
 2. Add up your **Pace cost**, including any extra from Conditions. Take off 1 if you're in a Pack, and any "No -⚡" that matches your Pace. This can't go below 0.
-3. Add the **bolts** on the cards you're playing for Effort.
+3. Add the **bolts** on the cards you're playing for Effort, including an Event.
 4. **Subtract the bolts on your slotted cards.** This can't go below 0, so slotted bolts save Energy but never give you any.
 5. Pay the total.
 
@@ -81,7 +81,7 @@ Energy you gain later this turn can't pay for this turn.
 
 > **Movement = Effort + Pace − Difficulty − Severity**
 
-- **Effort:** the total on the cards you played for Effort.
+- **Effort:** the total on the cards you played for Effort, including an Event.
 - **Pace:** the bonus from your Pace.
 - **Difficulty:** the number on the mile you're starting on, from 1 to 6.
 - **Severity:** the total on all your Conditions.
@@ -120,7 +120,7 @@ While a card is slotted:
 
 **"(3 Rounds)":** the card works for that many of your turns, counting the turn you slot it. Then discard it.
 
-**Attaching Gear:** some Gear can treat a Condition you already have. Attach it to that Condition instead of slotting it. One Gear card per Condition, and it stays there until the Condition is gone.
+**Attaching Gear:** some Gear can treat a Condition you already have. Attach it to that Condition instead of slotting it. One Gear card per Condition, and it stays there until the Condition is discarded.
 
 **Two-part cards:** "Slotted: Prevent Blister; Blister: -2" means slot it to stop Blisters, or attach it to lower one by 2.
 
@@ -134,7 +134,8 @@ A Condition's **Severity slows you down every turn** until you treat it. Many al
 
 - **Prevent:** if a slotted card prevents a Condition you draw, discard the Condition and draw again.
 - **Treat:** lower its Severity with Fuel, attached Gear or Training. "Remedy" lowers it to 0.
-- **At 0 Severity,** discard the Condition and any Gear attached to it.
+- **At 0 Severity,** a Condition no longer slows you and its Effect stops. If it can heal, discard it and any Gear attached to it.
+- **Permanent Conditions stay for the whole race,** even at 0 Severity, and so does Gear attached to them. These are Blister, Hot Spot, Tight Calf, Dead Legs, Sore Feet, Twisted Ankle and Gashed Knee. They still count toward your limit of three.
 - **Training that lowers a Condition** ("Dead Legs: -2") works on one you have when you slot it. While it stays slotted, it also lowers any new one you draw.
 - **Three at most:** if you draw a fourth, discard the one with the lowest Severity. If the new one is tied for lowest, discard the new one.
 
@@ -156,7 +157,7 @@ A Condition's **Severity slows you down every turn** until you treat it. Many al
 
 ## Events
 
-An Event's Effect happens after you pay and before you move, unless noted here. **"Runner"** means another runner you choose.
+When you play an Event, you get its Effort and its Effect happens too. The Effect happens after you pay and before you move, unless noted here. **"Runner"** means another runner you choose. **"Everyone"** includes you. If there's no runner you can choose, that part of the Effect does nothing, and you still get the Effort.
 
 | Event | How it works |
 |---|---|
@@ -166,8 +167,9 @@ An Event's Effect happens after you pay and before you move, unless noted here. 
 | Friendly Rival | You move 1 extra space now. The other runner moves 1 extra next round. |
 | Crowd Support | You and another runner each gain 1 ⚡. |
 | High Five | You and another runner each gain 1 ⚡. If you're in a Pack, choose someone in it. |
-| Helpful Runner | Another runner gains 1 ⚡. |
-| Hot Spell, Cold Snap | You lose 1 ⚡ at the start of next round, unless slotted Gear protects you from Heat (Hot Spell) or Cold (Cold Snap). |
+| Helpful Runner | Another runner moves 1 extra space next round. |
+| Hot Spell, Cold Snap | Everyone loses 1 ⚡ at the start of next round, unless their slotted Gear protects them from Heat (Hot Spell) or Cold (Cold Snap). |
+| Congestion | Everyone moves 1 fewer space next round. |
 | Sudden Rain | The next mile ahead of you has +1 Difficulty for everyone. Lasts 4 rounds, counting this one. |
 | Good Line | Ignore Difficulty for your whole move this turn. Severity still counts. |
 | Tough Decision | After you move, discard 2 cards from your hand and draw 2. |
@@ -180,8 +182,8 @@ Markers sit at the **end** of the mile. They take effect when you reach or pass 
 
 | Marker | Miles | What happens |
 |---|---|---|
-| **Water** | 4, 8, 12, 16, 20, 24 | Remove Dehydrated. Hydration Belt gives 1 ⚡. Bad weather costs 1 ⚡. |
-| **Aid** | 8, 16, 24 | Remove Nausea, Gashed Knee, Cold Chills, Twisted Ankle and Heat Exhaustion. |
+| **Water** | 4, 8, 12, 16, 20, 24 | Discard Dehydrated. Hydration Belt gives 1 ⚡. Bad weather costs 1 ⚡. |
+| **Aid** | 8, 16, 24 | Discard Nausea, Cold Chills and Heat Exhaustion. Lower Gashed Knee and Twisted Ankle to 0 Severity for good. |
 | **Gut Check** | 10, 18, 23 | Stop and check whether you can go on. |
 
 ### Weather
@@ -247,7 +249,7 @@ If they're still tied, they share the win. If every runner is out of the race, t
 
 - **Slotted bolts save Energy.** They never give you any.
 - **Severity counts every turn,** even if the Condition has no Effect.
-- **Effort or Effect,** never both from the same card.
+- **Effort or Effect,** never both from the same card, except Events: they always give you both.
 - **Save something for the Gut Checks.** Spending your best cards just before mile 10, 18 or 23 can stop you cold.
 
 ---

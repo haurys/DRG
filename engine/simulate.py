@@ -1309,12 +1309,13 @@ class Sim:
         ids = {c['id'] for c in active_effect_cards(cards) if c['family'] == 'Event'}
         event_bonus = 0
         direct = sum(2 if event_id == 'EV-023' else 1 for event_id in ids & DIRECT_PLUS)
-        if 'EV-009' in ids or 'EV-026' in ids:
+        direct -= self.congestion_now()
+        if self.congestion_hits_self(ids) or 'EV-026' in ids:
             direct -= 1
         staged_energy_cost = 0
         for staged in self.active_staged(runner):
             event_id = staged['card']['id']
-            if event_id == 'EV-019':
+            if event_id in ('EV-019', 'EV-020'):  # EV-020 is staged only when it prints "Runner +→"
                 direct += 1
             if event_id in ATTACK_EVENTS:
                 direct -= self.attack_spaces(event_id)
@@ -1450,8 +1451,8 @@ class Sim:
         if rivalry:
             # AI option: spaces a rival loses count as this share of a space gained, or a quarter of that
             # when the rival is more than 16 spaces away.
-            for card in cards:
-                if card['id'] in ATTACK_EVENTS and card.get('use_mode') == 'EFFECT':
+            for card in active_effect_cards(cards):
+                if card['id'] in ATTACK_EVENTS:
                     rival = self.event_target(runner)
                     if rival:
                         near = abs(rival['quarter_mile_space'] - runner['quarter_mile_space']) <= 16
@@ -1978,7 +1979,8 @@ class Sim:
                 weather = {'EV-006': 'Heat', 'EV-010': 'Cold'}.get(event['card']['id'])
                 if weather:
                     for runner in self.runners:
-                        if runner['player_id'] != event['source'] or runner['finished'] or runner.get('dnf'):
+                        if ((runner['player_id'] != event['source'] and not event.get('everyone'))
+                                or runner['finished'] or runner.get('dnf')):
                             continue
                         protector = next((entry['card']['title'] for entry in runner['equipped_gear']
                                           if any(effect['type'] == 'weather_protection'
@@ -2173,6 +2175,14 @@ class Sim:
             ranked = forced
         return list(max(ranked, key=lambda row: row[:3])[-1]) if ranked else []
 
+    def congestion_hits_self(self, event_ids):
+        """Printed Congestion slows its player now; the "Everyone" version slows the whole field next round."""
+        return 'EV-009' in event_ids and not self.card('EV-009').get('everyone')
+
+    def congestion_now(self):
+        return sum(event['card']['id'] == 'EV-009' and event['activate_round'] == self.round
+                   for event in self.global_events)
+
     def attack_spaces(self, event_id):
         return self.attack_loss(event_id, 'direct_movement')
 
@@ -2195,7 +2205,10 @@ class Sim:
     def beneficial_target(self, source):
         candidates = [runner for runner in self.runners if runner['player_id'] != source['player_id']
                       and not runner['finished'] and not runner.get('dnf') and not runner['finish_pending']]
-        return sorted(candidates, key=lambda runner: runner['player_id'])[0] if candidates else None
+        # AI option ai_help_last: help the runner farthest back, not always the lowest seat.
+        behind = (lambda r: (r['quarter_mile_space'], r['player_id'])) if self.cfg.get('ai_help_last') else (
+            lambda r: r['player_id'])
+        return sorted(candidates, key=behind)[0] if candidates else None
 
     def eligible_event_target(self, source, event_id):
         if event_id == 'EV-018':
@@ -2213,7 +2226,7 @@ class Sim:
         return None
 
     def stage_other_event(self, source, card, target=None):
-        beneficial = card['id'] == 'EV-019'
+        beneficial = card['id'] in ('EV-019', 'EV-020')
         target = target or (self.beneficial_target(source) if beneficial else self.event_target(source))
         if target is None:
             self.emit('EVENT_NO_TARGET', source['player_id'], {'card': card['id']})
@@ -2232,7 +2245,7 @@ class Sim:
         event_ids = {card['id'] for card in active_effect_cards(cards) if card['family'] == 'Event'}
         effort_bonus, direct, ignore_difficulty = 0, 0, False
         direct += sum(2 if event_id == 'EV-023' else 1 for event_id in event_ids & DIRECT_PLUS)
-        direct -= int('EV-009' in event_ids) + int('EV-026' in event_ids)
+        direct -= int(self.congestion_hits_self(event_ids)) + int('EV-026' in event_ids) + self.congestion_now()
         for card in active_effect_cards(cards):
             if card.get('self_cost_paid'):
                 direct += EVENT_SELF_COSTS[card['id']].get('self_move', 0)
@@ -2245,7 +2258,7 @@ class Sim:
             ignore_difficulty = True
         for event in self.active_staged(runner):
             event_id = event['card']['id']
-            if event_id == 'EV-019':
+            if event_id in ('EV-019', 'EV-020'):  # EV-020 is staged only when it prints "Runner +→"
                 direct += 1
             if event_id in ATTACK_EVENTS:
                 direct -= self.attack_spaces(event_id)
@@ -2306,12 +2319,13 @@ class Sim:
                 self.course_events.append(rain)
                 self.emit('COURSE_EVENT_APPLY', runner['player_id'], rain)
                 return 'course'
-        if event_id in ('EV-006', 'EV-010'):
+        everyone = bool(card.get('everyone'))
+        if event_id in ('EV-006', 'EV-010') or (event_id == 'EV-009' and everyone):
             entry = {'card': card, 'source': runner['player_id'], 'staged_round': self.round,
-                     'activate_round': self.round + 1, 'expiry_round': self.round + 1}
+                     'activate_round': self.round + 1, 'expiry_round': self.round + 1, 'everyone': everyone}
             self.global_events.append(entry)
             self.emit('GLOBAL_EVENT_STAGE', runner['player_id'], {'card': event_id,
-                      'activate_round': self.round + 1, 'scope': 'CURRENT_PLAYER'})
+                      'activate_round': self.round + 1, 'scope': 'EVERYONE' if everyone else 'CURRENT_PLAYER'})
             return 'global'
         if event_id in AFTER_ENERGY:
             self.apply_energy(runner, AFTER_ENERGY[event_id], card['title'])
@@ -2330,6 +2344,8 @@ class Sim:
                       'beneficiaries': beneficiaries, 'timing': 'EFFECT_RESOLUTION'})
         elif event_id == 'EV-020':
             recipient = target or self.beneficial_target(runner)
+            if recipient and card.get('runner_moves'):
+                return 'staged' if self.stage_other_event(runner, card, recipient) else 'discard'
             if recipient:
                 self.apply_energy(recipient, 1, 'Helpful Runner')
                 self.emit('EVENT_OTHER_ENERGY', runner['player_id'], {'card': event_id,
