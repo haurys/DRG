@@ -1,6 +1,6 @@
 # Downtown Run Game: Rulebook
 
-Playtest draft, December 29, 2026. For 4–8 runners; best with 6.
+Playtest draft, December 30, 2026. For 4–8 runners; best with 6.
 
 You are running a marathon through downtown. Pick your Pace, play your cards and spend your Energy wisely. **The first runner to cross the Finish wins.**
 
@@ -258,4 +258,4 @@ If they're still tied, they share the win. If every runner is out of the race, t
 
 ---
 
-*Notes for making the prototype:* the Race Cards are listed in [DRG-Draft-Card-Set.md](DRG-Draft-Card-Set.md). The Course Cards, with their Difficulty from 1 to 6, are listed in [data/Course-Cards.md](data/Course-Cards.md). This rulebook covers the full marathon only.
+*Notes for making the prototype:* the Race Cards are listed in [DRG-Race-Card-List.pdf](DRG-Race-Card-List.pdf). The Course Cards, with their Difficulty from 1 to 6, are listed in [data/Course-Cards.md](data/Course-Cards.md). This rulebook covers the full marathon only.

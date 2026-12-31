@@ -4,7 +4,7 @@ Deterministic, audit-first baseline for Downtown Running Game. Markdown is the h
 
 ## Play
 
-- [Rulebook](DRG-Rulebook.md): the current rules. The game ends when someone wins.
+- [Rulebook](DRG-Rulebook.md) ([printable PDF](DRG-Rulebook.pdf)): the current rules. The game ends when someone wins.
 - [Quick Reference](DRG-Quick-Reference.pdf): one page to print for the table.
 - [Race Card List](DRG-Race-Card-List.pdf): all 108 Race Cards by family, with numbers, Effort, bolts and Effects.
 - [Playtest Checklist](DRG-Playtest-Checklist.pdf): observer pages 1–4 (one set per game) and the player feedback form, pages 5–6 (one per player).
