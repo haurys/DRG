@@ -8,6 +8,7 @@ Deterministic, audit-first baseline for Downtown Running Game. Markdown is the h
 - [Quick Reference](DRG-Quick-Reference.pdf): one page to print for the table.
 - [Race Card List](DRG-Race-Card-List.pdf): all 108 Race Cards by family, with numbers, Effort, bolts and Effects.
 - [Print-and-Cut Race Cards](DRG-Print-and-Cut-Race-Cards.pdf): all 108 Race Cards in black and white, nine to a page. Print at 100% and cut along the dashed lines.
+- [Other Card List](DRG-Other-Card-List.pdf): the information for the Pace, Forecast, Course and Start/Finish cards, the markers and eight marathon courses.
 - [Pace Card](DRG-Print-and-Cut-Pace-Card.pdf): one shared 6 x 4 inch card with a row for each Pace.
 - [Playtest Checklist](DRG-Playtest-Checklist.pdf): observer pages 1–4 (one set per game) and the player feedback form, pages 5–6 (one per player).
 - [Draft Card Set](DRG-Draft-Card-Set.md): the current Training, Gear, Fuel and Event cards.

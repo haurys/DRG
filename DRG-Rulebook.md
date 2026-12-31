@@ -8,6 +8,7 @@ You are running a marathon through downtown. Pick your Pace, play your cards and
 
 - **108 Race Cards:** 20 Training, 20 Gear, 22 Fuel, 30 Events and 16 Conditions
 - **30 Course Cards** (each game uses 13) and a **Start/Finish card**
+- **Course markers:** 6 Water, 3 Aid and 3 Gut Check
 - **8 Forecast Cards**
 - **1 Pace Card,** shared by everyone
 - For each runner: a runner token and a Pace token in the same color, a Will token and a way to track Energy
@@ -17,11 +18,12 @@ You are running a marathon through downtown. Pick your Pace, play your cards and
 ## Setup
 
 1. **Build the course.** Shuffle the Course Cards and lay 13 in a row, long sides touching, with the Start/Finish card at one end. You run out along one side for miles 1–13, then back along the other side for miles 14–26. Each mile has 4 spaces. To run a real marathon instead, use its 13 cards in number order.
-2. **Draw a Forecast Card** and reveal it. It sets the weather for the whole race.
-3. **Deal the cards.** Take out the 16 Conditions, shuffle the rest and deal 6 to each runner.
-4. **Improve your hand.** You have up to 3 exchanges. For each one, either discard a card and draw a new one, or swap one card with another runner, which costs each of you an exchange. You can't exchange a card you got this way.
-5. **Shuffle everything left**, including the Conditions and discards, into one draw pile.
-6. **Everyone starts with 18 Energy and 1 Will.** Energy has no maximum and never goes below 0.
+2. **Place the markers** beside their miles: Water 4, 8, 12, 16, 20, 24; Aid 8, 16, 24; Gut Check 10, 18, 23.
+3. **Draw a Forecast Card** and reveal it. It sets the weather for the whole race.
+4. **Deal the cards.** Take out the 16 Conditions, shuffle the rest and deal 6 to each runner.
+5. **Improve your hand.** You have up to 3 exchanges. For each one, either discard a card and draw a new one, or swap one card with another runner, which costs each of you an exchange. You can't exchange a card you got this way.
+6. **Shuffle everything left**, including the Conditions and discards, into one draw pile.
+7. **Everyone starts with 18 Energy and 1 Will.** Energy has no maximum and never goes below 0.
 
 ## Each round
 

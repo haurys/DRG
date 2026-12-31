@@ -15,7 +15,7 @@ NARROW = {'Pace', 'Mile'}
 CSS = """@page{size:letter;margin:.6in .65in .65in;@bottom-center{content:"Downtown Run Game rulebook · page " counter(page) " of " counter(pages);font:8pt 'Segoe UI',sans-serif;color:#444}}
 *{box-sizing:border-box}body{font:10.4pt/1.33 'Segoe UI','Segoe UI Symbol',sans-serif;color:#111;margin:0}h1{font-size:23pt;line-height:1.15;margin:0 0 4pt}
 h2{font-size:15pt;margin:13pt 0 5pt;border-bottom:2pt solid #111;break-after:avoid}h3{font-size:12pt;margin:12pt 0 3pt;break-after:avoid}
-.new{break-before:page;margin-top:0}p{margin:5pt 0;orphans:3;widows:3}.lead{break-after:avoid}ul,ol{margin:5pt 0;padding-left:19pt}li{margin:3pt 0;break-inside:avoid}
+.new{break-before:page;margin-top:0}p{margin:5pt 0;orphans:3;widows:3}.lead{break-after:avoid}ul,ol{margin:5pt 0;padding-left:19pt}li{margin:2pt 0;break-inside:avoid}
 table{width:100%;border-collapse:collapse;margin:6pt 0;font-size:9.4pt;line-height:1.27}.fixed{table-layout:fixed}.narrow{width:62%}thead{display:table-header-group}tr{break-inside:avoid}.keep{break-inside:avoid}
 th,td{text-align:left;padding:3.1pt 6pt;border-bottom:.6pt solid #aaa;vertical-align:top}th{border-bottom:1.2pt solid #111;font-size:9pt;vertical-align:bottom}.c{text-align:center}
 .eq{border:1.5pt solid #111;text-align:center;font-size:13pt;padding:7pt;margin:8pt 0;break-inside:avoid}
