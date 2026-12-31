@@ -1,6 +1,6 @@
 # Downtown Run Game: Rulebook
 
-Playtest draft, December 30, 2026. For 4–8 runners; best with 6.
+Playtest draft, December 31, 2026. For 4–8 runners; best with 6.
 
 You are running a marathon through downtown. Pick your Pace, play your cards and spend your Energy wisely. **The first runner to cross the Finish wins.**
 
@@ -9,7 +9,8 @@ You are running a marathon through downtown. Pick your Pace, play your cards and
 - **108 Race Cards:** 20 Training, 20 Gear, 22 Fuel, 30 Events and 16 Conditions
 - **30 Course Cards** (each game uses 13) and a **Start/Finish card**
 - **8 Forecast Cards**
-- For each runner: a runner token, a set of three Pace cards, a Will token and a way to track Energy
+- **1 Pace Card,** shared by everyone
+- For each runner: a runner token and a Pace token in the same color, a Will token and a way to track Energy
 
 **Symbols:** ⚡ Energy · → one space of movement · ▶ Steady · ▶▶ Race · ▶▶▶ Push
 
@@ -24,7 +25,7 @@ You are running a marathon through downtown. Pick your Pace, play your cards and
 
 ## Each round
 
-1. **Choose Pace.** Everyone picks a Pace card in secret, then all reveal together.
+1. **Choose Pace.** On a count of three, everyone puts their Pace token on the Pace Card at the same time, on the speed they'll run this round.
 2. **Form Packs** (from round 2 on).
 3. **Take turns** clockwise. Every runner gets one turn.
 4. **End the round.** If anyone crossed the Finish, the game is over. See [Winning](#winning).
@@ -37,7 +38,7 @@ You are running a marathon through downtown. Pick your Pace, play your cards and
 | Race ▶▶ | +3 | 1 ⚡ |
 | Push ▶▶▶ | +4 | 2 ⚡ |
 
-If a Condition stops you using your Pace, or you can't pay for it, drop to the fastest Pace you can use.
+If a Condition stops you using your Pace, or you can't pay for it, drop to the fastest Pace you can use and move your Pace token there.
 
 ### Packs
 
@@ -68,7 +69,7 @@ Training, Gear and Fuel do one job at a time: their **Effort** or their **Effect
 ### Paying Energy
 
 1. Gain any ⚡ from your slotted cards that match your Pace or the mile you're starting on.
-2. Add up your **Pace cost**, including any extra from Conditions. Take off 1 if you're in a Pack, and any "No -⚡" that matches your Pace. This can't go below 0.
+2. Add up your **Pace cost**, including any extra from Conditions. Take off 1 if you're in a Pack, and 1 for any "Keep ⚡" that matches your Pace. This can't go below 0.
 3. Add the **bolts** on the cards you're playing for Effort, including an Event.
 4. **Subtract the bolts on your slotted cards.** This can't go below 0, so slotted bolts save Energy but never give you any.
 5. Pay the total.
@@ -122,7 +123,7 @@ While a card is slotted:
 
 **Attaching Gear:** some Gear can treat a Condition you already have. Attach it to that Condition instead of slotting it. One Gear card per Condition, and it stays there until the Condition is discarded.
 
-**Reading a card:** a semicolon means "and", and "; or" means choose one. "Prevent Blister; or Treat Blister -2" means slot it to stop Blisters, or attach it to lower one by 2.
+**Reading a card:** a semicolon or comma means "and". A slash between names means either one. A number after a Condition's name lowers its Severity. "Blister: Prevent/-2" means slot it to stop Blisters, or attach it to lower one by 2. "Keep ⚡" means don't pay 1 Energy you would have lost. It never gives you Energy.
 
 ## Fuel
 
@@ -136,17 +137,17 @@ A Condition's **Severity slows you down every turn** until you treat it. Many al
 - **Treat:** lower its Severity with Fuel, attached Gear or Training. "Remedy" lowers it to 0.
 - **At 0 Severity,** a Condition no longer slows you and its Effect stops. If it can heal, discard it and any Gear attached to it.
 - **Permanent Conditions stay for the whole race,** even at 0 Severity, and so does Gear attached to them. These are Blister, Hot Spot, Tight Calf, Dead Legs, Sore Feet, Twisted Ankle and Gashed Knee. They still count toward your limit of three.
-- **Training that lowers a Condition** ("Treat Dead Legs -2") works on one you have when you slot it. While it stays slotted, it also lowers any new one you draw.
+- **Training that lowers a Condition** ("Dead Legs -2") works on one you have when you slot it. While it stays slotted, it also lowers any new one you draw.
 - **Three at most:** if you draw a fourth, discard the one with the lowest Severity. If the new one is tied for lowest, discard the new one.
 
 | Condition | Severity | Effect | Prevented by | Treated by |
 |---|---|---|---|---|
 | Twisted Ankle | 3 | No ▶▶ or ▶▶▶ | Trail Shoes, Elastic Wrap | Elastic Wrap −2, Aid |
-| Heat Exhaustion | 3 | No ▶▶ or ▶▶▶ | Singlet, All-Weather Cap | Water Bottle −2, Aid |
+| Overheated | 3 | No ▶▶ or ▶▶▶ | Singlet, All-Weather Cap | Water Bottle −2, Aid |
 | Cramp (2 cards) | 2 | No ▶▶▶ | Compression Sleeves | Salt Tabs, Strength Training −1 |
 | Dead Legs | 2 | ▶▶ and ▶▶▶ cost 1 more ⚡ | Cushion Trainers | Energy Chews −2, Long Run −2, Base Miles −1 |
 | Dehydrated | 2 | ▶, ▶▶ and ▶▶▶ cost 1 more ⚡ | Hydration Belt | Electrolytes, Water |
-| Cold Chills | 2 | ▶▶ and ▶▶▶ cost 1 more ⚡ | Tech Shirt, Weather Shell | Weather Shell −2, Aid |
+| Chills | 2 | ▶▶ and ▶▶▶ cost 1 more ⚡ | Tech Shirt, Weather Shell | Weather Shell −2, Aid |
 | Nausea | 2 | No Fuel Effects, except to remedy Nausea | Long Run | Orange Slice, Aid |
 | Sore Feet | 2 | Concrete: +2 Difficulty | Support Insoles | Support Insoles −2, Form Drills −1 |
 | Gashed Knee | 2 | Trail or any Descent: +2 Difficulty | Glare Shades, Elastic Wrap | Elastic Wrap −2, Aid |
@@ -160,6 +161,8 @@ A Condition's **Severity slows you down every turn** until you treat it. Many al
 When you play an Event, you get its Effort and its Effect happens too. The Effect happens after you pay and before you move, unless noted here. **"Runner"** means another runner you choose. **"Everyone"** includes you. If there's no runner you can choose, that part of the Effect does nothing, and you still get the Effort.
 
 The 30 Events are 13 good, 13 bad and 4 rival cards. Good Events have low Effort. Bad ones hurt but have high Effort. Rival cards hit another runner and cost you something too. If you can't choose a runner for a rival card, you don't pay its cost.
+
+**Timing:** spaces that another runner or everyone gains or loses count next round, and so do Hot Spell and Cold Snap. Everything else happens now.
 
 | Event | How it works |
 |---|---|
@@ -187,7 +190,7 @@ Markers sit at the **end** of the mile. They take effect when you reach or pass 
 | Marker | Miles | What happens |
 |---|---|---|
 | **Water** | 4, 8, 12, 16, 20, 24 | Discard Dehydrated. Hydration Belt gives 1 ⚡. Bad weather costs 1 ⚡. |
-| **Aid** | 8, 16, 24 | Discard Nausea, Cold Chills and Heat Exhaustion. Lower Gashed Knee and Twisted Ankle to 0 Severity for good. |
+| **Aid** | 8, 16, 24 | Discard Nausea, Chills and Overheated. Lower Gashed Knee and Twisted Ankle to 0 Severity for good. |
 | **Gut Check** | 10, 18, 23 | Stop and check whether you can go on. |
 
 ### Weather
@@ -197,11 +200,11 @@ In bad weather, lose 1 ⚡ at each Water marker unless you're protected.
 | Forecast | Weather | Also |
 |---|---|---|
 | Perfect Day; Cool & Clear | None | |
-| Warm & Sunny | Sun | New Heat Exhaustion: +1 Severity |
-| Hot & Humid | Heat | New Heat Exhaustion or Dehydrated: +1 Severity |
+| Warm & Sunny | Sun | New Overheated: +1 Severity |
+| Hot & Humid | Heat | New Overheated or Dehydrated: +1 Severity |
 | Late-Day Heat | Heat, from mile 13 on | |
-| Cold & Rainy | Rain | New Cold Chills: +1 Severity |
-| Frigid Start | Cold, through mile 12 | New Cold Chills: +1 Severity |
+| Cold & Rainy | Rain | New Chills: +1 Severity |
+| Frigid Start | Cold, through mile 12 | New Chills: +1 Severity |
 | Blustery | Wind | |
 
 | Weather | Protection |
@@ -209,7 +212,7 @@ In bad weather, lose 1 ⚡ at each Water marker unless you're protected.
 | Sun | Glare Shades |
 | Heat | Singlet, All-Weather Cap, Tech Shirt |
 | Rain | All-Weather Cap, Weather Shell |
-| Cold | Tech Shirt, Weather Shell |
+| Cold | Tech Shirt |
 | Wind | Weather Shell, or being in a Pack |
 
 ### Gut Checks

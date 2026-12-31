@@ -8,7 +8,7 @@
     "category": "Endurance",
     "effort": 7,
     "energy": null,
-    "effect_text": "▶▶: No -⚡; Prevent Nausea; Treat Dead Legs -2",
+    "effect_text": "▶▶: Keep ⚡; Prevent Nausea; Dead Legs -2",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -41,6 +41,7 @@
     ],
     "movement_energy_icon": "⚡⚡",
     "bolts": 2,
+    "printed_title": "Long Run",
     "card_number": "TR-001"
   },
   {
@@ -52,7 +53,7 @@
     "category": "Endurance",
     "effort": 7,
     "energy": null,
-    "effect_text": "▶▶: No -⚡; Prevent Nausea; Treat Dead Legs -2",
+    "effect_text": "▶▶: Keep ⚡; Prevent Nausea; Dead Legs -2",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -85,6 +86,7 @@
     ],
     "movement_energy_icon": "⚡⚡",
     "bolts": 2,
+    "printed_title": "Long Run",
     "card_number": "TR-002"
   },
   {
@@ -96,7 +98,7 @@
     "category": "Endurance",
     "effort": 6,
     "energy": null,
-    "effect_text": "▶: +⚡; Treat Dead Legs or Tight Calf -1",
+    "effect_text": "▶: +⚡; Dead Legs/Tight Calf -1",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -128,6 +130,7 @@
     ],
     "movement_energy_icon": "⚡",
     "bolts": 1,
+    "printed_title": "Base Miles",
     "card_number": "TR-003"
   },
   {
@@ -158,6 +161,7 @@
     ],
     "movement_energy_icon": "⚡⚡",
     "bolts": 2,
+    "printed_title": "Negative Split",
     "card_number": "TR-004"
   },
   {
@@ -188,6 +192,7 @@
     ],
     "movement_energy_icon": "⚡",
     "bolts": 1,
+    "printed_title": "Tempo Run",
     "card_number": "TR-005"
   },
   {
@@ -218,6 +223,7 @@
     ],
     "movement_energy_icon": "⚡",
     "bolts": 1,
+    "printed_title": "Tempo Run",
     "card_number": "TR-006"
   },
   {
@@ -248,6 +254,7 @@
     ],
     "movement_energy_icon": "⚡⚡",
     "bolts": 2,
+    "printed_title": "Intervals",
     "card_number": "TR-007"
   },
   {
@@ -278,6 +285,7 @@
     ],
     "movement_energy_icon": "⚡⚡",
     "bolts": 2,
+    "printed_title": "Intervals",
     "card_number": "TR-008"
   },
   {
@@ -313,6 +321,7 @@
     ],
     "movement_energy_icon": "⚡⚡",
     "bolts": 2,
+    "printed_title": "Hill Repeats",
     "card_number": "TR-009"
   },
   {
@@ -348,6 +357,7 @@
     ],
     "movement_energy_icon": "⚡⚡",
     "bolts": 2,
+    "printed_title": "Hill Repeats",
     "card_number": "TR-010"
   },
   {
@@ -359,7 +369,7 @@
     "category": "Strength",
     "effort": 5,
     "energy": null,
-    "effect_text": "Gut Check: Effort +1; Treat Cramp or Tight Calf -1",
+    "effect_text": "Gut Check: +1; Cramp/Tight Calf -1",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -390,6 +400,7 @@
     ],
     "movement_energy_icon": "⚡",
     "bolts": 1,
+    "printed_title": "Strength Training",
     "card_number": "TR-011"
   },
   {
@@ -401,7 +412,7 @@
     "category": "Strength",
     "effort": 5,
     "energy": null,
-    "effect_text": "Gut Check: Effort +1; Treat Cramp or Tight Calf -1",
+    "effect_text": "Gut Check: +1; Cramp/Tight Calf -1",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -432,6 +443,7 @@
     ],
     "movement_energy_icon": "⚡",
     "bolts": 1,
+    "printed_title": "Strength Training",
     "card_number": "TR-012"
   },
   {
@@ -443,7 +455,7 @@
     "category": "Technique",
     "effort": 6,
     "energy": null,
-    "effect_text": "▶: No -⚡; Prevent Side Stitch; Treat Side Stitch -2",
+    "effect_text": "▶: Keep ⚡; Side Stitch: Prevent, -2",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -476,6 +488,7 @@
     ],
     "movement_energy_icon": "⚡⚡",
     "bolts": 2,
+    "printed_title": "Pace Practice",
     "card_number": "TR-013"
   },
   {
@@ -487,7 +500,7 @@
     "category": "Technique",
     "effort": 6,
     "energy": null,
-    "effect_text": "▶: No -⚡; Prevent Side Stitch; Treat Side Stitch -2",
+    "effect_text": "▶: Keep ⚡; Side Stitch: Prevent, -2",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -520,6 +533,7 @@
     ],
     "movement_energy_icon": "⚡⚡",
     "bolts": 2,
+    "printed_title": "Pace Practice",
     "card_number": "TR-014"
   },
   {
@@ -553,6 +567,7 @@
     ],
     "movement_energy_icon": "⚡⚡",
     "bolts": 2,
+    "printed_title": "Trail Runs",
     "card_number": "TR-015"
   },
   {
@@ -586,6 +601,7 @@
     ],
     "movement_energy_icon": "⚡⚡",
     "bolts": 2,
+    "printed_title": "Trail Runs",
     "card_number": "TR-016"
   },
   {
@@ -597,7 +613,7 @@
     "category": "Technique",
     "effort": 4,
     "energy": null,
-    "effect_text": "Flat: +⚡; Treat Hot Spot or Sore Feet -1",
+    "effect_text": "Flat: +⚡; Hot Spot/Sore Feet -1",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -629,6 +645,7 @@
     ],
     "movement_energy_icon": "⚡",
     "bolts": 1,
+    "printed_title": "Form Drills",
     "card_number": "TR-017"
   },
   {
@@ -640,7 +657,7 @@
     "category": "Technique",
     "effort": 4,
     "energy": null,
-    "effect_text": "Descent: Difficulty -2; Steep Descent: Difficulty -1; Any Descent: +⚡",
+    "effect_text": "Descent: Difficulty -2, +⚡; Steep Descent: Difficulty -1, +⚡",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -672,6 +689,7 @@
     ],
     "movement_energy_icon": "⚡⚡",
     "bolts": 2,
+    "printed_title": "Downhill Practice",
     "card_number": "TR-018"
   },
   {
@@ -683,7 +701,7 @@
     "category": "Mental",
     "effort": 9,
     "energy": null,
-    "effect_text": "Gut Check: Effort +3",
+    "effect_text": "Gut Check: +3",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -701,6 +719,7 @@
     ],
     "movement_energy_icon": "⚡⚡",
     "bolts": 2,
+    "printed_title": "Mental Toughness",
     "card_number": "TR-019"
   },
   {
@@ -712,7 +731,7 @@
     "category": "Mental",
     "effort": 9,
     "energy": null,
-    "effect_text": "Gut Check: Effort +3",
+    "effect_text": "Gut Check: +3",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -730,6 +749,7 @@
     ],
     "movement_energy_icon": "⚡⚡",
     "bolts": 2,
+    "printed_title": "Mental Toughness",
     "card_number": "TR-020"
   },
   {
@@ -761,6 +781,7 @@
     "movement_energy_icon": "⚡⚡",
     "is_footwear": true,
     "bolts": 2,
+    "printed_title": "Road Trainers",
     "card_number": "GE-001"
   },
   {
@@ -792,6 +813,7 @@
     "movement_energy_icon": "⚡⚡",
     "is_footwear": true,
     "bolts": 2,
+    "printed_title": "Road Trainers",
     "card_number": "GE-002"
   },
   {
@@ -803,7 +825,7 @@
     "category": "Apparel",
     "effort": 6,
     "energy": null,
-    "effect_text": "Prevent Blister; or Treat Blister -2",
+    "effect_text": "Blister: Prevent/-2",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -827,6 +849,7 @@
     "movement_energy_icon": "⚡⚡",
     "is_footwear": false,
     "bolts": 2,
+    "printed_title": "Running Socks",
     "card_number": "GE-003"
   },
   {
@@ -862,6 +885,7 @@
     "movement_energy_icon": "⚡",
     "is_footwear": true,
     "bolts": 1,
+    "printed_title": "Cushion Trainers",
     "card_number": "GE-004"
   },
   {
@@ -900,6 +924,7 @@
     "movement_energy_icon": "⚡⚡",
     "is_footwear": true,
     "bolts": 2,
+    "printed_title": "Trail Shoes",
     "card_number": "GE-005"
   },
   {
@@ -911,7 +936,7 @@
     "category": "Apparel",
     "effort": 6,
     "energy": null,
-    "effect_text": "Heat/Rain: No -⚡; Prevent Heat Exhaustion",
+    "effect_text": "Heat/Rain: Keep ⚡; Prevent Overheated",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -937,6 +962,7 @@
     "movement_energy_icon": "⚡⚡",
     "is_footwear": false,
     "bolts": 2,
+    "printed_title": "All-Weather Cap",
     "card_number": "GE-006"
   },
   {
@@ -972,6 +998,7 @@
     "movement_energy_icon": "⚡",
     "is_footwear": true,
     "bolts": 1,
+    "printed_title": "Tempo Trainers",
     "card_number": "GE-007"
   },
   {
@@ -983,7 +1010,7 @@
     "category": "Apparel",
     "effort": 6,
     "energy": null,
-    "effect_text": "Heat/Cold: No -⚡; Prevent Cold Chills",
+    "effect_text": "Heat/Cold: Keep ⚡; Prevent Chills",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -1009,6 +1036,7 @@
     "movement_energy_icon": "⚡⚡",
     "is_footwear": false,
     "bolts": 2,
+    "printed_title": "Tech Shirt",
     "card_number": "GE-008"
   },
   {
@@ -1040,6 +1068,7 @@
     "movement_energy_icon": "⚡",
     "is_footwear": false,
     "bolts": 1,
+    "printed_title": "Split Shorts",
     "card_number": "GE-009"
   },
   {
@@ -1051,7 +1080,7 @@
     "category": "Accessory",
     "effort": 4,
     "energy": null,
-    "effect_text": "Sun: No -⚡; Prevent Gashed Knee",
+    "effect_text": "Sun: Keep ⚡; Prevent Gashed Knee",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -1076,6 +1105,7 @@
     "movement_energy_icon": "⚡",
     "is_footwear": false,
     "bolts": 1,
+    "printed_title": "Glare Shades",
     "card_number": "GE-010"
   },
   {
@@ -1111,6 +1141,7 @@
     "movement_energy_icon": "⚡",
     "is_footwear": true,
     "bolts": 1,
+    "printed_title": "Carbon Racers",
     "card_number": "GE-011"
   },
   {
@@ -1147,6 +1178,7 @@
     "movement_energy_icon": "⚡",
     "is_footwear": false,
     "bolts": 1,
+    "printed_title": "Hydration Belt",
     "card_number": "GE-012"
   },
   {
@@ -1158,7 +1190,7 @@
     "category": "Accessory",
     "effort": 6,
     "energy": null,
-    "effect_text": "Cold/Rain/Wind: No -⚡; Prevent Cold Chills; or Treat Cold Chills -2",
+    "effect_text": "Rain/Wind: Keep ⚡; Chills: Prevent/-2",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -1172,7 +1204,6 @@
       {
         "type": "weather_protection",
         "weather": [
-          "Cold",
           "Rain",
           "Wind"
         ]
@@ -1190,6 +1221,7 @@
     "movement_energy_icon": "⚡⚡",
     "is_footwear": false,
     "bolts": 2,
+    "printed_title": "Weather Shell",
     "card_number": "GE-013"
   },
   {
@@ -1201,7 +1233,7 @@
     "category": "Support",
     "effort": 6,
     "energy": null,
-    "effect_text": "Prevent Hot Spot; or Treat Hot Spot -2",
+    "effect_text": "Hot Spot: Prevent/-2",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -1225,6 +1257,7 @@
     "movement_energy_icon": "⚡⚡",
     "is_footwear": false,
     "bolts": 2,
+    "printed_title": "Anti-Chafe",
     "card_number": "GE-014"
   },
   {
@@ -1236,7 +1269,7 @@
     "category": "Support",
     "effort": 6,
     "energy": null,
-    "effect_text": "Heat: No -⚡; Prevent Heat Exhaustion",
+    "effect_text": "Heat: Keep ⚡; Prevent Overheated",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -1261,6 +1294,7 @@
     "movement_energy_icon": "⚡⚡",
     "is_footwear": false,
     "bolts": 2,
+    "printed_title": "Singlet",
     "card_number": "GE-015"
   },
   {
@@ -1292,6 +1326,7 @@
     "movement_energy_icon": "⚡⚡",
     "is_footwear": false,
     "bolts": 2,
+    "printed_title": "Pace Watch",
     "card_number": "GE-016"
   },
   {
@@ -1303,7 +1338,7 @@
     "category": "Technology",
     "effort": 5,
     "energy": null,
-    "effect_text": "Prevent Twisted Ankle and Gashed Knee; or Treat either one -2",
+    "effect_text": "Twisted Ankle/Gashed Knee: Prevent/-2",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -1336,6 +1371,7 @@
     "movement_energy_icon": "⚡⚡",
     "is_footwear": false,
     "bolts": 2,
+    "printed_title": "Elastic Wrap",
     "card_number": "GE-017"
   },
   {
@@ -1347,7 +1383,7 @@
     "category": "Technology",
     "effort": 6,
     "energy": null,
-    "effect_text": "Gut Check: Effort +2",
+    "effect_text": "Gut Check: +2",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -1366,6 +1402,7 @@
     "movement_energy_icon": "⚡",
     "is_footwear": false,
     "bolts": 1,
+    "printed_title": "Pace Band",
     "card_number": "GE-018"
   },
   {
@@ -1377,7 +1414,7 @@
     "category": "Support",
     "effort": 5,
     "energy": null,
-    "effect_text": "Prevent Cramp and Tight Calf; or Treat Tight Calf -2",
+    "effect_text": "Prevent Cramp; Tight Calf: Prevent/-2",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -1405,6 +1442,7 @@
     "movement_energy_icon": "⚡⚡",
     "is_footwear": false,
     "bolts": 2,
+    "printed_title": "Compression Sleeves",
     "card_number": "GE-019"
   },
   {
@@ -1416,7 +1454,7 @@
     "category": "Support",
     "effort": 6,
     "energy": null,
-    "effect_text": "Concrete: +⚡; Prevent Sore Feet; or Treat Sore Feet -2",
+    "effect_text": "Concrete: +⚡; Sore Feet: Prevent/-2",
     "effect_type": "INSTALLED_EFFECT",
     "effect_value": null,
     "effect_target": null,
@@ -1445,6 +1483,7 @@
     "movement_energy_icon": "⚡⚡",
     "is_footwear": false,
     "bolts": 2,
+    "printed_title": "Support Insoles",
     "card_number": "GE-020"
   },
   {
@@ -1475,6 +1514,7 @@
     ],
     "movement_energy_icon": "⚡",
     "bolts": 1,
+    "printed_title": "Energy Gel",
     "card_number": "FU-001"
   },
   {
@@ -1505,6 +1545,7 @@
     ],
     "movement_energy_icon": "",
     "bolts": 0,
+    "printed_title": "Energy Gel",
     "card_number": "FU-002"
   },
   {
@@ -1535,6 +1576,7 @@
     ],
     "movement_energy_icon": "⚡",
     "bolts": 1,
+    "printed_title": "Energy Gel",
     "card_number": "FU-003"
   },
   {
@@ -1546,7 +1588,7 @@
     "category": "",
     "effort": 4,
     "energy": 2,
-    "effect_text": "+⚡⚡; or Treat Dead Legs -2",
+    "effect_text": "+⚡⚡ or Dead Legs -2",
     "effect_type": "FUEL_CHOICE",
     "effect_value": null,
     "effect_target": null,
@@ -1571,6 +1613,7 @@
     ],
     "movement_energy_icon": "⚡",
     "bolts": 1,
+    "printed_title": "Energy Chews",
     "card_number": "FU-004"
   },
   {
@@ -1582,7 +1625,7 @@
     "category": "",
     "effort": 6,
     "energy": 2,
-    "effect_text": "+⚡⚡; or Treat Dead Legs -2",
+    "effect_text": "+⚡⚡ or Dead Legs -2",
     "effect_type": "FUEL_CHOICE",
     "effect_value": null,
     "effect_target": null,
@@ -1607,6 +1650,7 @@
     ],
     "movement_energy_icon": "⚡⚡",
     "bolts": 2,
+    "printed_title": "Energy Chews",
     "card_number": "FU-005"
   },
   {
@@ -1618,7 +1662,7 @@
     "category": "",
     "effort": 3,
     "energy": 2,
-    "effect_text": "+⚡⚡; or Treat Tight Calf -2",
+    "effect_text": "+⚡⚡ or Tight Calf -2",
     "effect_type": "FUEL_CHOICE",
     "effect_value": null,
     "effect_target": null,
@@ -1644,6 +1688,7 @@
     ],
     "movement_energy_icon": "⚡",
     "bolts": 1,
+    "printed_title": "Banana",
     "card_number": "FU-006"
   },
   {
@@ -1655,7 +1700,7 @@
     "category": "",
     "effort": 5,
     "energy": 2,
-    "effect_text": "+⚡⚡; or Treat Tight Calf -2",
+    "effect_text": "+⚡⚡ or Tight Calf -2",
     "effect_type": "FUEL_CHOICE",
     "effect_value": null,
     "effect_target": null,
@@ -1681,6 +1726,7 @@
     ],
     "movement_energy_icon": "⚡⚡",
     "bolts": 2,
+    "printed_title": "Banana",
     "card_number": "FU-007"
   },
   {
@@ -1711,6 +1757,7 @@
     ],
     "movement_energy_icon": "⚡⚡",
     "bolts": 2,
+    "printed_title": "Snack Bar",
     "card_number": "FU-008"
   },
   {
@@ -1741,6 +1788,7 @@
     ],
     "movement_energy_icon": "⚡⚡⚡",
     "bolts": 3,
+    "printed_title": "Snack Bar",
     "card_number": "FU-009"
   },
   {
@@ -1752,7 +1800,7 @@
     "category": "",
     "effort": 2,
     "energy": 2,
-    "effect_text": "+⚡⚡; or Treat Heat Exhaustion -2",
+    "effect_text": "+⚡⚡ or Overheated -2",
     "effect_type": "FUEL_CHOICE",
     "effect_value": null,
     "effect_target": null,
@@ -1778,6 +1826,7 @@
     ],
     "movement_energy_icon": "",
     "bolts": 0,
+    "printed_title": "Water Bottle",
     "card_number": "FU-010"
   },
   {
@@ -1789,7 +1838,7 @@
     "category": "",
     "effort": 4,
     "energy": 2,
-    "effect_text": "+⚡⚡; or Treat Heat Exhaustion -2",
+    "effect_text": "+⚡⚡ or Overheated -2",
     "effect_type": "FUEL_CHOICE",
     "effect_value": null,
     "effect_target": null,
@@ -1815,6 +1864,7 @@
     ],
     "movement_energy_icon": "⚡",
     "bolts": 1,
+    "printed_title": "Water Bottle",
     "card_number": "FU-011"
   },
   {
@@ -1826,7 +1876,7 @@
     "category": "",
     "effort": 6,
     "energy": 2,
-    "effect_text": "+⚡⚡; or Treat Heat Exhaustion -2",
+    "effect_text": "+⚡⚡ or Overheated -2",
     "effect_type": "FUEL_CHOICE",
     "effect_value": null,
     "effect_target": null,
@@ -1852,6 +1902,7 @@
     ],
     "movement_energy_icon": "",
     "bolts": 0,
+    "printed_title": "Water Bottle",
     "card_number": "FU-012"
   },
   {
@@ -1863,7 +1914,7 @@
     "category": "",
     "effort": 3,
     "energy": 2,
-    "effect_text": "+⚡⚡; or Remedy Side Stitch",
+    "effect_text": "+⚡⚡ or Remedy Side Stitch",
     "effect_type": "FUEL_CHOICE",
     "effect_value": null,
     "effect_target": null,
@@ -1887,6 +1938,7 @@
     ],
     "movement_energy_icon": "",
     "bolts": 0,
+    "printed_title": "Sports Drink",
     "card_number": "FU-013"
   },
   {
@@ -1898,7 +1950,7 @@
     "category": "",
     "effort": 5,
     "energy": 2,
-    "effect_text": "+⚡⚡; or Remedy Side Stitch",
+    "effect_text": "+⚡⚡ or Remedy Side Stitch",
     "effect_type": "FUEL_CHOICE",
     "effect_value": null,
     "effect_target": null,
@@ -1922,6 +1974,7 @@
     ],
     "movement_energy_icon": "⚡",
     "bolts": 1,
+    "printed_title": "Sports Drink",
     "card_number": "FU-014"
   },
   {
@@ -1933,7 +1986,7 @@
     "category": "",
     "effort": 7,
     "energy": 2,
-    "effect_text": "+⚡⚡; or Remedy Side Stitch",
+    "effect_text": "+⚡⚡ or Remedy Side Stitch",
     "effect_type": "FUEL_CHOICE",
     "effect_value": null,
     "effect_target": null,
@@ -1957,6 +2010,7 @@
     ],
     "movement_energy_icon": "⚡",
     "bolts": 1,
+    "printed_title": "Sports Drink",
     "card_number": "FU-015"
   },
   {
@@ -1968,7 +2022,7 @@
     "category": "",
     "effort": 4,
     "energy": 2,
-    "effect_text": "+⚡⚡; or Remedy Dehydrated",
+    "effect_text": "+⚡⚡ or Remedy Dehydrated",
     "effect_type": "FUEL_CHOICE",
     "effect_value": null,
     "effect_target": null,
@@ -1993,6 +2047,7 @@
     ],
     "movement_energy_icon": "",
     "bolts": 0,
+    "printed_title": "Electrolytes",
     "card_number": "FU-016"
   },
   {
@@ -2004,7 +2059,7 @@
     "category": "",
     "effort": 6,
     "energy": 2,
-    "effect_text": "+⚡⚡; or Remedy Dehydrated",
+    "effect_text": "+⚡⚡ or Remedy Dehydrated",
     "effect_type": "FUEL_CHOICE",
     "effect_value": null,
     "effect_target": null,
@@ -2029,6 +2084,7 @@
     ],
     "movement_energy_icon": "⚡",
     "bolts": 1,
+    "printed_title": "Electrolytes",
     "card_number": "FU-017"
   },
   {
@@ -2040,7 +2096,7 @@
     "category": "",
     "effort": 8,
     "energy": 2,
-    "effect_text": "+⚡⚡; or Remedy Dehydrated",
+    "effect_text": "+⚡⚡ or Remedy Dehydrated",
     "effect_type": "FUEL_CHOICE",
     "effect_value": null,
     "effect_target": null,
@@ -2065,6 +2121,7 @@
     ],
     "movement_energy_icon": "⚡",
     "bolts": 1,
+    "printed_title": "Electrolytes",
     "card_number": "FU-018"
   },
   {
@@ -2076,7 +2133,7 @@
     "category": "",
     "effort": 5,
     "energy": 2,
-    "effect_text": "+⚡⚡; or Remedy Cramp",
+    "effect_text": "+⚡⚡ or Remedy Cramp",
     "effect_type": "FUEL_CHOICE",
     "effect_value": null,
     "effect_target": null,
@@ -2101,6 +2158,7 @@
     ],
     "movement_energy_icon": "",
     "bolts": 0,
+    "printed_title": "Salt Tabs",
     "card_number": "FU-019"
   },
   {
@@ -2112,7 +2170,7 @@
     "category": "",
     "effort": 7,
     "energy": 2,
-    "effect_text": "+⚡⚡; or Remedy Cramp",
+    "effect_text": "+⚡⚡ or Remedy Cramp",
     "effect_type": "FUEL_CHOICE",
     "effect_value": null,
     "effect_target": null,
@@ -2137,6 +2195,7 @@
     ],
     "movement_energy_icon": "⚡",
     "bolts": 1,
+    "printed_title": "Salt Tabs",
     "card_number": "FU-020"
   },
   {
@@ -2148,7 +2207,7 @@
     "category": "",
     "effort": 3,
     "energy": 2,
-    "effect_text": "+⚡⚡; or Remedy Nausea",
+    "effect_text": "+⚡⚡ or Remedy Nausea",
     "effect_type": "FUEL_CHOICE",
     "effect_value": null,
     "effect_target": null,
@@ -2172,6 +2231,7 @@
     ],
     "movement_energy_icon": "⚡",
     "bolts": 1,
+    "printed_title": "Orange Slice",
     "card_number": "FU-021"
   },
   {
@@ -2202,6 +2262,7 @@
     ],
     "movement_energy_icon": "⚡⚡⚡",
     "bolts": 3,
+    "printed_title": "Gummy Bears",
     "card_number": "FU-022"
   },
   {
@@ -2213,7 +2274,7 @@
     "category": "",
     "effort": 4,
     "energy": null,
-    "effect_text": "-⚡; Runner -→→→ next round",
+    "effect_text": "-⚡; Runner: -→→→",
     "effect_type": "OTHER_DIRECT",
     "effect_value": null,
     "effect_target": "OTHER",
@@ -2238,6 +2299,7 @@
     "self_cost": {
       "self_energy": -1
     },
+    "printed_title": "Headwind",
     "card_number": "EV-001"
   },
   {
@@ -2268,6 +2330,7 @@
     "event_balance": "bad",
     "replaces": "EV-002",
     "bolts": 1,
+    "printed_title": "Crosswind",
     "card_number": "EV-002"
   },
   {
@@ -2301,6 +2364,7 @@
     "movement_energy_icon": "",
     "bolts": 0,
     "event_balance": "good",
+    "printed_title": "Tailwind",
     "card_number": "EV-003"
   },
   {
@@ -2331,6 +2395,7 @@
     "event_balance": "bad",
     "replaces": "EV-004",
     "bolts": 1,
+    "printed_title": "Dropped Gel",
     "card_number": "EV-004"
   },
   {
@@ -2342,7 +2407,7 @@
     "category": "",
     "effort": 6,
     "energy": null,
-    "effect_text": "Your next mile: Difficulty +1 (4 rounds)",
+    "effect_text": "Next mile: Difficulty +1 (4 rounds)",
     "effect_type": "COURSE_DIFFICULTY",
     "effect_value": 1,
     "effect_target": "COURSE",
@@ -2364,6 +2429,7 @@
     "movement_energy_icon": "⚡",
     "bolts": 1,
     "event_balance": "bad",
+    "printed_title": "Sudden Rain",
     "card_number": "EV-005"
   },
   {
@@ -2375,7 +2441,7 @@
     "category": "",
     "effort": 6,
     "energy": null,
-    "effect_text": "Heat: Everyone -⚡ next round",
+    "effect_text": "Heat: Everyone -⚡",
     "effect_type": "SELF_WEATHER_ENERGY_LOSS",
     "effect_value": 1,
     "effect_target": "SELF",
@@ -2400,6 +2466,7 @@
     "bolts": 1,
     "everyone": true,
     "event_balance": "bad",
+    "printed_title": "Hot Spell",
     "card_number": "EV-006"
   },
   {
@@ -2433,6 +2500,7 @@
     "movement_energy_icon": "",
     "bolts": 0,
     "event_balance": "good",
+    "printed_title": "Cool Breeze",
     "card_number": "EV-007"
   },
   {
@@ -2466,6 +2534,7 @@
     "movement_energy_icon": "",
     "bolts": 0,
     "event_balance": "good",
+    "printed_title": "Sun Break",
     "card_number": "EV-008"
   },
   {
@@ -2477,7 +2546,7 @@
     "category": "",
     "effort": 6,
     "energy": null,
-    "effect_text": "Everyone -→ next round",
+    "effect_text": "Everyone -→",
     "effect_type": "SELF_DIRECT_LOSS",
     "effect_value": null,
     "effect_target": "SELF",
@@ -2500,6 +2569,7 @@
     "bolts": 1,
     "everyone": true,
     "event_balance": "bad",
+    "printed_title": "Congestion",
     "card_number": "EV-009"
   },
   {
@@ -2511,7 +2581,7 @@
     "category": "",
     "effort": 6,
     "energy": null,
-    "effect_text": "Cold: Everyone -⚡ next round",
+    "effect_text": "Cold: Everyone -⚡",
     "effect_type": "SELF_WEATHER_ENERGY_LOSS",
     "effect_value": null,
     "effect_target": "SELF",
@@ -2536,6 +2606,7 @@
     "bolts": 1,
     "everyone": true,
     "event_balance": "bad",
+    "printed_title": "Cold Snap",
     "card_number": "EV-010"
   },
   {
@@ -2547,7 +2618,7 @@
     "category": "",
     "effort": 4,
     "energy": null,
-    "effect_text": "-⚡; Runner chooses -⚡⚡ or -→→→ next round",
+    "effect_text": "-⚡; Runner: -⚡⚡ or -→→→",
     "effect_type": "OTHER_CHOICE",
     "effect_value": null,
     "effect_target": "OTHER",
@@ -2580,6 +2651,7 @@
     "self_cost": {
       "self_energy": -1
     },
+    "printed_title": "Potholes",
     "card_number": "EV-011"
   },
   {
@@ -2591,7 +2663,7 @@
     "category": "",
     "effort": 5,
     "energy": null,
-    "effect_text": "Choose -→ or -⚡",
+    "effect_text": "-→ or -⚡",
     "effect_type": "generic",
     "effect_value": null,
     "effect_target": "SELF",
@@ -2610,6 +2682,7 @@
     "event_balance": "bad",
     "replaces": "EV-012",
     "bolts": 1,
+    "printed_title": "Uneven Pavement",
     "card_number": "EV-012"
   },
   {
@@ -2643,6 +2716,7 @@
     "movement_energy_icon": "",
     "bolts": 0,
     "event_balance": "good",
+    "printed_title": "Clear Road",
     "card_number": "EV-013"
   },
   {
@@ -2676,6 +2750,7 @@
     "movement_energy_icon": "",
     "bolts": 0,
     "event_balance": "good",
+    "printed_title": "Good Line",
     "card_number": "EV-014"
   },
   {
@@ -2687,7 +2762,7 @@
     "category": "",
     "effort": 2,
     "energy": null,
-    "effect_text": "+⚡; Runner +⚡",
+    "effect_text": "+⚡; Runner: +⚡",
     "effect_type": "ENERGY_TO_SELF_AND_OTHER",
     "effect_value": null,
     "effect_target": "OTHER",
@@ -2715,6 +2790,7 @@
     "movement_energy_icon": "",
     "bolts": 0,
     "event_balance": "good",
+    "printed_title": "Crowd Support",
     "card_number": "EV-015"
   },
   {
@@ -2745,6 +2821,7 @@
     "event_balance": "bad",
     "replaces": "EV-016",
     "bolts": 1,
+    "printed_title": "Crowd Surge",
     "card_number": "EV-016"
   },
   {
@@ -2775,6 +2852,7 @@
     "event_balance": "bad",
     "replaces": "EV-017",
     "bolts": 2,
+    "printed_title": "Shoe Malfunction",
     "card_number": "EV-017"
   },
   {
@@ -2786,7 +2864,7 @@
     "category": "",
     "effort": 3,
     "energy": null,
-    "effect_text": "+⚡; Runner +⚡",
+    "effect_text": "+⚡; Runner: +⚡",
     "effect_type": "ENERGY_TO_SELF_AND_OTHER",
     "effect_value": 1,
     "effect_target": "OTHER",
@@ -2815,6 +2893,7 @@
     "movement_energy_icon": "",
     "bolts": 0,
     "event_balance": "good",
+    "printed_title": "High Five",
     "card_number": "EV-018"
   },
   {
@@ -2826,7 +2905,7 @@
     "category": "",
     "effort": 2,
     "energy": null,
-    "effect_text": "+→; Runner +→ next round",
+    "effect_text": "+→; Runner: +→",
     "effect_type": "DIRECT_TO_SELF_AND_OTHER",
     "effect_value": null,
     "effect_target": "OTHER",
@@ -2854,6 +2933,7 @@
     "movement_energy_icon": "",
     "bolts": 0,
     "event_balance": "good",
+    "printed_title": "Friendly Rival",
     "card_number": "EV-019"
   },
   {
@@ -2865,7 +2945,7 @@
     "category": "",
     "effort": 3,
     "energy": null,
-    "effect_text": "Runner +→ next round",
+    "effect_text": "Runner: +→",
     "effect_type": "OTHER_ENERGY_GAIN",
     "effect_value": 1,
     "effect_target": "OTHER",
@@ -2888,6 +2968,7 @@
     "bolts": 0,
     "runner_moves": 1,
     "event_balance": "good",
+    "printed_title": "Helpful Runner",
     "card_number": "EV-020"
   },
   {
@@ -2921,6 +3002,7 @@
     "movement_energy_icon": "",
     "bolts": 0,
     "event_balance": "good",
+    "printed_title": "Second Wind",
     "card_number": "EV-021"
   },
   {
@@ -2951,6 +3033,7 @@
     "event_balance": "bad",
     "replaces": "EV-022",
     "bolts": 2,
+    "printed_title": "Wrong Turn",
     "card_number": "EV-022"
   },
   {
@@ -2984,6 +3067,7 @@
     "movement_energy_icon": "",
     "bolts": 0,
     "event_balance": "good",
+    "printed_title": "Perfect Rhythm",
     "card_number": "EV-023"
   },
   {
@@ -3017,6 +3101,7 @@
     "movement_energy_icon": "",
     "bolts": 0,
     "event_balance": "good",
+    "printed_title": "Feeling Good",
     "card_number": "EV-024"
   },
   {
@@ -3028,7 +3113,7 @@
     "category": "",
     "effort": 4,
     "energy": null,
-    "effect_text": "-→; Runner chooses -⚡⚡ or -→→→ next round",
+    "effect_text": "-→; Runner: -⚡⚡ or -→→→",
     "effect_type": "OTHER_CHOICE",
     "effect_value": -1,
     "effect_target": "OTHER",
@@ -3061,6 +3146,7 @@
     "self_cost": {
       "self_move": -1
     },
+    "printed_title": "Wild Goose Chase",
     "card_number": "EV-025"
   },
   {
@@ -3092,6 +3178,7 @@
     "event_balance": "bad",
     "replaces": "EV-026",
     "bolts": 2,
+    "printed_title": "Porta-Potty",
     "card_number": "EV-026"
   },
   {
@@ -3125,6 +3212,7 @@
     "movement_energy_icon": "",
     "bolts": 0,
     "event_balance": "good",
+    "printed_title": "Dog Escort",
     "card_number": "EV-027"
   },
   {
@@ -3136,7 +3224,7 @@
     "category": "",
     "effort": 6,
     "energy": null,
-    "effect_text": "Choose -→ or -⚡",
+    "effect_text": "-→ or -⚡",
     "effect_type": "generic",
     "effect_value": null,
     "effect_target": "SELF",
@@ -3155,6 +3243,7 @@
     "event_balance": "bad",
     "replaces": "EV-028",
     "bolts": 1,
+    "printed_title": "Distracting Sign",
     "card_number": "EV-028"
   },
   {
@@ -3185,6 +3274,7 @@
     "event_balance": "bad",
     "replaces": "EV-029",
     "bolts": 1,
+    "printed_title": "Too Many Donuts",
     "card_number": "EV-029"
   },
   {
@@ -3196,7 +3286,7 @@
     "category": "",
     "effort": 4,
     "energy": null,
-    "effect_text": "-→; Runner -→→ and No Pack next round",
+    "effect_text": "-→; Runner: -→→, No Pack",
     "effect_type": "OTHER_DIRECT_AND_NO_PACK",
     "effect_value": -1,
     "effect_target": "OTHER",
@@ -3227,6 +3317,7 @@
     "self_cost": {
       "self_move": -1
     },
+    "printed_title": "Untied Lace",
     "card_number": "EV-030"
   },
   {
@@ -3255,6 +3346,7 @@
       }
     ],
     "movement_energy_icon": null,
+    "printed_title": "Cramp",
     "card_number": "CO-001"
   },
   {
@@ -3283,6 +3375,7 @@
       }
     ],
     "movement_energy_icon": null,
+    "printed_title": "Cramp",
     "card_number": "CO-002"
   },
   {
@@ -3312,6 +3405,7 @@
       }
     ],
     "movement_energy_icon": null,
+    "printed_title": "Tight Calf",
     "card_number": "CO-003"
   },
   {
@@ -3344,6 +3438,7 @@
       }
     ],
     "movement_energy_icon": null,
+    "printed_title": "Dead Legs",
     "card_number": "CO-004"
   },
   {
@@ -3373,6 +3468,7 @@
       }
     ],
     "movement_energy_icon": null,
+    "printed_title": "Blister",
     "card_number": "CO-005"
   },
   {
@@ -3402,6 +3498,7 @@
       }
     ],
     "movement_energy_icon": null,
+    "printed_title": "Blister",
     "card_number": "CO-006"
   },
   {
@@ -3425,6 +3522,7 @@
     "severity": 1,
     "effect_components": [],
     "movement_energy_icon": null,
+    "printed_title": "Hot Spot",
     "card_number": "CO-007"
   },
   {
@@ -3448,6 +3546,7 @@
     "severity": 1,
     "effect_components": [],
     "movement_energy_icon": null,
+    "printed_title": "Hot Spot",
     "card_number": "CO-008"
   },
   {
@@ -3479,6 +3578,7 @@
       }
     ],
     "movement_energy_icon": null,
+    "printed_title": "Sore Feet",
     "card_number": "CO-009"
   },
   {
@@ -3490,7 +3590,7 @@
     "category": "",
     "effort": null,
     "energy": null,
-    "effect_text": "▶/▶▶/▶▶▶: -⚡",
+    "effect_text": "Any Pace: -⚡",
     "effect_type": "extra_pace_energy",
     "effect_value": null,
     "effect_target": null,
@@ -3512,6 +3612,7 @@
       }
     ],
     "movement_energy_icon": null,
+    "printed_title": "Dehydrated",
     "card_number": "CO-010"
   },
   {
@@ -3544,6 +3645,7 @@
       }
     ],
     "movement_energy_icon": null,
+    "printed_title": "Chills",
     "card_number": "CO-011"
   },
   {
@@ -3555,7 +3657,7 @@
     "category": "",
     "effort": null,
     "energy": null,
-    "effect_text": "No Fuel Effects except Remedy Nausea",
+    "effect_text": "Fuel Effects: Remedy Nausea only",
     "effect_type": "fuel_unavailable",
     "effect_value": null,
     "effect_target": null,
@@ -3571,6 +3673,7 @@
       }
     ],
     "movement_energy_icon": null,
+    "printed_title": "Nausea",
     "card_number": "CO-012"
   },
   {
@@ -3606,6 +3709,7 @@
       }
     ],
     "movement_energy_icon": null,
+    "printed_title": "Gashed Knee",
     "card_number": "CO-013"
   },
   {
@@ -3635,6 +3739,7 @@
       }
     ],
     "movement_energy_icon": null,
+    "printed_title": "Side Stitch",
     "card_number": "CO-014"
   },
   {
@@ -3663,6 +3768,7 @@
       }
     ],
     "movement_energy_icon": null,
+    "printed_title": "Twisted Ankle",
     "card_number": "CO-015"
   },
   {
@@ -3691,6 +3797,7 @@
       }
     ],
     "movement_energy_icon": null,
+    "printed_title": "Overheated",
     "card_number": "CO-016"
   }
 ]

@@ -9,8 +9,11 @@ import re
 import subprocess
 from pathlib import Path
 
+from card_use import BASE
+
 ROOT = Path(__file__).resolve().parents[1]
 CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe'
+BASE_SEVERITY = BASE['condition_severity']
 TREAT = 'Or attach it to lower {} you already have by 2.'
 # Plain-language description of each Effect, by title.
 SAY = {
@@ -29,16 +32,16 @@ SAY = {
     'Running Socks': 'Stops Blister. ' + TREAT.format('a Blister'),
     'Cushion Trainers': 'Shoes. Gain 1 Energy each turn at Steady. Stops Dead Legs.',
     'Trail Shoes': 'Shoes. Gain 1 Energy each turn you start on a Trail or Rolling mile. Stops Twisted Ankle.',
-    'All-Weather Cap': 'Hot or rainy weather costs you no Energy. Stops Heat Exhaustion.',
+    'All-Weather Cap': 'Hot or rainy weather costs you no Energy. Stops Overheated.',
     'Tempo Trainers': 'Shoes. Gain 1 Energy each turn at Steady or Race. Discard after 5 turns.',
-    'Tech Shirt': 'Hot or cold weather costs you no Energy. Stops Cold Chills.',
+    'Tech Shirt': 'Hot or cold weather costs you no Energy. Stops Chills.',
     'Split Shorts': 'Gain 1 Energy each turn at Steady.',
     'Glare Shades': 'Sunny weather costs you no Energy. Stops Gashed Knee.',
     'Carbon Racers': 'Shoes. Gain 2 Energy each turn at Race or Push. Discard after 3 turns.',
     'Hydration Belt': 'Gain 1 Energy at every Water marker. Stops Dehydrated.',
-    'Weather Shell': 'Cold, rain or wind costs you no Energy. Stops Cold Chills. ' + TREAT.format('Cold Chills'),
+    'Weather Shell': 'Rain or wind costs you no Energy. Stops Chills. ' + TREAT.format('Chills'),
     'Anti-Chafe': 'Stops Hot Spot. ' + TREAT.format('a Hot Spot'),
-    'Singlet': 'Hot weather costs you no Energy. Stops Heat Exhaustion.',
+    'Singlet': 'Hot weather costs you no Energy. Stops Overheated.',
     'Pace Watch': 'Gain 1 Energy each turn. Discard after 2 turns.',
     'Elastic Wrap': 'Stops Twisted Ankle and Gashed Knee. ' + TREAT.format('one of them'),
     'Pace Band': 'Adds 2 Effort at Gut Checks.',
@@ -47,7 +50,7 @@ SAY = {
     **dict.fromkeys(('Energy Gel', 'Snack Bar', 'Gummy Bears'), 'Gain 2 Energy.'),
     **{t: f'Gain 2 Energy, or {what}.' for t, what in {
         'Energy Chews': 'lower Dead Legs by 2', 'Banana': 'lower Tight Calf by 2',
-        'Water Bottle': 'lower Heat Exhaustion by 2', 'Sports Drink': 'cure Side Stitch', 'Electrolytes': 'cure Dehydrated',
+        'Water Bottle': 'lower Overheated by 2', 'Sports Drink': 'cure Side Stitch', 'Electrolytes': 'cure Dehydrated',
         'Salt Tabs': 'cure Cramp', 'Orange Slice': 'cure Nausea'}.items()},
     **dict.fromkeys(('Tailwind', 'Sun Break', 'Clear Road', 'Dog Escort'), 'Move 1 extra space.'),
     'Perfect Rhythm': 'Move 2 extra spaces.', 'Good Line': 'Ignore Difficulty for your whole move.',
@@ -93,7 +96,6 @@ tr{break-inside:avoid}.c{text-align:center}.k td{font-weight:700;background:#eee
 
 def build():
     cards = json.loads((ROOT / 'simulation/variants/race_cards-draft.json').read_text(encoding='utf-8'))
-    severity = json.loads(json.dumps(__import__('card_use').BASE['condition_severity']))
     esc = lambda s: re.sub(r' (?=[−+]\d)', '\u00a0', html.escape(s).replace('-', '−')) if s else '—'
     sections, summary, listed = [], [], 0
     for family in INTRO:
@@ -115,8 +117,8 @@ def build():
                 listed += len(copies)
                 numbers = '<br>'.join(sorted(c['card_number'].replace('-', '‑') for c in copies))
                 third = ('Permanent' if title in PERMANENT else 'Can heal') if condition else '⚡' * bolt or '0'
-                rows.append(f'<tr><td>{numbers}</td><td class="t">{html.escape(title)}</td><td class="c">'
-                            f'{severity[title] if condition else value}</td><td class="c">{third}</td>'
+                rows.append(f'<tr><td>{numbers}</td><td class="t">{html.escape(copies[0]["printed_title"])}</td><td class="c">'
+                            f'{BASE_SEVERITY[title] if condition else value}</td><td class="c">{third}</td>'
                             f'<td>{esc(text)}</td><td>{html.escape(SAY[title])}</td></tr>')
         total = f'{len(group)} cards' + ('' if condition else f' · {effort} Effort · {bolts} bolts')
         first = ' class="first"' if family in ('Training', 'Condition') else ''  # these share a page
@@ -129,15 +131,16 @@ def build():
     assert listed == len(cards) == 108
     table = ''.join(f'<tr><td class="t">{f}</td><td class="c">{n}</td><td class="c">{e}</td><td class="c">{b}</td></tr>' for f, n, e, b in summary)
     return f"""<!doctype html><html lang="en"><meta charset="utf-8"><title>Downtown Run Game: Race Cards</title><style>{CSS}</style>
-<h1>Downtown Run Game: Race Cards</h1><p>All 108 Race Cards. Playtest set, December 30, 2026.</p>
+<h1>Downtown Run Game: Race Cards</h1><p>All 108 Race Cards. Playtest set, December 31, 2026.</p>
 <table class="sum"><thead><tr><th>Family</th><th class="c">Cards</th><th class="c">Total Effort</th><th class="c">Total bolts</th></tr></thead>{table}</table>
 <p style="margin-top:8pt"><b>Symbols:</b> ⚡ Energy · → one space · ▶ Steady · ▶▶ Race · ▶▶▶ Push. <b>Runner</b> is another runner you choose. <b>Everyone</b> includes you.
-<b>;</b> means and. <b>; or</b> means choose one. <b>Prevent</b> stops a Condition you draw while the card is slotted. <b>Treat</b> lowers Severity. <b>Remedy</b> takes it to 0.</p>
+A number after a Condition's name lowers its Severity. <b>Remedy</b> takes it to 0. <b>Prevent</b> stops a Condition you draw while the card is slotted. <b>Prevent/−2</b> means slot it to prevent, or attach it to lower by 2. <b>Keep ⚡</b> means don't pay 1 Energy you would have lost.</p>
 {''.join(sections)}</html>"""
 
 
 if __name__ == '__main__':
     page = ROOT / 'DRG-Race-Card-List.html'
     page.write_text(build(), encoding='utf-8')
+    (ROOT / 'DRG-Race-Card-List.pdf').unlink(missing_ok=True)  # fails if it is open elsewhere
     subprocess.run([CHROME, '--headless', '--disable-gpu', '--no-pdf-header-footer',
                     f"--print-to-pdf={ROOT / 'DRG-Race-Card-List.pdf'}", page.as_uri()], check=True, capture_output=True)

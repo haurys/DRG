@@ -11,6 +11,7 @@ Run from the repo root: python simulation/variants/build_bolts_v3.py
 """
 import copy
 import json
+import re
 from pathlib import Path
 
 from build_bolts_v2 import BOLTS as V2
@@ -112,7 +113,7 @@ def adopt_wild_events(cards):
 # Rarely slotted cards, adopted December 30, 2026 (tested in tools/slot_card_test.py).
 # title: (Effort, bolts, effects to add or None, reason)
 SLOT_CARDS = {
-    'Weather Shell': (6, 2, None, 'Three kinds of weather and Cold Chills; 2 bolts make it worth slotting'),
+    'Weather Shell': (6, 2, None, 'Rain, Wind and Chills; 2 bolts make it worth slotting'),
     'Compression Sleeves': (5, 2, None, 'Prevents two Conditions; 2 bolts make it worth slotting'),
     'Elastic Wrap': (5, 2, None, 'Prevents two Conditions; 2 bolts make it worth slotting'),
     'Downhill Practice': (4, 2, [{'type': 'energy_gain', 'elevation': ['Descent', 'Steep Descent'], 'energy_delta': 1}],
@@ -128,44 +129,49 @@ def adopt_slot_cards(cards):
             card['effect_components'] += extra or []
             if card['title'] == 'Intervals':
                 card['effect_components'][0]['energy_delta'] = 2
+            if card['title'] == 'Weather Shell':  # Cold left the card on December 31, 2026, to fit five words
+                card['effect_components'][0]['weather'] = ['Rain', 'Wind']
 
 
-# Card text in the wording standard (DRG-Card-Wording.md), adopted December 30, 2026. Other cards already followed it.
+# Card text in the wording standard (DRG-Card-Wording.md): five words at most, not counting numbers and symbols.
+# Adopted December 31, 2026. Other cards already followed it.
 WORDING = {
-    'Long Run': '▶▶: No -⚡; Prevent Nausea; Treat Dead Legs -2', 'Base Miles': '▶: +⚡; Treat Dead Legs or Tight Calf -1',
+    'Long Run': '▶▶: Keep ⚡; Prevent Nausea; Dead Legs -2', 'Base Miles': '▶: +⚡; Dead Legs/Tight Calf -1',
     'Hill Repeats': 'Incline: Difficulty -2; Steep Incline: Difficulty -1', 'Intervals': '▶▶▶: +⚡⚡',
-    'Downhill Practice': 'Descent: Difficulty -2; Steep Descent: Difficulty -1; Any Descent: +⚡',
-    'Strength Training': 'Gut Check: Effort +1; Treat Cramp or Tight Calf -1',
-    'Pace Practice': '▶: No -⚡; Prevent Side Stitch; Treat Side Stitch -2',
-    'Form Drills': 'Flat: +⚡; Treat Hot Spot or Sore Feet -1', 'Mental Toughness': 'Gut Check: Effort +3',
-    'Pace Band': 'Gut Check: Effort +2', 'Running Socks': 'Prevent Blister; or Treat Blister -2',
-    'All-Weather Cap': 'Heat/Rain: No -⚡; Prevent Heat Exhaustion', 'Tech Shirt': 'Heat/Cold: No -⚡; Prevent Cold Chills',
-    'Glare Shades': 'Sun: No -⚡; Prevent Gashed Knee', 'Singlet': 'Heat: No -⚡; Prevent Heat Exhaustion',
-    'Weather Shell': 'Cold/Rain/Wind: No -⚡; Prevent Cold Chills; or Treat Cold Chills -2',
-    'Tempo Trainers': '▶/▶▶: +⚡ (5 turns)', 'Carbon Racers': '▶▶/▶▶▶: +⚡⚡ (3 turns)', 'Pace Watch': '+⚡ (2 turns)',
-    'Hydration Belt': 'Water: +⚡; Prevent Dehydrated', 'Anti-Chafe': 'Prevent Hot Spot; or Treat Hot Spot -2',
-    'Elastic Wrap': 'Prevent Twisted Ankle and Gashed Knee; or Treat either one -2',
-    'Compression Sleeves': 'Prevent Cramp and Tight Calf; or Treat Tight Calf -2',
-    'Support Insoles': 'Concrete: +⚡; Prevent Sore Feet; or Treat Sore Feet -2',
-    'Energy Chews': '+⚡⚡; or Treat Dead Legs -2', 'Banana': '+⚡⚡; or Treat Tight Calf -2',
-    'Water Bottle': '+⚡⚡; or Treat Heat Exhaustion -2', 'Sports Drink': '+⚡⚡; or Remedy Side Stitch',
-    'Electrolytes': '+⚡⚡; or Remedy Dehydrated', 'Salt Tabs': '+⚡⚡; or Remedy Cramp',
-    'Orange Slice': '+⚡⚡; or Remedy Nausea',
-    'Headwind': '-⚡; Runner -→→→ next round', 'Potholes': '-⚡; Runner chooses -⚡⚡ or -→→→ next round',
-    'Wild Goose Chase': '-→; Runner chooses -⚡⚡ or -→→→ next round',
-    'Untied Lace': '-→; Runner -→→ and No Pack next round',
-    'Sudden Rain': 'Your next mile: Difficulty +1 (4 rounds)', 'Hot Spell': 'Heat: Everyone -⚡ next round',
-    'Cold Snap': 'Cold: Everyone -⚡ next round', 'Congestion': 'Everyone -→ next round',
-    'Friendly Rival': '+→; Runner +→ next round', 'Helpful Runner': 'Runner +→ next round', 'Perfect Rhythm': '+→→',
-    'Crosswind': 'Everyone on your mile -⚡', 'Uneven Pavement': 'Choose -→ or -⚡', 'Distracting Sign': 'Choose -→ or -⚡',
-    'Hot Spot': '', 'Sore Feet': 'Concrete: Difficulty +2', 'Nausea': 'No Fuel Effects except Remedy Nausea',
-    'Gashed Knee': 'Trail/Descent: Difficulty +2', 'Twisted Ankle': 'No ▶▶/▶▶▶', 'Heat Exhaustion': 'No ▶▶/▶▶▶'}
+    'Downhill Practice': 'Descent: Difficulty -2, +⚡; Steep Descent: Difficulty -1, +⚡',
+    'Strength Training': 'Gut Check: +1; Cramp/Tight Calf -1', 'Pace Practice': '▶: Keep ⚡; Side Stitch: Prevent, -2',
+    'Form Drills': 'Flat: +⚡; Hot Spot/Sore Feet -1', 'Mental Toughness': 'Gut Check: +3',
+    'Pace Band': 'Gut Check: +2', 'Running Socks': 'Blister: Prevent/-2',
+    'All-Weather Cap': 'Heat/Rain: Keep ⚡; Prevent Overheated', 'Tech Shirt': 'Heat/Cold: Keep ⚡; Prevent Chills',
+    'Glare Shades': 'Sun: Keep ⚡; Prevent Gashed Knee', 'Singlet': 'Heat: Keep ⚡; Prevent Overheated',
+    'Weather Shell': 'Rain/Wind: Keep ⚡; Chills: Prevent/-2', 'Tempo Trainers': '▶/▶▶: +⚡ (5 turns)',
+    'Carbon Racers': '▶▶/▶▶▶: +⚡⚡ (3 turns)', 'Pace Watch': '+⚡ (2 turns)',
+    'Hydration Belt': 'Water: +⚡; Prevent Dehydrated', 'Anti-Chafe': 'Hot Spot: Prevent/-2',
+    'Elastic Wrap': 'Twisted Ankle/Gashed Knee: Prevent/-2',
+    'Compression Sleeves': 'Prevent Cramp; Tight Calf: Prevent/-2',
+    'Support Insoles': 'Concrete: +⚡; Sore Feet: Prevent/-2', 'Energy Chews': '+⚡⚡ or Dead Legs -2',
+    'Banana': '+⚡⚡ or Tight Calf -2', 'Water Bottle': '+⚡⚡ or Overheated -2',
+    'Sports Drink': '+⚡⚡ or Remedy Side Stitch', 'Electrolytes': '+⚡⚡ or Remedy Dehydrated',
+    'Salt Tabs': '+⚡⚡ or Remedy Cramp', 'Orange Slice': '+⚡⚡ or Remedy Nausea', 'Headwind': '-⚡; Runner: -→→→',
+    'Potholes': '-⚡; Runner: -⚡⚡ or -→→→', 'Wild Goose Chase': '-→; Runner: -⚡⚡ or -→→→',
+    'Untied Lace': '-→; Runner: -→→, No Pack', 'Sudden Rain': 'Next mile: Difficulty +1 (4 rounds)',
+    'Hot Spell': 'Heat: Everyone -⚡', 'Cold Snap': 'Cold: Everyone -⚡', 'Congestion': 'Everyone -→',
+    'Friendly Rival': '+→; Runner: +→', 'Helpful Runner': 'Runner: +→', 'Perfect Rhythm': '+→→',
+    'Crosswind': 'Everyone on your mile -⚡', 'Uneven Pavement': '-→ or -⚡', 'Distracting Sign': '-→ or -⚡',
+    'Hot Spot': '', 'Sore Feet': 'Concrete: Difficulty +2', 'Nausea': 'Fuel Effects: Remedy Nausea only',
+    'Gashed Knee': 'Trail/Descent: Difficulty +2', 'Twisted Ankle': 'No ▶▶/▶▶▶', 'Heat Exhaustion': 'No ▶▶/▶▶▶',
+    'Crowd Support': '+⚡; Runner: +⚡', 'High Five': '+⚡; Runner: +⚡', 'Dehydrated': 'Any Pace: -⚡'}
+# Shorter names printed on two Conditions. The simulator still knows them by their full titles.
+PRINTED_TITLE = {'Cold Chills': 'Chills', 'Heat Exhaustion': 'Overheated'}
+WORD = re.compile("[A-Za-z][A-Za-z'-]*")
 
 
 def reword(cards):
     assert WORDING.keys() <= {card['title'] for card in cards}
     for card in cards:
         card['effect_text'] = WORDING.get(card['title'], card['effect_text'])
+        assert len(WORD.findall(card['effect_text'])) <= 5, (card['title'], card['effect_text'])
+        card['printed_title'] = PRINTED_TITLE.get(card['title'], card['title'])
         # Printed number. The new Events keep their own engine ids but print the number of the card they replaced.
         card['card_number'] = card.get('replaces', card['id'])
 
@@ -208,7 +214,7 @@ if __name__ == '__main__':
                 total = totals.setdefault(card['family'], [0, 0])
                 total[0] += card['effort']
                 total[1] += card['bolts']
-                rows.append(f"| {card['card_number']} | {card['title']} | {card['effort']} | {'⚡' * card['bolts'] or '—'} | "
+                rows.append(f"| {card['card_number']} | {card['printed_title']} | {card['effort']} | {'⚡' * card['bolts'] or '—'} | "
                             f"{card['effect_text']} | {reason(card)} |")
             summary = ', '.join(f'{family} {effort} Effort / {bolts} bolts' for family, (effort, bolts) in totals.items())
             (ROOT / 'DRG-Draft-Card-Set.md').write_text('\n'.join([

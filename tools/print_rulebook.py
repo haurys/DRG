@@ -13,11 +13,11 @@ WIDTHS = {'Condition': (17, 9, 25, 21, 28), 'Event': (25, 75), 'Marker': (13, 21
           'Weather': (18, 82), 'Play it for': (32, 68)}
 NARROW = {'Pace', 'Mile'}
 CSS = """@page{size:letter;margin:.6in .65in .65in;@bottom-center{content:"Downtown Run Game rulebook · page " counter(page) " of " counter(pages);font:8pt 'Segoe UI',sans-serif;color:#444}}
-*{box-sizing:border-box}body{font:10.5pt/1.36 'Segoe UI','Segoe UI Symbol',sans-serif;color:#111;margin:0}h1{font-size:23pt;line-height:1.15;margin:0 0 4pt}
-h2{font-size:15pt;margin:17pt 0 6pt;border-bottom:2pt solid #111;break-after:avoid}h3{font-size:12pt;margin:12pt 0 3pt;break-after:avoid}
+*{box-sizing:border-box}body{font:10.4pt/1.33 'Segoe UI','Segoe UI Symbol',sans-serif;color:#111;margin:0}h1{font-size:23pt;line-height:1.15;margin:0 0 4pt}
+h2{font-size:15pt;margin:13pt 0 5pt;border-bottom:2pt solid #111;break-after:avoid}h3{font-size:12pt;margin:12pt 0 3pt;break-after:avoid}
 .new{break-before:page;margin-top:0}p{margin:5pt 0;orphans:3;widows:3}.lead{break-after:avoid}ul,ol{margin:5pt 0;padding-left:19pt}li{margin:3pt 0;break-inside:avoid}
-table{width:100%;border-collapse:collapse;margin:7pt 0;font-size:9.5pt;line-height:1.3}.fixed{table-layout:fixed}.narrow{width:62%}thead{display:table-header-group}tr{break-inside:avoid}.keep{break-inside:avoid}
-th,td{text-align:left;padding:3.5pt 6pt;border-bottom:.6pt solid #aaa;vertical-align:top}th{border-bottom:1.2pt solid #111;font-size:9pt;vertical-align:bottom}.c{text-align:center}
+table{width:100%;border-collapse:collapse;margin:6pt 0;font-size:9.4pt;line-height:1.27}.fixed{table-layout:fixed}.narrow{width:62%}thead{display:table-header-group}tr{break-inside:avoid}.keep{break-inside:avoid}
+th,td{text-align:left;padding:3.1pt 6pt;border-bottom:.6pt solid #aaa;vertical-align:top}th{border-bottom:1.2pt solid #111;font-size:9pt;vertical-align:bottom}.c{text-align:center}
 .eq{border:1.5pt solid #111;text-align:center;font-size:13pt;padding:7pt;margin:8pt 0;break-inside:avoid}
 .ex{background:#f0f0f0;border-left:3pt solid #111;padding:4pt 10pt;margin:9pt 0;break-inside:avoid;font-size:10pt}.ex p{margin:4pt 0}"""
 
@@ -73,5 +73,6 @@ def build():
 if __name__ == '__main__':
     path = ROOT / f'{NAME}.html'
     path.write_text(build(), encoding='utf-8')
+    path.with_suffix('.pdf').unlink(missing_ok=True)  # fails if it is open elsewhere
     subprocess.run([CHROME, '--headless', '--disable-gpu', '--no-pdf-header-footer',
                     f"--print-to-pdf={ROOT / f'{NAME}.pdf'}", path.as_uri()], check=True, capture_output=True)

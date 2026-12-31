@@ -87,8 +87,8 @@ Tick an item when you see the problem happen, and note when and who in the Notes
 | Seen | Watch for | Sign of a problem | Notes |
 | --- | --- | --- | --- |
 | ☐ | Treating Conditions | Nobody attaches Gear or uses Fuel on a Condition |  |
-| ☐ | Feel-bad Conditions | Twisted Ankle or Heat Exhaustion knocks a player out of contention |  |
-| ☐ | Card text and symbols | ▶, ⚡, →, “; or”, “Treat” or “Runner chooses” need explaining |  |
+| ☐ | Feel-bad Conditions | Twisted Ankle or Overheated knocks a player out of contention |  |
+| ☐ | Card text and symbols | ▶, ⚡, →, “Keep”, “Prevent/−2” or “Runner:” need explaining |  |
 | ☐ | Dead or must-play cards | A card nobody plays, or one that is always the obvious play |  |
 | ☐ | Hand and plays | Six cards and two plays feel too tight or too loose; Treat/Prepare confuses |  |
 | ☐ | Permanent Conditions | Players discard one at 0 Severity, or can’t tell which ones stay all race |  |

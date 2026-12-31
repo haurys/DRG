@@ -82,5 +82,6 @@ def build():
 if __name__ == '__main__':
     path = ROOT / f'{NAME}.html'
     path.write_text(build(), encoding='utf-8')
+    path.with_suffix('.pdf').unlink(missing_ok=True)  # fails if it is open elsewhere
     subprocess.run([CHROME, '--headless', '--disable-gpu', '--no-pdf-header-footer',
                     f"--print-to-pdf={ROOT / f'{NAME}.pdf'}", path.as_uri()], check=True, capture_output=True)
